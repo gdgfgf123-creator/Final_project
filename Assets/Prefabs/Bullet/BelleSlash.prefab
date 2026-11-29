@@ -12,10 +12,10 @@ GameObject:
   - component: {fileID: 2682155888241452632}
   - component: {fileID: 1945000726936114639}
   - component: {fileID: 8592482104669203654}
-  - component: {fileID: 1112002657310737497}
-  - component: {fileID: 1832603757884992237}
+  - component: {fileID: 4181859325859144502}
+  - component: {fileID: 5065394238906545906}
   m_Layer: 0
-  m_Name: EnemyBullet 5
+  m_Name: BelleSlash
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -30,8 +30,8 @@ Transform:
   m_GameObject: {fileID: 8162981720882726195}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 5.38271, y: -3.48087, z: 0}
-  m_LocalScale: {x: 0.02, y: 0.02, z: 0.099999994}
+  m_LocalPosition: {x: 5.5459, y: -3.5959, z: 0}
+  m_LocalScale: {x: 0.10956027, y: 0.114149734, z: 0.26155907}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 0}
@@ -85,7 +85,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 386345019638178541, guid: 26a621db21df2da42929bc38dfc07bdf, type: 3}
+  m_Sprite: {fileID: 6599039896264741633, guid: b65fec4a75735f34b9f47de0604e71eb, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -111,7 +111,7 @@ Rigidbody2D:
   m_Mass: 1
   m_LinearDamping: 0
   m_AngularDamping: 0.05
-  m_GravityScale: 1
+  m_GravityScale: 0
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -140,8 +140,8 @@ MonoBehaviour:
   damage: 1
   directionVisual: {fileID: 0}
   spriteAngleOffset: 0
---- !u!61 &1112002657310737497
-BoxCollider2D:
+--- !u!68 &4181859325859144502
+EdgeCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -174,19 +174,34 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.23571348, y: 0}
-  m_SpriteTilingProperty:
-    border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 7.86, y: 18.26}
-    newSize: {x: 1, y: 1}
-    adaptiveTilingThreshold: 0.5
-    drawMode: 0
-    adaptiveTiling: 0
-  m_AutoTiling: 0
-  m_Size: {x: 1.4620543, y: 18.26}
+  m_Offset: {x: 0, y: 0}
   m_EdgeRadius: 0
---- !u!114 &1832603757884992237
+  m_Points:
+  - {x: -3.3620443, y: -2.0963907}
+  - {x: -4.778861, y: -0.8797622}
+  - {x: -5.5427065, y: 0.57031155}
+  - {x: -5.218171, y: 2.2762918}
+  - {x: -4.1143885, y: 3.4132147}
+  - {x: -2.6737442, y: 4.7735}
+  - {x: -5.7370415, y: 2.6654863}
+  - {x: -6.645464, y: 1.5639806}
+  - {x: -7.0978155, y: -0.0714159}
+  - {x: -6.9148293, y: -1.1199927}
+  - {x: -6.5941563, y: -1.8499827}
+  - {x: -4.899906, y: -3.2782888}
+  - {x: -2.1164646, y: -4.267738}
+  - {x: 0.7886896, y: -4.3838835}
+  - {x: 4.2397985, y: -3.775487}
+  - {x: 6.9390306, y: -2.6769733}
+  - {x: 3.3787975, y: -3.3534145}
+  - {x: 0.94995594, y: -3.287909}
+  - {x: -1.6321173, y: -2.8832412}
+  - {x: -3.3764277, y: -1.9466639}
+  m_AdjacentStartPoint: {x: 0, y: 0}
+  m_AdjacentEndPoint: {x: 0, y: 0}
+  m_UseAdjacentStartPoint: 0
+  m_UseAdjacentEndPoint: 0
+--- !u!114 &5065394238906545906
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}

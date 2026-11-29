@@ -26,7 +26,7 @@ public class EnemyBullet : MonoBehaviour
         Destroy(gameObject, lifeTime);
     }
 
-    public void SetDirection(Vector2 shootDirection)
+    public virtual void SetDirection(Vector2 shootDirection)
     {
         if (shootDirection.sqrMagnitude <= 0.001f)
             return;
@@ -35,11 +35,17 @@ public class EnemyBullet : MonoBehaviour
 
         if (directionVisual != null)
         {
-            float angle = Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg;
+            float angle =
+                Mathf.Atan2(direction.y, direction.x)
+                * Mathf.Rad2Deg;
+
             directionVisual.rotation =
-                Quaternion.Euler(0f, 0f, angle + spriteAngleOffset);
+                Quaternion.Euler(
+                    0f, 0f, angle + spriteAngleOffset
+                );
         }
-        else if (TryGetComponent(out ProjectileFaceDirection faceDirection))
+        else if (TryGetComponent(
+                     out ProjectileFaceDirection faceDirection))
         {
             faceDirection.SetDirection(direction);
         }
@@ -47,7 +53,8 @@ public class EnemyBullet : MonoBehaviour
 
     protected virtual void FixedUpdate()
     {
-        if (hasHit) return;
+        if (hasHit)
+            return;
 
         rb.MovePosition(
             rb.position +
@@ -57,16 +64,23 @@ public class EnemyBullet : MonoBehaviour
 
     protected virtual void OnTriggerEnter2D(Collider2D other)
     {
-        if (hasHit) return;
+        if (hasHit)
+            return;
 
         Player player = other.GetComponentInParent<Player>();
 
-        if (player == null) return;
+        if (player == null)
+            return;
 
         hasHit = true;
-        player.TakeDamage(damage);
+
+        OnHitPlayer(player);
 
         Destroy(gameObject);
     }
 
+    protected virtual void OnHitPlayer(Player player)
+    {
+        player.TakeDamage(damage);
+    }
 }

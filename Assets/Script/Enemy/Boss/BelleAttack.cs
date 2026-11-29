@@ -9,12 +9,13 @@ public class BelleAttack : BossAttack
         MagicSpear,
         FallingBlades,
         DarkVortex,
-        ReaperSlash
+        ReaperSlash,
+        Blink,
+        MagicBeam
     }
 
     [Header("Attack Settings")]
     [SerializeField] private AttackType attackType;
-
     [SerializeField] private EnemyBullet projectilePrefab;
     [SerializeField] private Transform firePoint;
 
@@ -30,23 +31,36 @@ public class BelleAttack : BossAttack
     [Header("Dark Vortex")]
     [SerializeField] private float spiralAngle = 25f;
 
+    [Header("Blink")]
+    [SerializeField] private Transform[] blinkPoints;
+    [SerializeField] private float blinkDelay = 0.5f;
+
+    [Header("Magic Beam")]
+    [SerializeField] private float beamChargeTime = 0.8f;
+
     private Player player;
+    private Boss currentBoss;
 
     public override IEnumerator Execute(Boss boss)
     {
-        if (projectilePrefab == null || boss == null)
+        if (boss == null)
             yield break;
 
+        if (attackType != AttackType.Blink &&
+            projectilePrefab == null)
+            yield break;
+
+        currentBoss = boss;
         player = FindFirstObjectByType<Player>();
 
         switch (attackType)
         {
             case AttackType.DeathSkull:
-                yield return DeathSkull();
+                yield return ShootRing(10f);
                 break;
 
             case AttackType.MagicSpear:
-                yield return MagicSpear();
+                yield return ShootFanAttack();
                 break;
 
             case AttackType.FallingBlades:
@@ -54,11 +68,19 @@ public class BelleAttack : BossAttack
                 break;
 
             case AttackType.DarkVortex:
-                yield return DarkVortex();
+                yield return ShootRing(spiralAngle);
                 break;
 
             case AttackType.ReaperSlash:
-                yield return ReaperSlash();
+                yield return ShootFanAttack();
+                break;
+
+            case AttackType.Blink:
+                yield return Blink();
+                break;
+
+            case AttackType.MagicBeam:
+                yield return MagicBeam();
                 break;
         }
     }
@@ -66,31 +88,31 @@ public class BelleAttack : BossAttack
     private Vector3 FirePosition =>
         firePoint != null
             ? firePoint.position
-            : transform.position;
+            : currentBoss.transform.position;
 
     private Vector2 GetPlayerDirection()
     {
         if (player == null)
             return Vector2.down;
 
-        return (
-            player.transform.position -
-            FirePosition
-        ).normalized;
+        Vector2 direction =
+            player.transform.position - FirePosition;
+
+        return direction.sqrMagnitude > 0.001f
+            ? direction.normalized
+            : Vector2.down;
     }
 
-    // Skill 1: กระสุนกะโหลกรอบตัว
-
-    private IEnumerator DeathSkull()
+    private IEnumerator ShootRing(float rotationStep)
     {
         for (int wave = 0; wave < repeatCount; wave++)
         {
-            float offset = wave * 10f;
+            float rotation = wave * rotationStep;
 
             for (int i = 0; i < bulletCount; i++)
             {
                 float angle =
-                    360f / bulletCount * i + offset;
+                    360f / bulletCount * i + rotation;
 
                 Vector2 direction =
                     Quaternion.Euler(0f, 0f, angle) *
@@ -103,9 +125,7 @@ public class BelleAttack : BossAttack
         }
     }
 
-    // Skill 2: หอกเวทมนตร์
-
-    private IEnumerator MagicSpear()
+    private IEnumerator ShootFanAttack()
     {
         for (int wave = 0; wave < repeatCount; wave++)
         {
@@ -118,8 +138,6 @@ public class BelleAttack : BossAttack
             yield return new WaitForSeconds(attackInterval);
         }
     }
-
-    // Skill 3: ใบมีดตกจากด้านบน
 
     private IEnumerator FallingBlades()
     {
@@ -153,41 +171,44 @@ public class BelleAttack : BossAttack
         }
     }
 
-    // Skill 4: ลูกบอลเวทมนตร์หมุนเป็นเกลียว
-
-    private IEnumerator DarkVortex()
+    private IEnumerator Blink()
     {
-        float rotation = 0f;
+        if (blinkPoints == null || blinkPoints.Length == 0)
+            yield break;
 
-        for (int wave = 0; wave < repeatCount; wave++)
+        Rigidbody2D rb =
+            currentBoss.GetComponent<Rigidbody2D>();
+
+        for (int i = 0; i < repeatCount; i++)
         {
-            for (int i = 0; i < bulletCount; i++)
-            {
-                float angle =
-                    360f / bulletCount * i + rotation;
+            yield return new WaitForSeconds(blinkDelay);
 
-                Vector2 direction =
-                    Quaternion.Euler(0f, 0f, angle) *
-                    Vector2.up;
+            if (currentBoss == null)
+                yield break;
 
-                SpawnBullet(
-                    FirePosition,
-                    direction
-                );
-            }
+            Transform point = blinkPoints[
+                Random.Range(0, blinkPoints.Length)
+            ];
 
-            rotation += spiralAngle;
+            if (point == null)
+                continue;
 
-            yield return new WaitForSeconds(attackInterval);
+            Vector3 position = point.position;
+            position.z = currentBoss.transform.position.z;
+
+            if (rb != null)
+                rb.position = position;
+            else
+                currentBoss.transform.position = position;
         }
     }
 
-    // Skill 5: คลื่นเคียว
-
-    private IEnumerator ReaperSlash()
+    private IEnumerator MagicBeam()
     {
         for (int wave = 0; wave < repeatCount; wave++)
         {
+            yield return new WaitForSeconds(beamChargeTime);
+
             ShootBelleFan(
                 GetPlayerDirection(),
                 bulletCount,
@@ -219,10 +240,7 @@ public class BelleAttack : BossAttack
                 Quaternion.Euler(0f, 0f, angle) *
                 center;
 
-            SpawnBullet(
-                FirePosition,
-                direction
-            );
+            SpawnBullet(FirePosition, direction);
         }
     }
 
