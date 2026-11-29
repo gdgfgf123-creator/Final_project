@@ -1,0 +1,494 @@
+fileFormatVersion: 2
+guid: 42b38306badfe2f4dbcd66b14229bd3e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7057007602254780875
+    second: Dark_Purple_Gothic_Status_Bar_0
+  - first:
+      213: 2477998420876837995
+    second: Dark_Purple_Gothic_Status_Bar_1
+  - first:
+      213: 4925062965582318087
+    second: Dark_Purple_Gothic_Status_Bar_2
+  - first:
+      213: -1314626648611220617
+    second: Dark_Purple_Gothic_Status_Bar_3
+  - first:
+      213: -6091693295957383199
+    second: Dark_Purple_Gothic_Status_Bar_4
+  - first:
+      213: -3033323893973344732
+    second: Dark_Purple_Gothic_Status_Bar_5
+  - first:
+      213: -4891765870894122617
+    second: Dark_Purple_Gothic_Status_Bar_6
+  - first:
+      213: 2493757231080321108
+    second: Dark_Purple_Gothic_Status_Bar_7
+  - first:
+      213: -788685133755279194
+    second: Dark_Purple_Gothic_Status_Bar_8
+  - first:
+      213: -3915916059223152970
+    second: Dark_Purple_Gothic_Status_Bar_9
+  - first:
+      213: -2391685250191678565
+    second: Dark_Purple_Gothic_Status_Bar_10
+  - first:
+      213: -8759105564414058261
+    second: Dark_Purple_Gothic_Status_Bar_11
+  - first:
+      213: 3686372087292576194
+    second: Dark_Purple_Gothic_Status_Bar_12
+  - first:
+      213: 6492673553770668484
+    second: Dark_Purple_Gothic_Status_Bar_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Dark_Purple_Gothic_Status_Bar_0
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 130
+        width: 2083
+        height: 466
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5366f52b9f8701e90800000000000000
+      internalID: -7057007602254780875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dark_Purple_Gothic_Status_Bar_1
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 578
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b64c75e4f6e936220800000000000000
+      internalID: 2477998420876837995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dark_Purple_Gothic_Status_Bar_2
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 568
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70a47ff4ca6595440800000000000000
+      internalID: 4925062965582318087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dark_Purple_Gothic_Status_Bar_3
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 564
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 773144d370281cde0800000000000000
+      internalID: -1314626648611220617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dark_Purple_Gothic_Status_Bar_4
+      rect:
+        serializedVersion: 2
+        x: 1890
+        y: 570
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e7e4d5f835f57ba0800000000000000
+      internalID: -6091693295957383199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dark_Purple_Gothic_Status_Bar_5
+      rect:
+        serializedVersion: 2
+        x: 1945
+        y: 564
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42e930b5df777e5d0800000000000000
+      internalID: -3033323893973344732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dark_Purple_Gothic_Status_Bar_6
+      rect:
+        serializedVersion: 2
+        x: 1985
+        y: 562
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 789f9fcabd4fc1cb0800000000000000
+      internalID: -4891765870894122617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dark_Purple_Gothic_Status_Bar_7
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 566
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 450ba9a3dfa9b9220800000000000000
+      internalID: 2493757231080321108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dark_Purple_Gothic_Status_Bar_8
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 561
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a892eaac070e05f0800000000000000
+      internalID: -788685133755279194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dark_Purple_Gothic_Status_Bar_9
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 561
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b6a1cf671fd7a9c0800000000000000
+      internalID: -3915916059223152970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dark_Purple_Gothic_Status_Bar_10
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 568
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b93a8c7cfe60fced0800000000000000
+      internalID: -2391685250191678565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dark_Purple_Gothic_Status_Bar_11
+      rect:
+        serializedVersion: 2
+        x: 1979
+        y: 563
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be0e3fa95e7617680800000000000000
+      internalID: -8759105564414058261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dark_Purple_Gothic_Status_Bar_12
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 554
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c14df4d1ef982330800000000000000
+      internalID: 3686372087292576194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dark_Purple_Gothic_Status_Bar_13
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 215
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c1e21f823c9a1a50800000000000000
+      internalID: 6492673553770668484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Dark_Purple_Gothic_Status_Bar_0: -7057007602254780875
+      Dark_Purple_Gothic_Status_Bar_1: 2477998420876837995
+      Dark_Purple_Gothic_Status_Bar_10: -2391685250191678565
+      Dark_Purple_Gothic_Status_Bar_11: -8759105564414058261
+      Dark_Purple_Gothic_Status_Bar_12: 3686372087292576194
+      Dark_Purple_Gothic_Status_Bar_13: 6492673553770668484
+      Dark_Purple_Gothic_Status_Bar_2: 4925062965582318087
+      Dark_Purple_Gothic_Status_Bar_3: -1314626648611220617
+      Dark_Purple_Gothic_Status_Bar_4: -6091693295957383199
+      Dark_Purple_Gothic_Status_Bar_5: -3033323893973344732
+      Dark_Purple_Gothic_Status_Bar_6: -4891765870894122617
+      Dark_Purple_Gothic_Status_Bar_7: 2493757231080321108
+      Dark_Purple_Gothic_Status_Bar_8: -788685133755279194
+      Dark_Purple_Gothic_Status_Bar_9: -3915916059223152970
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

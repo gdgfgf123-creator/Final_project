@@ -31,7 +31,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 5.5459, y: -3.5959, z: 0}
-  m_LocalScale: {x: 0.10956027, y: 0.114149734, z: 0.26155907}
+  m_LocalScale: {x: 0.061141204, y: 0.0637024, z: 0.14596565}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 0}
@@ -136,9 +136,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyBullet
   speed: 5
-  lifeTime: 2.5
+  lifeTime: 3
   damage: 1
-  directionVisual: {fileID: 0}
+  directionVisual: {fileID: 496805571868097977}
   spriteAngleOffset: 0
 --- !u!68 &4181859325859144502
 EdgeCollider2D:
@@ -214,4 +214,4 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ProjectileFaceDirection
   visual: {fileID: 496805571868097977}
-  angleOffset: -90
+  angleOffset: 180
