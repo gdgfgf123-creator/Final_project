@@ -12607,62 +12607,961 @@ MonoBehaviour:
     bossPortrait: {fileID: 3010309575472349424, guid: ae09d51e13868c247a5e649b9fc06cba, type: 3}
     hp80:
       introductionLines:
-      - characterName: Datura
-        text: "\u0E2B\u0E19\u0E48\u0E27\u0E22\u0E01\u0E49\u0E32\u0E19\u0E02\u0E32\u0E41\u0E02\u0E47\u0E07\u0E14\u0E35 "
+      - characterName: Victoria
+        text: "หน่วยก้านขาแข็งดี การสู้กับเธอนี่ไม่ทำให้ฉันผิดหวังเลย"
         showPlayer: 1
         showCharacter: 1
-        isPlayerSpeaking: 1
+        isPlayerSpeaking: 0
         characterPortrait: {fileID: 0}
-      - characterName: Datura
-        text: "\u0E01\u0E32\u0E23\u0E2A\u0E39\u0E49\u0E01\u0E31\u0E1A\u0E40\u0E18\u0E2D\u0E19\u0E35\u0E48\u0E44\u0E21\u0E48\u0E17\u0E33\u0E43\u0E2B\u0E49\u0E09\u0E31\u0E19\u0E1C\u0E34\u0E14\u0E2B\u0E27\u0E31\u0E07\u0E40\u0E25\u0E22"
+      - characterName: Victoria
+        text: "สมแล้วจริง ๆ ที่เธอคนนั้นมาให้ฉันลองทดสอบ"
         showPlayer: 1
         showCharacter: 1
         isPlayerSpeaking: 0
         characterPortrait: {fileID: 0}
       - characterName: Zom
-        text: "(\u0E08\u0E30\u0E15\u0E2D\u0E1A\u0E27\u0E48\u0E32\u0E2D\u0E30\u0E44\u0E23\u0E14\u0E35\u0E19\u0E30)"
+        text: "(จะตอบว่าอะไรดีนะ)"
         showPlayer: 1
         showCharacter: 1
         isPlayerSpeaking: 1
         characterPortrait: {fileID: 0}
-      question: "\u0E2B\u0E19\u0E48\u0E27\u0E22\u0E01\u0E49\u0E32\u0E19\u0E02\u0E32\u0E41\u0E02\u0E47\u0E07\u0E14\u0E35
-        \u0E01\u0E32\u0E23\u0E2A\u0E39\u0E49\u0E01\u0E31\u0E1A\u0E40\u0E18\u0E2D\u0E19\u0E35\u0E48\u0E44\u0E21\u0E48\u0E17\u0E33\u0E43\u0E2B\u0E49\u0E09\u0E31\u0E19\u0E1C\u0E34\u0E14\u0E2B\u0E27\u0E31\u0E07\u0E40\u0E25\u0E22\n\u0E2A\u0E21\u0E41\u0E25\u0E49\u0E27\u0E08\u0E23\u0E34\u0E07
-        \u0E46 \u0E17\u0E35\u0E48\u0E40\u0E18\u0E2D\u0E04\u0E19\u0E19\u0E31\u0E49\u0E19\u0E21\u0E32\u0E43\u0E2B\u0E49\u0E09\u0E31\u0E19\u0E25\u0E2D\u0E07\u0E17\u0E14\u0E2A\u0E2D\u0E1A"
-      perfectAnswer: "\u0E0A\u0E21\u0E2D\u0E22\u0E48\u0E32\u0E07\u0E07\u0E35\u0E49\u0E16\u0E49\u0E32\u0E07\u0E31\u0E49\u0E19\u0E09\u0E31\u0E19\u0E01\u0E47\u0E02\u0E2D\u0E42\u0E22\u0E19\u0E04\u0E37\u0E19\u0E01\u0E25\u0E31\u0E1A\u0E44\u0E1B\u0E1A\u0E49\u0E32\u0E07\u0E01\u0E47\u0E41\u0E25\u0E49\u0E27\u0E01\u0E31\u0E19! "
-      perfectDialogue: []
-      goodAnswer: "\u0E2B\u0E47\u0E19\u0E07\u0E35\u0E49\u0E09\u0E31\u0E19\u0E01\u0E47\u0E2D\u0E2D\u0E01\u0E01\u0E33\u0E25\u0E31\u0E07\u0E40\u0E1B\u0E47\u0E19\u0E1B\u0E23\u0E30\u0E08\u0E33\u0E19\u0E30 "
-      goodDialogue: []
-      badAnswer: "\u0E16\u0E49\u0E32\u0E04\u0E38\u0E13\u0E41\u0E02\u0E47\u0E07\u0E41\u0E01\u0E23\u0E48\u0E07\u0E41\u0E25\u0E30\u0E2A\u0E38\u0E14\u0E22\u0E2D\u0E14!
-        \u0E41\u0E15\u0E48\u0E17\u0E33\u0E44\u0E21...?"
-      badDialogue: []
+      question: "(จะตอบว่าอะไรดีนะ)"
+      perfectAnswer: "ชมอย่างงี้ถ้างั้นฉันก็ขอโยนคืนกลับไปบ้างก็แล้วกัน!"
+      perfectDialogue:
+      - characterName: Zom
+        text: "ชมอย่างงี้ถ้างั้นฉันก็ขอโยนคืนกลับไปบ้างก็แล้วกัน!"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "วิกโตเลียเธอน่ะ แข็งแกร่งมาก ๆ เลย ไม่สิอาจจะแข็งแกร่งที่สุด เท่าที่เคยเจอมาทั้งชีวิตเลย"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "ทั้งท่วงท่าการออกท่าโจมตีที่มั่นคงและสวยงาม"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Victoria
+        text: "ขอบใจสำหรับคำชมก็แล้วกัน แต่อย่าประมาทนักล่ะ ซอม"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "เธอเองก็เช่นกันอย่าประมาณนักล่ะ!"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      goodAnswer: "เห็นงี้ฉันก็ออกกำลังเป็นประจำนะ"
+      goodDialogue:
+      - characterName: Zom
+        text: "อยู่แล้ว! เห็นงี้ฉันก็ออกกำลังเป็นประจำนะ"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Victoria
+        text: "ออกกำลังกายเป็นประจำสินะ...มีตรงไหนเป็นพิเศษไหมล่ะ?"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "ชอบเล่นช่วงแขนน่ะ แต่เขาเรียกว่าอะไรกันนะ"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Victoria
+        text: "ถ้าช่วงต้นแขนเขาเรียกว่า Biceps"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "ใช่ ๆ ตรงนั้นแหละ!"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      badAnswer: "ถ้าคุณแข็งแกร่งและสุดยอด! แต่ทำไม...?"
+      badDialogue:
+      - characterName: Zom
+        text: "ถ้าวิกโตเลียแข็งแกร่งและสุดยอด! ขนาดนี้ แต่ทำไม..."
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Victoria
+        text: "แต่ทำไมเหรอ?"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "ทำไมเจ้าหน้าที่รักษาความปลอดภัยมันดู...เออ"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Victoria
+        text: "พวกเขาดูอ่อนแอใช่ไหมล่ะ?"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "อืม ใช่"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Victoria
+        text: "ฉันเป็นคนซ้อมพวกเขาเองแหละ"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "คงจะลำบากแย่เลยสินะ"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Victoria
+        text: "ไม่หรอก...พวกเขาก็ค่อย ๆ พัฒนาขึ้น"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Victoria
+        text: "แต่มันก็อาจจะเป็นเพราะตัวฉันเอง ที่คาดหวังพวกเขามากเกินไปก็ได้"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
       choice1: 0
       choice2: 1
       choice3: 2
     hp50:
-      introductionLines: []
-      question: "\u0E16\u0E49\u0E32\u0E27\u0E34\u0E01\u0E42\u0E15\u0E40\u0E25\u0E35\u0E22\u0E41\u0E02\u0E47\u0E07\u0E41\u0E01\u0E23\u0E48\u0E07\u0E41\u0E25\u0E30\u0E2A\u0E38\u0E14\u0E22\u0E2D\u0E14!
-        \u0E02\u0E19\u0E32\u0E14\u0E19\u0E35\u0E49 \u0E41\u0E15\u0E48\u0E17\u0E33\u0E44\u0E21..."
-      perfectAnswer: 
-      perfectDialogue: []
-      goodAnswer: 
-      goodDialogue: []
-      badAnswer: 
-      badDialogue: []
-      choice1: 0
+      introductionLines:
+      - characterName: Victoria
+        text: "ฉันมีหลายเรื่องที่รู้เกี่ยวกับนายจากใครบางคน แต่ก็มีหลายเรื่องที่ยังไม่รู้เหมือนกัน"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Victoria
+        text: "ดังนั้นฉันขอถามได้ไหม?"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "(จะตอบว่าอะไรดีนะ)"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      question: "(จะตอบว่าอะไรดีนะ)"
+      perfectAnswer: "ได้อยู่แล้ว! อยากรู้เรื่องอะไรถามมาได้เลย"
+      perfectDialogue:
+      - characterName: Zom
+        text: "ได้อยู่สิ! ถามมาได้เลย"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Victoria
+        text: "ซอมรู้จักสงครามปราบภัยสรรพชีวิตไหม?"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "จริง ๆ ฉันก็พึ่งได้ยินมาเมื่อไม่นานมานี้เอง ในสงครามครั้งนั้นมันมีอะไรกันแน่?"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Victoria
+        text: "ครั้งหนึ่งในฐานะคนเป็น ฉันเคยต่อสู้ในสงครามครั้งนั้นร่วมกับทุกเผ่าพันธุ์เข้าขัดขวางดอกเตอร์โซมา"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "วิกโตเลียเคยอยู่ในสงครามสินะ"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Victoria
+        text: "ใช่ เป็นหัวหน้าอัศวินน่ะ แต่ก็เสียชีวิต"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "เสียใจด้วยนะครับ"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Victoria
+        text: "ไม่ต้องเสียใจหรอก เรื่องมันก็ผ่านมานานมากแล้ว...ใช่ไหมล่ะซอม?"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "ใช่...อะไรนะ?"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Victoria
+        text: "กลายเป็นคนใหม่แล้วสินะ"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "วิกโตเลียรู้จักฉันในอดีตเหรอ? หรือว่าฉันจะเคยอยู่ในตอนที่..."
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Victoria
+        text: "เปล่าหรอก ฉันไม่รู้จักเธอ เรามาสู้กันต่อเถอะ"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      goodAnswer: "จะตอบเท่าที่รู้ก็แล้วกัน"
+      goodDialogue:
+      - characterName: Zom
+        text: "จะตอบเท่าที่รู้ก็แล้วกัน"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Victoria
+        text: "ทำไมสีผิวนายเป็นสีเทาล่ะ?"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "ร่างกายของผมตั้งแต่ลืมตาก็สีผิวแตกต่างจากซอมบี้ทั่วไปซึ่งเอาจริง ๆ ปัจจุบันตัวฉันเองก็ยังคงสงสัยอยู่"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Victoria
+        text: "นายอาจจะไม่ใช่ซอมบี้ก็ได้นะ แต่อาจจะเป็นอะไรที่ใกล้เคียงมนุษย์มากกว่า"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "ใกล้เคียงมนุษย์มากกว่า..."
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Victoria
+        text: "ฉันเองก็ไม่รู้เหมือนกันหรอก"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      badAnswer: "มาเป็นที่รักกันก่อนสิเดี๋ยวจะบอกให้"
+      badDialogue:
+      - characterName: Zom
+        text: "มาเป็นคนรักของฉันก่อนสิ!"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Victoria
+        text: "อะไรกันล่ะนั่น?"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "ก็ถ้ามาเป็นฉันจะบอกให้แบบหมดเปลือกยังไงล่ะ"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Victoria
+        text: "งั้นเหรอ? ฉันคิดว่ามีวิธีที่ง่ายกว่านั้นนะ"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "วิธีอะไรเอ่ย?"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Victoria
+        text: "ง่าย ๆ เลย ก็ใช้มือง้างปากนายไงซอม"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "อุ้ย"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      choice1: 2
+      choice2: 0
+      choice3: 1
+    hp30:
+      introductionLines:
+      - characterName: Victoria
+        text: "บททดสอบจวนจะจบเต็มทนแล้วนะ"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Victoria
+        text: "ซอม เธอสนใจมาเป็นเจ้าหน้าที่รักษาความปลอดภัยไหมล่ะ"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "(จะตอบว่าอะไรดีนะ)"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      question: "(จะตอบว่าอะไรดีนะ)"
+      perfectAnswer: "ขอโทษทีนะ"
+      perfectDialogue:
+      - characterName: Zom
+        text: "ขอโทษด้วยนะ ผมคิดว่างานนี้คงไม่เหมาะกับฉันหรอก"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Victoria
+        text: "ทำไมคิดอย่างงั้นกันล่ะ?"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "ฉันเป็นคนรักอิสระน่ะ หากว่ามาจมปรักกับงานที่จะต้องอยู่สถานที่เดิม ๆ ก็คงเฉาเป็นแน่"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Victoria
+        text: "น่าเสียดายจริง ๆ แต่ยอมรับได้"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Victoria
+        text: "เธอน่ะ ซื่อตรงกับความรู้สึกตัวเองมากเลยนะ"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "อืม! ก็เพราะว่าไม่ต้องการให้ตัวเองตัดสินใจผิดพลาดยังไงล่ะ"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Victoria
+        text: "หวังว่ามันจะเป็นอย่างงั้นต่อไปนะ"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      goodAnswer: "เอาสิ!"
+      goodDialogue:
+      - characterName: Zom
+        text: "เอาสิ!"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Victoria
+        text: "ตอบแบบไม่คิดเลยนะ"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "ฉันก็คิดว่าการได้เป็นเจ้าหน้าที่รักษาความปลอดภัยมันน่าสนุกออก"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Victoria
+        text: "น่าสนุก?"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "อืม การวิ่งไล่จับน่ะสนุกสุด ๆ ไปเลยไม่ใช่รึไง"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Victoria
+        text: "ฮ่าฮ่า ก็สนุกจริง ๆ นั่นแหละ"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      badAnswer: "ไม่รู้สิ"
+      badDialogue:
+      - characterName: Zom
+        text: "ไม่รู้สิ มันก็น่าอยู่หรอกนะ แต่ว่า..."
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Victoria
+        text: "แต่ว่าอะไรเหรอ?"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "ผมยังคิดไม่ออกน่ะว่าการจมปรักกับสถานที่เดิมนี้มันจะดีไหม?"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Victoria
+        text: "เจ้าหน้าที่รักษาความปลอดภัยเราไม่ต้องการความลังเลหรอกนะ"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "นั่นสินะ มันก็คงไม่เหมาะกับผมจริง ๆ"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      choice1: 1
+      choice2: 2
+      choice3: 0
+  - bossClassName: Datura
+    bossDisplayName: Datura
+    bossPortrait: {fileID: 4352491230817664102, guid: 7ece33efff78cb24aab08e219a19d661, type: 3}
+    hp80:
+      introductionLines:
+      - characterName: Datura
+        text: "ได้แค่นี้เรอะ กระจอกแท้~ ให้เดายัยสมองกล้ามคงออมมือให้ล่ะสิ"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "(จะตอบว่าอะไรดีนะ)"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      question: "(จะตอบว่าอะไรดีนะ)"
+      perfectAnswer: "ฉันเองก็ยังไม่เอาจริงเหมือนกันนะ"
+      perfectDialogue:
+      - characterName: Zom
+        text: "ฉันเองก็ยังไม่เอาจริงเหมือนกันนะ"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Datura
+        text: "ขี้โม้กันโต้ง ๆ เลยเนี่ยนะ"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "โกหกจริงไหมน่า~ อยากรู้ไหมล่ะ"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Datura
+        text: "ไม่อยากรู้จักเลย~"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "ก็ต้องรู้แล้วล่ะ~"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Datura
+        text: "แกนี่... สู้มือดีวะ วะ ฮ่า ฮ่า"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "แหงอยู่แล้ว!"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Datura
+        text: "ชักจะสนุกขึ้นมาแล้วสิ"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      goodAnswer: "แล้วคนสวยจะออมมือให้ฉันบ้างไหมล่ะ?"
+      goodDialogue:
+      - characterName: Zom
+        text: "แล้วคนสวย..."
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Datura
+        text: "ฮ่ะ?"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "จะออมมือให้ฉันบ้างได้ไหมล่ะ?"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Datura
+        text: "พูดบ้าอะไรของแกวะ ขนลุกเป็นบ้า"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "ก็แหม ดาทูล่าออกจะดูเก่งขนาดนี้จะไม่ออมให้ซอมบี้ที่ดูอ่อนแอคนนี้จริง ๆ เหรอ?"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Datura
+        text: "ซอมบี้? ซอมบี้บ้านเตี่ยเอ็งสิ แกไม่ใช่ซอมบี้ด้วยซ้ำอันตรายกว่านั้นเยอะ! มนุษย์ดัดแปลงต่างหาก! มนุษย์ดัดแปลงน่ะ!"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "มนุษย์ดัดแปลง!? เอ่อ...มันคืออะไรอ่ะ?"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Datura
+        text: "มนุษย์ที่ถูกดัดแปลงร่างกายมาด้วยกรรมวิธีพิศดาลต่าง ๆ โดยใช้ทั้งเวทมนตร์และวิทยาศาสตร์ก็ตาม"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Datura
+        text: "ปัจจุบันการกลายเป็นมนุษย์ดัดแปลงถือว่าผิดศีลธรรม และผิดกฏหมายสากลเนื่องด้วยเพราะความอันตรายของมันในสงครามปราบภัยสรรพชีวิต"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "อันตราย?"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Datura
+        text: "ดอกเตอร์โซมาเคยได้ยินชื่อนี้ไหมล่ะ?"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "วิกตอเลียเล่าให้ฟังแล้วล่ะ"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Datura
+        text: "เขาดัดแปลงร่างกายตนเองให้กลายเป็นมนุษย์ดัดแปลงยังไงล่ะ"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "จะเปรียบฉันว่าเป็นเหมือนเขางั้นเหรอ?"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Datura
+        text: "จะเปรียบฉันเหมือนเขางั้นเหรอ บรา ๆ ถามมากน่ารำคาญ"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Datura
+        text: "(พูดมาได้แค่เหมือน...เอาฮาชัด ๆ)"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      badAnswer: "ไม่ใช่ซะหน่อย!"
+      badDialogue:
+      - characterName: Zom
+        text: "ไม่ใช่ซะหน่อย! เธอน่ะสู้กับฉันอย่างสุดฝีมือเลยล่ะจะบอกให้!"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Datura
+        text: "อ่อ เหรอ... ถ้างั้นยัยคงจะสตอเบอแหลน่าดู"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "ดูท่าเธอจะไม่สนิทกับวิกตอเลียสินะ"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Datura
+        text: "ฮึ ฮา ฮ่า ฮ่า ฮา ก้ากเลยวะ สนิทอ่อ อย่าใช้คำพูดนั้นกับพวกเราจะดีกว่าเนอะ คลื่นไส้แทร่"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      choice1: 2
       choice2: 1
+      choice3: 0
+    hp50:
+      introductionLines:
+      - characterName: Datura
+        text: "สมแล้วที่เป็นผลงานชิ้นเอกอันไร้ที่ติร่างกายที่เป็นมนุษย์ดัดแปลงทนทานสมคำล่ำลือจริง ๆ"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Datura
+        text: "เอาซะ ฉันอยากตรวจสอบมันจริง ๆ ว่าภายใต้ผลงานชิ้นจะมีอะไรบ้างกันนะ ฮุฮุ"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "(จะตอบว่าอะไรดีนะ)"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      question: "(จะตอบว่าอะไรดีนะ)"
+      perfectAnswer: "บ้าป่ะเนี่ย!"
+      perfectDialogue:
+      - characterName: Zom
+        text: "เธอเป็นบ้าป่ะเนี่ย!"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Datura
+        text: "ชมกันงี้ฉันก็เขินเป็นนะ"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "เขิน ทั้ง ๆ ที่ฉันบอกว่าเธอบ้าอ่ะนะ?"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Datura
+        text: "แน่นอนสิ สำหรับฉันนั่นเป็นคำชม ไม่สิ...เหมือนกับแรงผลักดันเลยล่ะ"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Datura
+        text: "ส่วนหนึ่งเหตุผลที่ฉันชอบการทดลองเพราะพอได้ดูหนูทดลองโดนย่ำยีแล้วมันกร้าวใจยังไงล่ะ!"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "โรคจิตชัด ๆ"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Datura
+        text: "ชมอีก ๆ"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      goodAnswer: "ก็ลองดูสิ"
+      goodDialogue:
+      - characterName: Zom
+        text: "ก็ลองดูสิ ถ้าเธอชนะฉันอ่ะนะ!"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Datura
+        text: "สัญญาใจรึไง? หืม?"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "ก็ไม่เคยโกหกอยู่แล้ว"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Datura
+        text: "เอาสิ งั้นเรามาเดินพันกัน ถ้านายชนะฉันจะบอกความจริงเกี่ยวกับการทดสอบให้ฟัง กลับกันถ้านายแพ้ก็จงกลายเป็นหนูทดลองของฉันซะ"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "ได้เลยฉันขอรับการเดิมพัน!"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      badAnswer: "เอาสิ"
+      badDialogue:
+      - characterName: Zom
+        text: "ก็เอาสิ! อยากจะทำอะไรกับร่างนี้ก็เชิญเลย"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Datura
+        text: "เหอะ... ตอนนี้ไม่เอาแล้วอ่ะ"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "เอ้า!? ไหงงั้นล่ะ"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Datura
+        text: "ก็คือว่า... ปกตินะน่ะ เหยื่อเวลามันถูกกดดันมันก็ต้องแบบขัดขืน ไม่ก็ต้องดิ้นรนสุดชีวิตอะไรอย่างงั้น"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Datura
+        text: "แต่ดูสิ แกยอมเสียง่ายดายแบบนี้อารมณ์ที่พลุ่งพล่านมันมอดหมดจด"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      choice1: 1
+      choice2: 0
       choice3: 2
-    hp20:
-      introductionLines: []
-      question: 
-      perfectAnswer: 
-      perfectDialogue: []
-      goodAnswer: 
-      goodDialogue: []
-      badAnswer: 
-      badDialogue: []
-      choice1: 0
-      choice2: 1
-      choice3: 2
+    hp30:
+      introductionLines:
+      - characterName: Zom
+        text: "แว่นนั่นคงชอบมากเลยสินะ"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Datura
+        text: "คิดว่าตัวเองจะชนะก็เลยประมาทรึไง?"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "(จะตอบว่าอะไรดีนะ)"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      question: "(จะตอบว่าอะไรดีนะ)"
+      perfectAnswer: "เปล่าเลย แค่แว่นน่ะดูเหมาะกับเธอ"
+      perfectDialogue:
+      - characterName: Zom
+        text: "เปล่านะ แค่แว่นมันดูเหมาะกับเธอจริง ๆ นี่นา"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Datura
+        text: "แหงแซะ"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Datura
+        text: "แว่นตาอันนี้น่ะ ถูกสร้างขึ้นอย่างปรานีธเพื่อฉันโดยเฉพาะเลยนี่นา มูลค่าของมันมากพอจะซื้อวงกตนี้ต่อจากเอสเตอร์ได้เลยล่ะ"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "(ซื้อวงกตได้ราคามันจะขนาดไหนกัน)"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Datura
+        text: "เสียดายที่ประกันมันสุดแค่ 1000 ปี"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "เธอรวยขนาดนั้นเลยเหรอ?"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Datura
+        text: "ฉันน่ะเห็นงี้ก็เป็นแวมไพร์ชั้นสูงเชียวนะ"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Datura
+        text: "ตอนนั้นได้เงินจากที่บ้านมหาศาลเลย แต่สุดท้ายส่วนใหญ่ก็ไปทุ่มกับการวิจัยจนต้องไปนอนข้างถนน"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Datura
+        text: "สุดท้ายเอสเตอร์ก็ได้ไปเจอเข้า ก็เลยให้ฉันมาอาศัยที่นี่ เอสเตอร์เป็นเด็กดีสุด ๆ เลยล่ะ"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Datura
+        text: "ตอนนี้ก็กลับมาอู่ฟู้ได้เพราะขายสิทธิบัตรรวยไปยันชาติหน้าแถมยังมีคนดูแลอีกต่างหาก"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "คนดูแลหมายถึงนักวิจัยคนอื่นสินะ"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Datura
+        text: "ใครพูดถึงเจ้าพวกนั้นกัน แต่ขอบคุณที่ทำให้นึกเรื่องเก่า ๆ ได้ก็แล้วกัน"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      goodAnswer: "ไม่ใช่แว่นสายตาสินะ"
+      goodDialogue:
+      - characterName: Zom
+        text: "ไม่ใช่แว่นสายตาสินะ"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Datura
+        text: "ดูออกง่ายขนาดนั้นเลยเหรอ?"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "ก็เธอสู้ได้สุดยอดเลยนิ ทั้งที่ไม่ได้ใส่มันด้วยซ้ำนี่นา"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Datura
+        text: "มันมีเหตุผลอยู่น่ะที่ฉันใส่มันก็เพราะว่า... ใครบางคนชอบมันน่ะสิ"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Datura
+        text: "บ้าเอ้ยอธิบายยากจริง! ไม่พูดแล้ว"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "(เอาใจยากจริงนะ)"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      badAnswer: "จะถามนิดถามหน่อยจะเป็นอะไรไป"
+      badDialogue:
+      - characterName: Zom
+        text: "ถามนิดถามหน่อยจะเป็นอะไรเล่า?"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Datura
+        text: "การถามเยอะแยะกับผู้หญิงน่ะ รู้ไหมว่ามันน่ารำคาญแค่ไหน?"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Datura
+        text: "เป็นผู้ชายก็หัดทำตัวฉลาดแล้วเข้าใจด้วยตัวเองบ้างไม่ได้รึไง?"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "ขอโทษครับ"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Datura
+        text: "ใสเจียเสียใจ ไร้ความเมตตาย่ะ"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      choice1: 1
+      choice2: 2
+      choice3: 0
 --- !u!1 &1562440123
 GameObject:
   m_ObjectHideFlags: 0
