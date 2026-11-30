@@ -70,6 +70,7 @@ public class BossChoiceDialogue : Dialogue
         public ChoiceData hp80 = new ChoiceData();
         public ChoiceData hp50 = new ChoiceData();
         public ChoiceData hp20 = new ChoiceData();
+        public ChoiceData hp30 = new ChoiceData();
     }
 
     private enum DialogueState
@@ -149,7 +150,7 @@ public class BossChoiceDialogue : Dialogue
         if (data == null)
         {
             Debug.LogWarning(
-                "��辺 Boss Choice �ͧ " +
+                "äÁè¾º Boss Choice ¢Í§ " +
                 boss.GetType().Name,
                 this
             );
@@ -167,7 +168,7 @@ public class BossChoiceDialogue : Dialogue
             choice.choice2 == choice.choice3)
         {
             Debug.LogError(
-                "Choice Order ��ͧ����ӡѹ",
+                "Choice Order µéÍ§äÁè«éÓ¡Ñ¹",
                 this
             );
 
@@ -232,6 +233,9 @@ public class BossChoiceDialogue : Dialogue
 
             case 20:
                 return data.hp20;
+
+            case 30:
+                return data.hp30;
 
             default:
                 return null;

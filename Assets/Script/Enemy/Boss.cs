@@ -44,6 +44,15 @@ public abstract class Boss : Enemy
 
     private readonly int[] choiceThresholds = { 80, 50, 20 };
 
+    // Victoria and Datura use the final dialogue at 30% HP.
+    private int GetChoiceThreshold(int index)
+    {
+        if (index == 2 && (GetType().Name == "VictoriaBoss" || GetType().Name == "Datura"))
+            return 30;
+
+        return choiceThresholds[index];
+    }
+
     private int nextChoiceIndex;
     private int startingHP;
 
@@ -304,7 +313,7 @@ public abstract class Boss : Enemy
         if (nextChoiceIndex < choiceThresholds.Length &&
             bossChoiceDialogue != null)
         {
-            int percent = choiceThresholds[nextChoiceIndex];
+            int percent = GetChoiceThreshold(nextChoiceIndex);
 
             int thresholdHP = Mathf.Max(
                 1,
