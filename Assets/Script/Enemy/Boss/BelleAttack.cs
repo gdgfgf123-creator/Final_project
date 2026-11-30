@@ -173,33 +173,47 @@ public class BelleAttack : BossAttack
 
     private IEnumerator Blink()
     {
-        if (blinkPoints == null || blinkPoints.Length == 0)
+        if (currentBoss == null ||
+            blinkPoints == null ||
+            blinkPoints.Length == 0)
             yield break;
 
-        Rigidbody2D rb =
-            currentBoss.GetComponent<Rigidbody2D>();
+        BelleBlinkEffect blinkEffect =
+            currentBoss.GetComponent<BelleBlinkEffect>();
+
+        if (blinkEffect == null)
+        {
+            Debug.LogWarning("Belle Blink Effect is missing.");
+            yield break;
+        }
+
+        int previousIndex = -1;
 
         for (int i = 0; i < repeatCount; i++)
         {
-            yield return new WaitForSeconds(blinkDelay);
-
             if (currentBoss == null)
                 yield break;
 
-            Transform point = blinkPoints[
-                Random.Range(0, blinkPoints.Length)
-            ];
+            int index = Random.Range(0, blinkPoints.Length);
+
+            // ป้องกันวาร์ปไปจุดเดิมติดกัน
+            if (blinkPoints.Length > 1 &&
+                index == previousIndex)
+            {
+                index = (index + 1) % blinkPoints.Length;
+            }
+
+            Transform point = blinkPoints[index];
 
             if (point == null)
                 continue;
 
-            Vector3 position = point.position;
-            position.z = currentBoss.transform.position.z;
+            // หายตัวและปรากฏตัวพร้อม Effect
+            yield return blinkEffect.PlayBlink(point.position);
 
-            if (rb != null)
-                rb.position = position;
-            else
-                currentBoss.transform.position = position;
+            previousIndex = index;
+
+            yield return new WaitForSeconds(blinkDelay);
         }
     }
 

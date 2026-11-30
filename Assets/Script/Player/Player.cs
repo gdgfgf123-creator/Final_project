@@ -21,14 +21,20 @@ public class Player : MonoBehaviour
     [Header("Shield")]
     [SerializeField] private GraveShield graveShield;
 
+    [Header("Status Effects")]
+    [SerializeField] private SlowStatus slowStatus;
+
     [Header("Invincibility Effect")]
     [SerializeField] private SpriteRenderer playerSprite;
     [SerializeField, Min(0.02f)] private float blinkInterval = 0.1f;
 
+    [Header("Game Over")]
+    [SerializeField] private GameOverUI gameOverUI;
+
     private float nextDamageTime;
     private Coroutine blinkCoroutine;
     private Color normalColor;
-    [SerializeField] private GameOverUI gameOverUI;
+
     private void Awake()
     {
         if (playerSprite == null)
@@ -39,12 +45,21 @@ public class Player : MonoBehaviour
 
         if (graveShield == null)
             graveShield = GetComponent<GraveShield>();
+
+        if (slowStatus == null)
+            slowStatus = GetComponent<SlowStatus>();
     }
 
     public void Move(Vector2 direction)
     {
-        if (movement != null)
-            movement.MovePlayer(direction);
+        if (movement == null)
+            return;
+
+        float multiplier = slowStatus != null
+            ? slowStatus.SpeedMultiplier
+            : 1f;
+
+        movement.MovePlayer(direction * multiplier);
     }
 
     public void BasicAttack()
@@ -55,19 +70,27 @@ public class Player : MonoBehaviour
 
     public void SwitchPower(int slot)
     {
+        selectedPower = slot;
     }
 
     public void TakeDamage(int amount)
     {
         if (currentHP <= 0 || amount <= 0)
             return;
-        if (graveShield != null && graveShield.IsShieldActive)
+
+        if (graveShield != null &&
+            graveShield.IsShieldActive)
             return;
+
         if (Time.time < nextDamageTime)
             return;
 
         nextDamageTime = Time.time + invincibleTime;
-        currentHP = Mathf.Max(0, currentHP - amount);
+
+        currentHP = Mathf.Max(
+            0,
+            currentHP - amount
+        );
 
         Debug.Log("Player HP: " + currentHP);
 
@@ -88,8 +111,12 @@ public class Player : MonoBehaviour
             blinkCoroutine = null;
         }
 
-        if (playerSprite != null && invincibleTime > 0f)
-            blinkCoroutine = StartCoroutine(BlinkWhileInvincible());
+        if (playerSprite != null &&
+            invincibleTime > 0f)
+        {
+            blinkCoroutine =
+                StartCoroutine(BlinkWhileInvincible());
+        }
     }
 
     private IEnumerator BlinkWhileInvincible()
@@ -98,14 +125,20 @@ public class Player : MonoBehaviour
         fadedColor.a *= 0.25f;
 
         bool faded = true;
-        float interval = Mathf.Max(0.02f, blinkInterval);
+
+        float interval =
+            Mathf.Max(0.02f, blinkInterval);
 
         while (Time.time < nextDamageTime)
         {
-            playerSprite.color = faded ? fadedColor : normalColor;
+            playerSprite.color = faded
+                ? fadedColor
+                : normalColor;
+
             faded = !faded;
 
-            float remainingTime = nextDamageTime - Time.time;
+            float remainingTime =
+                nextDamageTime - Time.time;
 
             yield return new WaitForSeconds(
                 Mathf.Min(interval, remainingTime)
@@ -121,7 +154,10 @@ public class Player : MonoBehaviour
         if (currentHP <= 0 || amount <= 0)
             return;
 
-        currentHP = Mathf.Min(maxHP, currentHP + amount);
+        currentHP = Mathf.Min(
+            maxHP,
+            currentHP + amount
+        );
 
         Debug.Log("Player HP: " + currentHP);
     }
