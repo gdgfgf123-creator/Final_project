@@ -1,13 +1,10 @@
 fileFormatVersion: 2
-guid: c2ee23dbf4aa2e44580a7be993aa154f
+guid: 70ad654f3a40470429cfe6e2945960a1
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -8727915533206654756
-    second: 9c2b8d23-cda3-4b5d-a513-7551535e941d_0
-  - first:
-      213: -7866829778319620219
-    second: 9c2b8d23-cda3-4b5d-a513-7551535e941d_1
+      213: -6442323577618209043
+    second: hp_bar_empty_full_nobg_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -116,13 +113,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: 9c2b8d23-cda3-4b5d-a513-7551535e941d_0
+      name: hp_bar_empty_full_nobg_0
       rect:
         serializedVersion: 2
-        x: 122
-        y: 19
-        width: 831
-        height: 1486
+        x: 0
+        y: 0
+        width: 573
+        height: 133
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -131,30 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: cd07a95a01730e680800000000000000
-      internalID: -8727915533206654756
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 9c2b8d23-cda3-4b5d-a513-7551535e941d_1
-      rect:
-        serializedVersion: 2
-        x: 214
-        y: 686
-        width: 11
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5874bc23ff763d290800000000000000
-      internalID: -7866829778319620219
+      spriteID: de661fbc6d44896a0800000000000000
+      internalID: -6442323577618209043
       vertices: []
       indices: 
       edges: []
@@ -173,8 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      9c2b8d23-cda3-4b5d-a513-7551535e941d_0: -8727915533206654756
-      9c2b8d23-cda3-4b5d-a513-7551535e941d_1: -7866829778319620219
+      hp_bar_empty_full_nobg_0: -6442323577618209043
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

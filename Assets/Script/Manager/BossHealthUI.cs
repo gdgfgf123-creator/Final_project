@@ -3,17 +3,34 @@ using UnityEngine.UI;
 
 public class BossHealthUI : MonoBehaviour
 {
+    [Header("Boss Health UI")]
     [SerializeField] private GameObject bossHealthPanel;
     [SerializeField] private Slider hpSlider;
     [SerializeField] private Boss sceneBoss;
+
+    [Header("UI Images")]
+    [SerializeField] private Image frameImage;
+    [SerializeField] private Image fillImage;
+
+    [Header("Phase 1 - Blue")]
+    [SerializeField] private Sprite phaseOneFrame;
+    [SerializeField] private Sprite phaseOneFill;
+
+    [Header("Phase 2 - Red")]
+    [SerializeField] private Sprite phaseTwoFrame;
+    [SerializeField] private Sprite phaseTwoFill;
+
     private Boss targetBoss;
 
     private void Awake()
     {
-        if (bossHealthPanel == null || hpSlider == null)
+        if (bossHealthPanel == null ||
+            hpSlider == null ||
+            frameImage == null ||
+            fillImage == null)
         {
             Debug.LogError(
-                "BossHealthUI: ยังไม่ได้ใส่ Boss Health Panel หรือ HP Slider",
+                "BossHealthUI: ใส่ Inspector ให้ครบ",
                 this
             );
 
@@ -21,11 +38,10 @@ public class BossHealthUI : MonoBehaviour
             return;
         }
 
-        // สคริปต์ต้องอยู่บน Canvas หรือ Object นอก Panel
         if (transform.IsChildOf(bossHealthPanel.transform))
         {
             Debug.LogError(
-                "ย้าย BossHealthUI ไปไว้บน Canvas ที่อยู่นอก BossHealthPanel",
+                "ย้าย BossHealthUI ออกมานอก Panel",
                 this
             );
 
@@ -44,45 +60,69 @@ public class BossHealthUI : MonoBehaviour
 
     public void Show(Boss boss)
     {
-        if (boss == null || bossHealthPanel == null || hpSlider == null)
-        {
-            Debug.LogError(
-                "BossHealthUI: ตรวจ Boss, Boss Health Panel และ HP Slider",
-                this
-            );
+        if (!enabled || boss == null)
             return;
-        }
 
         targetBoss = boss;
 
         hpSlider.minValue = 0;
-        hpSlider.maxValue = Mathf.Max(1, boss.CurrentHP);
+        hpSlider.maxValue = Mathf.Max(1, boss.MaxHP);
         hpSlider.wholeNumbers = true;
         hpSlider.interactable = false;
-        hpSlider.SetValueWithoutNotify(boss.CurrentHP);
 
         bossHealthPanel.SetActive(true);
 
-        Debug.Log("เปิดแถบ HP ของ " + boss.name, this);
+        UpdateHealth();
+
+        Debug.Log("เปิดแถบ HP ของ " + boss.name);
     }
 
     private void Update()
     {
         if (targetBoss == null)
         {
-            if (bossHealthPanel != null && bossHealthPanel.activeSelf)
-                Hide();
-
+            Hide();
             return;
         }
 
-        hpSlider.SetValueWithoutNotify(targetBoss.CurrentHP);
-
         if (targetBoss.CurrentHP <= 0)
+        {
             Hide();
+            return;
+        }
+
+        UpdateHealth();
     }
 
-    private void Hide()
+    private void UpdateHealth()
+    {
+        hpSlider.SetValueWithoutNotify(
+            targetBoss.CurrentHP
+        );
+
+        UpdatePhase();
+
+        fillImage.fillAmount =
+            Mathf.Clamp01(
+                (float)targetBoss.CurrentHP /
+                Mathf.Max(1, targetBoss.MaxHP)
+            );
+    }
+
+    private void UpdatePhase()
+    {
+        bool isPhaseTwo = targetBoss.IsPhaseTwo;
+
+        frameImage.sprite = isPhaseTwo
+            ? phaseTwoFrame
+            : phaseOneFrame;
+
+        fillImage.sprite = isPhaseTwo
+            ? phaseTwoFill
+            : phaseOneFill;
+    }
+
+    public void Hide()
     {
         targetBoss = null;
 

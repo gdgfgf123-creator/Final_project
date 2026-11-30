@@ -4,6 +4,7 @@ using UnityEngine;
 public abstract class Boss : Enemy
 {
     [SerializeField] private bool enableBossSkills = false;
+    [SerializeField] private bool phaseTwoEnabled = true;
 
     [Header("Phase 1 Skills")]
     [SerializeField] private BossAttack[] attackPatterns;
@@ -57,12 +58,19 @@ public abstract class Boss : Enemy
 
     private Coroutine attackCoroutine;
 
+    // =========================
+    // Properties
+    // =========================
+
+    public int MaxHP => startingHP;
+
     public bool IsChoosing => isChoosing;
     public bool IsDefeated => isDefeated;
     public bool IsWeak => Time.time < weaknessEndTime;
     public bool IsEnraged => Time.time < enrageEndTime;
 
-    protected bool IsPhaseTwo =>
+    public bool IsPhaseTwo =>
+        phaseTwoEnabled &&
         currentHP <= startingHP * phaseTwoHealthRatio;
 
     protected override void Awake()
@@ -71,6 +79,19 @@ public abstract class Boss : Enemy
 
         startingHP = Mathf.Max(1, currentHP);
     }
+
+    // =========================
+    // Phase Settings
+    // =========================
+
+    public void SetPhaseTwoEnabled(bool enabled)
+    {
+        phaseTwoEnabled = enabled;
+    }
+
+    // =========================
+    // Encounter Dialogue
+    // =========================
 
     private void Start()
     {
@@ -110,6 +131,10 @@ public abstract class Boss : Enemy
 
         return null;
     }
+
+    // =========================
+    // Boss Attack
+    // =========================
 
     protected virtual Vector2 GetShootDirection()
     {
@@ -172,7 +197,9 @@ public abstract class Boss : Enemy
 
             if (selectedIndex == 0)
             {
-                attackCoroutine = StartCoroutine(RunAttack(attack));
+                attackCoroutine =
+                    StartCoroutine(RunAttack(attack));
+
                 return;
             }
 
@@ -321,13 +348,16 @@ public abstract class Boss : Enemy
     {
         enrageEndTime = Time.time + duration;
     }
+
     private IEnumerator RunBossChoice(int hpPercent)
     {
         isChoosing = true;
 
         if (bossChoiceDialogue == null)
+        {
             bossChoiceDialogue =
                 FindFirstObjectByType<BossChoiceDialogue>();
+        }
 
         if (bossChoiceDialogue != null &&
             bossChoiceDialogue.StartChoice(this, hpPercent))
@@ -338,6 +368,7 @@ public abstract class Boss : Enemy
 
         isChoosing = false;
     }
+
     protected override float GetFireInterval()
     {
         return IsEnraged
@@ -390,6 +421,10 @@ public abstract class Boss : Enemy
         base.Die();
     }
 
+    // =========================
+    // Movement
+    // =========================
+
     protected override void FixedUpdate()
     {
         if (isDead || isDefeated || isChoosing)
@@ -397,6 +432,10 @@ public abstract class Boss : Enemy
 
         base.FixedUpdate();
     }
+
+    // =========================
+    // Contact Damage
+    // =========================
 
     private void OnTriggerStay2D(Collider2D other)
     {

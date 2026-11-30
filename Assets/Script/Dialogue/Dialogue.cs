@@ -115,28 +115,39 @@ public abstract class Dialogue : MonoBehaviour
     }
 
     protected void UpdatePortraits(
-        string characterName,
-        bool showPlayer,
-        bool showCharacter,
-        bool isPlayerSpeaking,
-        Sprite portrait,
-        Sprite fallbackPortrait)
+    string characterName,
+    bool showPlayer,
+    bool showCharacter,
+    bool isPlayerSpeaking,
+    Sprite portrait,
+    Sprite fallbackPortrait)
     {
-        string speaker = characterName?.Trim();
+        string speaker = characterName?.Trim() ?? "";
+        string speakerLower = speaker.ToLowerInvariant();
 
+        // ตรวจสอบว่าเป็นบทบรรยายหรือไม่มีผู้พูด
+        bool isNarrator =
+            string.IsNullOrWhiteSpace(speaker) ||
+            speakerLower == "narrator" ||
+            speakerLower == "narration" ||
+            speakerLower == "{narrator}" ||
+            speaker == "ผู้บรรยาย" ||
+            speaker == "บทบรรยาย" ||
+            speaker == "-";
+
+        // ตรวจสอบว่า Zom เป็นผู้พูด
         bool isZom =
-            isPlayerSpeaking ||
-            string.Equals(
-                speaker,
-                "Zom",
-                System.StringComparison.OrdinalIgnoreCase
-            ) ||
-            string.Equals(
-                speaker,
-                "Player",
-                System.StringComparison.OrdinalIgnoreCase
-            ) ||
-            speaker == "ซอม";
+            !isNarrator &&
+            (
+                isPlayerSpeaking ||
+                speakerLower == "zom" ||
+                speakerLower == "player" ||
+                speaker == "ซอม"
+            );
+
+        // ตรวจสอบว่าตัวละครฝั่งขวาเป็นผู้พูด
+        bool isCharacterSpeaking =
+            !isNarrator && !isZom;
 
         if (playerImage != null)
         {
@@ -169,9 +180,9 @@ public abstract class Dialogue : MonoBehaviour
                 showCharacter &&
                 characterImage.sprite != null;
 
-            characterImage.color = isZom
-                ? GetInactiveColor()
-                : Color.white;
+            characterImage.color = isCharacterSpeaking
+                ? Color.white
+                : GetInactiveColor();
         }
     }
 
