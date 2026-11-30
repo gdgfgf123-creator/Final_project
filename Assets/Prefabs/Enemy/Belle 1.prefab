@@ -280,6 +280,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1947788620680306949}
+  - component: {fileID: 5567141312056156380}
+  - component: {fileID: 4256323270503883425}
   m_Layer: 0
   m_Name: Belle 1
   m_TagString: Untagged
@@ -303,6 +305,72 @@ Transform:
   - {fileID: 4978792511493804614}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!50 &5567141312056156380
+Rigidbody2D:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2414775410446314304}
+  m_BodyType: 0
+  m_Simulated: 1
+  m_UseFullKinematicContacts: 0
+  m_UseAutoMass: 0
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_GravityScale: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_Interpolate: 0
+  m_SleepingMode: 1
+  m_CollisionDetection: 0
+  m_Constraints: 0
+--- !u!114 &4256323270503883425
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2414775410446314304}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75d542b34f3c18e40aac51ec9fb1bf18, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Belle
+  bulletCount: 3
+  spreadAngle: 40
+  currentHP: 30
+  moveSpeed: 2
+  moveDistance: 3
+  bulletPrefab: {fileID: 0}
+  firePoint: {fileID: 0}
+  fireInterval: 1
+  enableBossSkills: 0
+  phaseTwoEnabled: 1
+  attackPatterns: []
+  phaseTwoPatterns: []
+  phaseTwoHealthRatio: 0.5
+  skillCooldown: 3
+  cooldownBulletCount: 7
+  cooldownSpread: 150
+  phaseTwoBulletCount: 5
+  phaseTwoSpread: 100
+  contactDamage: 1
+  encounterDialogue: {fileID: 0}
+  victoryDialogue: {fileID: 0}
+  bossChoiceDialogue: {fileID: 0}
+  weaknessMultiplier: 1.35
+  enrageMultiplier: 2
+  floatAmplitude: 0.3
+  floatFrequency: 2
+  visual: {fileID: 0}
 --- !u!1 &2431792866386662499
 GameObject:
   m_ObjectHideFlags: 0
@@ -967,6 +1035,12 @@ MonoBehaviour:
   bossHealthPanel: {fileID: 4855779473341157514}
   hpSlider: {fileID: 3221872635689375239}
   sceneBoss: {fileID: 8642195948419531855}
+  frameImage: {fileID: 2480291565617659754}
+  fillImage: {fileID: 1854637965657121117}
+  phaseOneFrame: {fileID: -8871414455110888002, guid: 044346aa06f266445b08509a597a0f88, type: 3}
+  phaseOneFill: {fileID: -7057007602254780875, guid: 42b38306badfe2f4dbcd66b14229bd3e, type: 3}
+  phaseTwoFrame: {fileID: -8871414455110888002, guid: 044346aa06f266445b08509a597a0f88, type: 3}
+  phaseTwoFill: {fileID: -7057007602254780875, guid: 42b38306badfe2f4dbcd66b14229bd3e, type: 3}
 --- !u!1 &7711123015853737975
 GameObject:
   m_ObjectHideFlags: 0
@@ -1095,6 +1169,7 @@ GameObject:
   - component: {fileID: 8642195948419531855}
   - component: {fileID: 7317538703492792812}
   - component: {fileID: 3901846541175922578}
+  - component: {fileID: 4483984056620024816}
   m_Layer: 0
   m_Name: Character
   m_TagString: Untagged
@@ -1227,7 +1302,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Belle
   bulletCount: 3
   spreadAngle: 40
-  currentHP: 2000
+  currentHP: 6000
   moveSpeed: 2
   moveDistance: 3
   bulletPrefab: {fileID: 8592482104669203654, guid: d624b8ce2c339324e96c0f8f0325ca1d, type: 3}
@@ -1316,6 +1391,19 @@ MonoBehaviour:
   disappearDelay: 0.1
   disappearDuration: 0.25
   effectLifeTime: 0.4
+--- !u!114 &4483984056620024816
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8683970166691780256}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 43da95a5c612d414fb4f756787bcab41, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RewardScoreSystem
+  scoreReward: 2500
 --- !u!1 &9008445058070489299
 GameObject:
   m_ObjectHideFlags: 0

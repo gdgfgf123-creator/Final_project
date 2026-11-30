@@ -32,27 +32,19 @@ public class WaveSpawner : MonoBehaviour
     [SerializeField] private Boss stageTwoBossPrefab;
 
     [Header("Stage 3")]
+    [SerializeField] private Wave[] stageThreeWaves;
     [SerializeField] private Boss stageThreeBossPrefab;
-
-    [SerializeField, Min(1)]
-    private int stageThreeWaveCount = 5;
-
-    [SerializeField, Min(1)]
-    private int stageThreeEnemyCount = 15;
-
-    [SerializeField]
-    private float stageThreeSpawnInterval = 0.3f;
 
     [Header("Stage 4 - Boss Rush")]
     [SerializeField] private Boss[] bossRushPrefabs;
 
-    [SerializeField]
+    [SerializeField, Min(0f)]
     private float timeBetweenBosses = 3f;
 
     [SerializeField]
     private bool spawnNormalEnemiesInBossRush = true;
 
-    [SerializeField]
+    [SerializeField, Min(0.01f)]
     private float rushEnemyInterval = 5f;
 
     [SerializeField, Min(0)]
@@ -68,6 +60,7 @@ public class WaveSpawner : MonoBehaviour
 
     private IEnumerator Start()
     {
+        // Opening Dialogue
         if (openingDialogue != null)
         {
             openingDialogue.PlayStory();
@@ -85,21 +78,28 @@ public class WaveSpawner : MonoBehaviour
         }
 
         if (!ValidateWaves(waves) ||
-            !ValidateWaves(stageTwoWaves))
+            !ValidateWaves(stageTwoWaves) ||
+            !ValidateWaves(stageThreeWaves))
+        {
             yield break;
+        }
 
+        // เก็บมอนสเตอร์จากทั้ง 3 ด่านสำหรับ Boss Rush
         CollectEnemyPrefabs(waves);
         CollectEnemyPrefabs(stageTwoWaves);
+        CollectEnemyPrefabs(stageThreeWaves);
 
+        // =========================
         // Stage 1: Victoria
+        // =========================
 
         CurrentStage = 1;
+
+        Debug.Log("Stage 1 Started!");
 
         yield return RunWaves(waves);
 
         Boss stageOneBoss = SpawnBoss(bossPrefab);
-
-        // Stage 2: Datura
 
         if (TryGetComponent(out LevelManager levelManager))
         {
@@ -111,6 +111,10 @@ public class WaveSpawner : MonoBehaviour
         {
             yield return WaitForBossClear(stageOneBoss);
         }
+
+        // =========================
+        // Stage 2: Datura
+        // =========================
 
         CurrentStage = 2;
 
@@ -126,13 +130,15 @@ public class WaveSpawner : MonoBehaviour
             yield return WaitForBossClear(stageTwoBoss);
         }
 
+        // =========================
         // Stage 3: Belle
+        // =========================
 
         CurrentStage = 3;
 
         Debug.Log("Stage 3 Started!");
 
-        yield return RunStageThree();
+        yield return RunWaves(stageThreeWaves);
 
         if (stageThreeBossPrefab != null)
         {
@@ -142,7 +148,9 @@ public class WaveSpawner : MonoBehaviour
             yield return WaitForBossClear(stageThreeBoss);
         }
 
+        // =========================
         // Stage 4: Boss Rush
+        // =========================
 
         CurrentStage = 4;
 
@@ -152,6 +160,10 @@ public class WaveSpawner : MonoBehaviour
 
         Debug.Log("All Stages Cleared!");
     }
+
+    // =========================
+    // Collect Enemy Prefabs
+    // =========================
 
     private void CollectEnemyPrefabs(Wave[] stageWaves)
     {
@@ -169,37 +181,24 @@ public class WaveSpawner : MonoBehaviour
                     continue;
 
                 if (!reusedEnemyPrefabs.Contains(prefab))
+                {
                     reusedEnemyPrefabs.Add(prefab);
+                }
             }
         }
     }
 
-    private IEnumerator RunStageThree()
-    {
-        if (reusedEnemyPrefabs.Count == 0)
-            yield break;
-
-        Wave[] generatedWaves =
-            new Wave[stageThreeWaveCount];
-
-        for (int i = 0; i < generatedWaves.Length; i++)
-        {
-            generatedWaves[i] = new Wave
-            {
-                enemyPrefabs = reusedEnemyPrefabs.ToArray(),
-                enemyCount = stageThreeEnemyCount,
-                spawnInterval = stageThreeSpawnInterval
-            };
-        }
-
-        yield return RunWaves(generatedWaves);
-    }
+    // =========================
+    // Boss Rush
+    // =========================
 
     private IEnumerator RunBossRush()
     {
         if (bossRushPrefabs == null ||
             bossRushPrefabs.Length == 0)
+        {
             yield break;
+        }
 
         foreach (Boss prefab in bossRushPrefabs)
         {
@@ -212,6 +211,7 @@ public class WaveSpawner : MonoBehaviour
 
             Boss boss = SpawnBoss(prefab);
 
+            // ปิด Phase 2 ใน Boss Rush
             boss.SetPhaseTwoEnabled(false);
 
             float nextEnemySpawn =
@@ -239,12 +239,18 @@ public class WaveSpawner : MonoBehaviour
         }
     }
 
+    // =========================
+    // Spawn Random Enemy
+    // =========================
+
     private void SpawnRandomEnemy()
     {
         if (reusedEnemyPrefabs.Count == 0 ||
             spawnPoints == null ||
             spawnPoints.Length == 0)
+        {
             return;
+        }
 
         Enemy prefab = reusedEnemyPrefabs[
             Random.Range(0, reusedEnemyPrefabs.Count)
@@ -254,7 +260,7 @@ public class WaveSpawner : MonoBehaviour
             Random.Range(0, spawnPoints.Length)
         ];
 
-        if (point == null)
+        if (prefab == null || point == null)
             return;
 
         Enemy enemy = Instantiate(
@@ -265,6 +271,10 @@ public class WaveSpawner : MonoBehaviour
 
         aliveEnemies.Add(enemy);
     }
+
+    // =========================
+    // Enemy Waves
+    // =========================
 
     private IEnumerator RunWaves(Wave[] stageWaves)
     {
@@ -312,6 +322,10 @@ public class WaveSpawner : MonoBehaviour
         }
     }
 
+    // =========================
+    // Check Alive Enemies
+    // =========================
+
     private void RemoveDeadEnemies()
     {
         aliveEnemies.RemoveAll(
@@ -338,6 +352,10 @@ public class WaveSpawner : MonoBehaviour
             yield return null;
     }
 
+    // =========================
+    // Spawn Boss
+    // =========================
+
     private Boss SpawnBoss(Boss prefab)
     {
         Boss boss = Instantiate(
@@ -350,10 +368,16 @@ public class WaveSpawner : MonoBehaviour
             boss.GetComponentInChildren<BossHealthUI>(true);
 
         if (healthUI != null)
+        {
             healthUI.Show(boss);
+        }
 
         return boss;
     }
+
+    // =========================
+    // Validate Waves
+    // =========================
 
     private bool ValidateWaves(Wave[] stageWaves)
     {

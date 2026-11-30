@@ -602,13 +602,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Datura
   bulletCount: 3
   spreadAngle: 40
-  currentHP: 100
+  currentHP: 4000
   moveSpeed: 2
   moveDistance: 3
   bulletPrefab: {fileID: 7917916484081673468, guid: 31e20586a33f25646927dbfcf1ba1541, type: 3}
   firePoint: {fileID: 1291235537425933733}
   fireInterval: 0.5
   enableBossSkills: 1
+  phaseTwoEnabled: 1
   attackPatterns:
   - {fileID: 4757784252356623516}
   - {fileID: 1162966409454815709}
@@ -973,9 +974,33 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2647805908227083494, guid: 3e20e2b27e5a28f4c92efc2438854aab, type: 3}
+      propertyPath: fillImage
+      value: 
+      objectReference: {fileID: 4895211394154100555}
+    - target: {fileID: 2647805908227083494, guid: 3e20e2b27e5a28f4c92efc2438854aab, type: 3}
       propertyPath: sceneBoss
       value: 
       objectReference: {fileID: 4392629326418833874}
+    - target: {fileID: 2647805908227083494, guid: 3e20e2b27e5a28f4c92efc2438854aab, type: 3}
+      propertyPath: frameImage
+      value: 
+      objectReference: {fileID: 8662801140393732476}
+    - target: {fileID: 2647805908227083494, guid: 3e20e2b27e5a28f4c92efc2438854aab, type: 3}
+      propertyPath: phaseOneFill
+      value: 
+      objectReference: {fileID: 5035789291318782056, guid: dd1e8f4ac774cb944883fd5f82954e1a, type: 3}
+    - target: {fileID: 2647805908227083494, guid: 3e20e2b27e5a28f4c92efc2438854aab, type: 3}
+      propertyPath: phaseTwoFill
+      value: 
+      objectReference: {fileID: 5035789291318782056, guid: dd1e8f4ac774cb944883fd5f82954e1a, type: 3}
+    - target: {fileID: 2647805908227083494, guid: 3e20e2b27e5a28f4c92efc2438854aab, type: 3}
+      propertyPath: phaseOneFrame
+      value: 
+      objectReference: {fileID: 4648528990269465961, guid: d0120cf10106cbb419b6789cf0bfce14, type: 3}
+    - target: {fileID: 2647805908227083494, guid: 3e20e2b27e5a28f4c92efc2438854aab, type: 3}
+      propertyPath: phaseTwoFrame
+      value: 
+      objectReference: {fileID: 4648528990269465961, guid: d0120cf10106cbb419b6789cf0bfce14, type: 3}
     - target: {fileID: 3579108207375849564, guid: 3e20e2b27e5a28f4c92efc2438854aab, type: 3}
       propertyPath: m_SizeDelta.x
       value: 0
@@ -1109,6 +1134,28 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 59364906377156020, guid: 3e20e2b27e5a28f4c92efc2438854aab, type: 3}
   m_PrefabInstance: {fileID: 672941551894313278}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &4895211394154100555 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 5384488851651513973, guid: 3e20e2b27e5a28f4c92efc2438854aab, type: 3}
+  m_PrefabInstance: {fileID: 672941551894313278}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+--- !u!114 &8662801140393732476 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8173672116764725314, guid: 3e20e2b27e5a28f4c92efc2438854aab, type: 3}
+  m_PrefabInstance: {fileID: 672941551894313278}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
 --- !u!224 &9118697643614954121 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 8636457089585044407, guid: 3e20e2b27e5a28f4c92efc2438854aab, type: 3}

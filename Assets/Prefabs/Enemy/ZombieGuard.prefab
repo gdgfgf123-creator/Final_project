@@ -215,7 +215,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ZombieGuard
   bulletCount: 3
   spreadAngle: 40
-  currentHP: 50
+  currentHP: 400
   moveSpeed: 3
   moveDistance: 3
   bulletPrefab: {fileID: 0}
@@ -235,4 +235,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 43da95a5c612d414fb4f756787bcab41, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RewardScoreSystem
-  scoreReward: 150
+  scoreReward: 250

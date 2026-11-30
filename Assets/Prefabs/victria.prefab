@@ -417,17 +417,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9f0aef21c11f9164e888362ee0a63235, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SalamanderGuardAttack
-  guardDuration: 2
+  guardPivot: {fileID: 0}
   guardVisual: {fileID: 9204889575317144629}
+  guardCollider: {fileID: 0}
+  guardDuration: 2
+  turnSpeed: 360
   player: {fileID: 0}
-  guardDistance: 1.4
-  guardAngle: 36.6
-  guardTurnSpeed: 360
-  fireBulletPrefab: {fileID: 880397608879515928, guid: 249d64a6e68a3cd4cbbca0f10cbba0c4, type: 3}
-  salamanderFirePoint: {fileID: 7486903247157459295}
-  fireCount: 20
-  fireSpread: 180
-  guardRaiseDuration: 0.2
 --- !u!1 &7488327838309584267
 GameObject:
   m_ObjectHideFlags: 0
@@ -575,6 +570,7 @@ MonoBehaviour:
   firePoint: {fileID: 4157532596975420765}
   fireInterval: 0.7
   enableBossSkills: 0
+  phaseTwoEnabled: 1
   attackPatterns: []
   phaseTwoPatterns: []
   phaseTwoHealthRatio: 0.5
@@ -584,8 +580,12 @@ MonoBehaviour:
   phaseTwoBulletCount: 20
   phaseTwoSpread: 360
   contactDamage: 1
-  phaseOneRotateSpeed: 20
-  firePointRotateSpeed: 45
+  encounterDialogue: {fileID: 0}
+  victoryDialogue: {fileID: 0}
+  bossChoiceDialogue: {fileID: 0}
+  weaknessMultiplier: 1.35
+  enrageMultiplier: 2
+  player: {fileID: 0}
 --- !u!114 &848770269569862538
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -692,9 +692,17 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2647805908227083494, guid: 3e20e2b27e5a28f4c92efc2438854aab, type: 3}
+      propertyPath: fillImage
+      value: 
+      objectReference: {fileID: 2706733971905104557}
+    - target: {fileID: 2647805908227083494, guid: 3e20e2b27e5a28f4c92efc2438854aab, type: 3}
       propertyPath: sceneBoss
       value: 
       objectReference: {fileID: 2616464063202063244}
+    - target: {fileID: 2647805908227083494, guid: 3e20e2b27e5a28f4c92efc2438854aab, type: 3}
+      propertyPath: frameImage
+      value: 
+      objectReference: {fileID: 2181848171047113882}
     - target: {fileID: 3579108207375849564, guid: 3e20e2b27e5a28f4c92efc2438854aab, type: 3}
       propertyPath: m_SizeDelta.x
       value: -12.6819
@@ -768,6 +776,28 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 3e20e2b27e5a28f4c92efc2438854aab, type: 3}
+--- !u!114 &2181848171047113882 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8173672116764725314, guid: 3e20e2b27e5a28f4c92efc2438854aab, type: 3}
+  m_PrefabInstance: {fileID: 8010157858444248280}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+--- !u!114 &2706733971905104557 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 5384488851651513973, guid: 3e20e2b27e5a28f4c92efc2438854aab, type: 3}
+  m_PrefabInstance: {fileID: 8010157858444248280}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
 --- !u!224 &8069082948892332396 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 59364906377156020, guid: 3e20e2b27e5a28f4c92efc2438854aab, type: 3}

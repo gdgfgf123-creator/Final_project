@@ -184,7 +184,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::FlameArrowProjectile
   speed: 15
   lifeTime: 4
-  damage: 10
+  damage: 375
   angleOffset: 0
   homingDelay: 0.3
   rotateSpeed: 360

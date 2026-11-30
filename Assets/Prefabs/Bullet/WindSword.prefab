@@ -138,6 +138,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SwordWaveProjectile
   speed: 20
   lifeTime: 3
+  damage: 400
+  spriteAngleOffset: 0
 --- !u!114 &2766251367300819278
 MonoBehaviour:
   m_ObjectHideFlags: 0
