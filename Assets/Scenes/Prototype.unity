@@ -476,7 +476,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &121542196
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8851,6 +8851,7 @@ MonoBehaviour:
       showCharacter: 1
       isPlayerSpeaking: 1
       characterPortrait: {fileID: 0}
+    phaseTwoDialogueLines: []
     victoryDialogueLines:
     - characterName: '{BOSS}'
       text: "\u0E09\u0E31\u0E19\u0E02\u0E2D\u0E22\u0E2D\u0E21\u0E41\u0E1E\u0E49 "
@@ -9024,9 +9025,9 @@ MonoBehaviour:
       showCharacter: 0
       isPlayerSpeaking: 1
       characterPortrait: {fileID: 0}
-  - bossClassName: Datura
+  - bossClassName: DaturaBoss
     bossDisplayName: Datura
-    bossPortrait: {fileID: 4352491230817664102, guid: 7ece33efff78cb24aab08e219a19d661, type: 3}
+    bossPortrait: {fileID: 4352491230817664102, guid: 0dfff7940c89fa14cb48613c2525f8db, type: 3}
     dialogueLines:
     - characterName: Narrator
       text: "\u0E1A\u0E31\u0E19\u0E44\u0E14\u0E27\u0E19\u0E44\u0E14\u0E49\u0E2A\u0E34\u0E49\u0E19\u0E2A\u0E38\u0E14\u0E25\u0E07\u0E40\u0E02\u0E32\u0E2A\u0E32\u0E21\u0E32\u0E23\u0E16\u0E02\u0E36\u0E49\u0E19\u0E21\u0E32\u0E22\u0E31\u0E07\u0E0A\u0E31\u0E49\u0E19\u0E1A\u0E19\u0E2A\u0E38\u0E14\u0E02\u0E2D\u0E07\u0E1B\u0E23\u0E32\u0E2A\u0E32\u0E17
@@ -9182,6 +9183,7 @@ MonoBehaviour:
       showCharacter: 1
       isPlayerSpeaking: 0
       characterPortrait: {fileID: 0}
+    phaseTwoDialogueLines: []
     victoryDialogueLines:
     - characterName: '{BOSS}'
       text: "\u0E41\u0E1E\u0E49\u0E41\u0E25\u0E49\u0E27\u0E2A\u0E34\u0E19\u0E30 \u0E41\u0E22\u0E48\u0E08\u0E23\u0E34\u0E07"
@@ -10204,30 +10206,1518 @@ MonoBehaviour:
       showCharacter: 1
       isPlayerSpeaking: 0
       characterPortrait: {fileID: 0}
+    phaseTwoDialogueLines: []
     victoryDialogueLines: []
   - bossClassName: Ester
     bossDisplayName: Ester
     bossPortrait: {fileID: -8727915533206654756, guid: aaeabd2bcfb48764fad00dd5dc396cae, type: 3}
     dialogueLines:
-    - characterName: '{BOSS}'
-      text: "\u0E2B\u0E37\u0E21? \u0E21\u0E35\u0E41\u0E02\u0E01\u0E44\u0E21\u0E48\u0E44\u0E14\u0E49\u0E23\u0E31\u0E1A\u0E40\u0E0A\u0E34\u0E0D\u0E2D\u0E22\u0E48\u0E32\u0E07\u0E19\u0E31\u0E49\u0E19\u0E40\u0E2B\u0E23\u0E2D"
+    - characterName: Narrator
+      text: "\u0E0B\u0E2D\u0E21\u0E01\u0E31\u0E1A\u0E40\u0E1A\u0E25\u0E25\u0E48\u0E32\u0E01\u0E49\u0E32\u0E27\u0E02\u0E49\u0E32\u0E21\u0E1B\u0E23\u0E30\u0E15\u0E39\u0E40\u0E02\u0E49\u0E32\u0E44\u0E1B\u0E43\u0E19\u0E2B\u0E49\u0E2D\u0E07
+        \u0E1A\u0E23\u0E23\u0E22\u0E32\u0E01\u0E32\u0E28\u0E2D\u0E36\u0E14\u0E2D\u0E31\u0E14\u0E08\u0E19\u0E22\u0E32\u0E01\u0E08\u0E30\u0E2D\u0E18\u0E34\u0E1A\u0E32\u0E22"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Narrator
+      text: "\u0E2D\u0E13\u0E39\u0E40\u0E27\u0E17\u0E21\u0E19\u0E15\u0E23\u0E4C\u0E2D\u0E31\u0E14\u0E41\u0E19\u0E48\u0E19\u0E43\u0E19\u0E2D\u0E32\u0E01\u0E32\u0E28\u0E08\u0E19\u0E41\u0E17\u0E1A\u0E2B\u0E32\u0E22\u0E43\u0E08\u0E44\u0E21\u0E48\u0E2D\u0E2D\u0E01
+        \u0E23\u0E32\u0E27\u0E01\u0E31\u0E1A\u0E2D\u0E2D\u0E01\u0E0B\u0E34\u0E40\u0E08\u0E19\u0E16\u0E39\u0E01\u0E41\u0E17\u0E19\u0E17\u0E35\u0E48\u0E14\u0E49\u0E27\u0E22\u0E1E\u0E27\u0E01\u0E21\u0E31\u0E19"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Narrator
+      text: "\u0E17\u0E32\u0E07\u0E40\u0E14\u0E34\u0E19\u0E01\u0E27\u0E49\u0E32\u0E07\u0E41\u0E25\u0E30\u0E41\u0E04\u0E1A\u0E2A\u0E25\u0E31\u0E1A\u0E01\u0E31\u0E19\u0E44\u0E1B\u0E17\u0E33\u0E43\u0E2B\u0E49\u0E0B\u0E2D\u0E21\u0E44\u0E21\u0E48\u0E2A\u0E1A\u0E32\u0E22\u0E43\u0E08
+        \u0E41\u0E15\u0E48\u0E1E\u0E2D\u0E40\u0E1A\u0E25\u0E25\u0E48\u0E32\u0E1A\u0E2D\u0E01\u0E27\u0E48\u0E32\u0E43\u0E01\u0E25\u0E49\u0E16\u0E36\u0E07\u0E41\u0E25\u0E49\u0E27
+        \u0E40\u0E02\u0E32\u0E08\u0E36\u0E07\u0E40\u0E23\u0E34\u0E48\u0E21\u0E1C\u0E48\u0E2D\u0E19\u0E04\u0E25\u0E32\u0E22"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Narrator
+      text: "\u0E1A\u0E31\u0E19\u0E44\u0E14\u0E27\u0E19\u0E19\u0E49\u0E2D\u0E22\u0E43\u0E2B\u0E0D\u0E48\u0E17\u0E35\u0E48\u0E0A\u0E27\u0E19\u0E2A\u0E31\u0E1A\u0E2A\u0E19\u0E1E\u0E32\u0E17\u0E31\u0E49\u0E07\u0E2A\u0E2D\u0E07\u0E21\u0E32\u0E16\u0E36\u0E07\u0E17\u0E35\u0E48\u0E2B\u0E21\u0E32\u0E22
+        \u0E40\u0E2D\u0E2A\u0E40\u0E15\u0E2D\u0E23\u0E4C\u0E19\u0E2D\u0E19\u0E41\u0E1C\u0E48\u0E23\u0E48\u0E32\u0E07\u0E2D\u0E22\u0E39\u0E48\u0E1A\u0E19\u0E41\u0E17\u0E48\u0E19\u0E1E\u0E34\u0E18\u0E35\u0E01\u0E23\u0E23\u0E21"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Belle
+      text: "\u0E40\u0E2D\u0E2A\u0E40\u0E15\u0E2D\u0E23\u0E4C!"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E40\u0E1A\u0E25\u0E25\u0E48\u0E32... \u0E40\u0E14\u0E35\u0E4B\u0E22\u0E27\u0E01\u0E48\u0E2D\u0E19!"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Narrator
+      text: "\u0E0B\u0E2D\u0E21\u0E22\u0E37\u0E48\u0E19\u0E41\u0E02\u0E19\u0E2D\u0E2D\u0E01\u0E21\u0E32\u0E02\u0E27\u0E32\u0E07\u0E40\u0E1A\u0E25\u0E25\u0E48\u0E32\u0E44\u0E27\u0E49"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Belle
+      text: "\u0E17\u0E33\u0E2D\u0E30\u0E44\u0E23\u0E01\u0E31\u0E19\u0E04\u0E30!?"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E21\u0E35\u0E1A\u0E32\u0E07\u0E2D\u0E22\u0E48\u0E32\u0E07\u0E17\u0E35\u0E48\u0E09\u0E31\u0E19\u0E2D\u0E22\u0E32\u0E01\u0E16\u0E32\u0E21\u0E43\u0E2B\u0E49\u0E41\u0E19\u0E48\u0E43\u0E08...
+        \u0E40\u0E1E\u0E37\u0E48\u0E2D\u0E19\u0E02\u0E2D\u0E07\u0E40\u0E18\u0E2D\u0E40\u0E1B\u0E47\u0E19\u0E21\u0E19\u0E38\u0E29\u0E22\u0E4C\u0E19\u0E34\u0E23\u0E31\u0E19\u0E14\u0E23\u0E4C\u0E43\u0E0A\u0E48\u0E44\u0E2B\u0E21?"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Belle
+      text: "...\u0E2D\u0E37\u0E21 \u0E04\u0E48\u0E30"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E42\u0E17\u0E29\u0E17\u0E35\u0E17\u0E35\u0E48\u0E02\u0E31\u0E14\u0E19\u0E30
+        \u0E41\u0E15\u0E48\u0E27\u0E48\u0E32\u0E15\u0E31\u0E49\u0E07\u0E41\u0E15\u0E48\u0E40\u0E14\u0E34\u0E19\u0E40\u0E02\u0E49\u0E32\u0E21\u0E32\u0E43\u0E19\u0E2B\u0E2D\u0E19\u0E32\u0E2C\u0E34\u0E01\u0E32
+        \u0E09\u0E31\u0E19\u0E01\u0E47\u0E23\u0E39\u0E49\u0E2A\u0E36\u0E01\u0E17\u0E30\u0E41\u0E21\u0E48\u0E07
+        \u0E46 \u0E21\u0E32\u0E15\u0E25\u0E2D\u0E14\u0E40\u0E25\u0E22"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Belle
+      text: "\u0E17\u0E33\u0E44\u0E21\u0E23\u0E39\u0E49\u0E2A\u0E36\u0E01\u0E2D\u0E22\u0E48\u0E32\u0E07\u0E07\u0E31\u0E49\u0E19\u0E25\u0E48\u0E30\u0E04\u0E30?"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E2D\u0E13\u0E39\u0E40\u0E27\u0E17\u0E21\u0E19\u0E15\u0E23\u0E4C\u0E21\u0E31\u0E19\u0E44\u0E21\u0E48\u0E1A\u0E23\u0E34\u0E2A\u0E38\u0E17\u0E18\u0E34\u0E4C\u0E19\u0E48\u0E30\u0E2A\u0E34"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E23\u0E39\u0E49\u0E44\u0E2B\u0E21\u0E17\u0E33\u0E44\u0E21\u0E21\u0E19\u0E38\u0E29\u0E22\u0E4C\u0E19\u0E34\u0E23\u0E31\u0E19\u0E14\u0E23\u0E4C\u0E08\u0E33\u0E40\u0E1B\u0E47\u0E19\u0E15\u0E49\u0E2D\u0E07\u0E43\u0E0A\u0E49\u0E27\u0E34\u0E0D\u0E0D\u0E32\u0E13\u0E21\u0E2B\u0E32\u0E28\u0E32\u0E25\u0E40\u0E1B\u0E47\u0E19\u0E27\u0E31\u0E15\u0E16\u0E38\u0E14\u0E34\u0E1A?"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Belle
+      text: "\u0E21\u0E31\u0E19\u0E44\u0E21\u0E48\u0E2A\u0E32\u0E21\u0E32\u0E23\u0E16\u0E2A\u0E23\u0E49\u0E32\u0E07\u0E41\u0E01\u0E48\u0E19\u0E27\u0E34\u0E0D\u0E0D\u0E32\u0E13\u0E02\u0E2D\u0E07\u0E1C\u0E39\u0E49\u0E21\u0E23\u0E13\u0E30\u0E44\u0E14\u0E49\u0E42\u0E14\u0E22\u0E2A\u0E21\u0E1A\u0E39\u0E23\u0E13\u0E4C"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E16\u0E39\u0E01\u0E15\u0E49\u0E2D\u0E07... \u0E41\u0E15\u0E48\u0E21\u0E31\u0E19\u0E22\u0E31\u0E07\u0E21\u0E35\u0E2D\u0E35\u0E01\u0E2A\u0E2D\u0E07\u0E40\u0E2B\u0E15\u0E38\u0E1C\u0E25"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E09\u0E31\u0E19\u0E41\u0E1A\u0E48\u0E07\u0E27\u0E34\u0E0D\u0E0D\u0E32\u0E13\u0E17\u0E35\u0E48\u0E43\u0E0A\u0E49\u0E17\u0E31\u0E49\u0E07\u0E2B\u0E21\u0E14\u0E40\u0E1B\u0E47\u0E19\u0E2A\u0E32\u0E21\u0E2A\u0E48\u0E27\u0E19
+        \u0E44\u0E14\u0E49\u0E41\u0E01\u0E48 \u0E41\u0E01\u0E48\u0E19\u0E27\u0E34\u0E0D\u0E0D\u0E32\u0E13
+        \u0E2A\u0E20\u0E32\u0E1E\u0E17\u0E35\u0E48\u0E2A\u0E21\u0E1A\u0E39\u0E23\u0E13\u0E4C
+        \u0E41\u0E25\u0E30\u0E23\u0E30\u0E1A\u0E1A\u0E1B\u0E49\u0E2D\u0E07\u0E01\u0E31\u0E19"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E2A\u0E20\u0E32\u0E1E\u0E17\u0E35\u0E48\u0E2A\u0E21\u0E1A\u0E39\u0E23\u0E13\u0E4C\u0E04\u0E37\u0E2D\u0E01\u0E32\u0E23\u0E17\u0E33\u0E43\u0E2B\u0E49\u0E23\u0E48\u0E32\u0E07\u0E01\u0E32\u0E22
+        \u0E08\u0E34\u0E15\u0E43\u0E08 \u0E41\u0E25\u0E30\u0E40\u0E27\u0E17\u0E21\u0E19\u0E15\u0E23\u0E4C\u0E2D\u0E22\u0E39\u0E48\u0E43\u0E19\u0E08\u0E38\u0E14\u0E2A\u0E39\u0E07\u0E2A\u0E38\u0E14\u0E17\u0E31\u0E49\u0E07\u0E2A\u0E32\u0E21\u0E14\u0E49\u0E32\u0E19
+        \u0E40\u0E1E\u0E37\u0E48\u0E2D\u0E44\u0E21\u0E48\u0E43\u0E2B\u0E49\u0E40\u0E01\u0E34\u0E14\u0E02\u0E49\u0E2D\u0E1C\u0E34\u0E14\u0E1E\u0E25\u0E32\u0E14"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E2D\u0E22\u0E48\u0E32\u0E07\u0E40\u0E0A\u0E48\u0E19 \u0E40\u0E27\u0E17\u0E21\u0E19\u0E15\u0E23\u0E4C\u0E01\u0E31\u0E1A\u0E23\u0E48\u0E32\u0E07\u0E01\u0E32\u0E22\u0E40\u0E2A\u0E35\u0E22\u0E2A\u0E21\u0E14\u0E38\u0E25\u0E08\u0E19\u0E01\u0E25\u0E32\u0E22\u0E40\u0E1B\u0E47\u0E19\u0E01\u0E49\u0E2D\u0E19\u0E40\u0E19\u0E37\u0E49\u0E2D"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E2A\u0E48\u0E27\u0E19\u0E23\u0E30\u0E1A\u0E1A\u0E1B\u0E49\u0E2D\u0E07\u0E01\u0E31\u0E19
+        \u0E04\u0E37\u0E2D\u0E01\u0E33\u0E41\u0E1E\u0E07\u0E17\u0E35\u0E48\u0E1B\u0E49\u0E2D\u0E07\u0E01\u0E31\u0E19\u0E27\u0E34\u0E0D\u0E0D\u0E32\u0E13\u0E08\u0E32\u0E01\u0E2A\u0E34\u0E48\u0E07\u0E41\u0E1B\u0E25\u0E01\u0E1B\u0E25\u0E2D\u0E21"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E40\u0E1A\u0E25\u0E25\u0E48\u0E32 \u0E42\u0E17\u0E29\u0E17\u0E35\u0E17\u0E35\u0E48\u0E16\u0E32\u0E21
+        \u0E41\u0E15\u0E48\u0E27\u0E48\u0E32\u0E27\u0E34\u0E0D\u0E0D\u0E32\u0E13\u0E17\u0E35\u0E48\u0E43\u0E0A\u0E49\u0E2A\u0E31\u0E07\u0E40\u0E27\u0E22\u0E40\u0E1E\u0E37\u0E48\u0E2D\u0E2A\u0E23\u0E49\u0E32\u0E07\u0E40\u0E18\u0E2D\u0E21\u0E35\u0E21\u0E32\u0E01\u0E41\u0E04\u0E48\u0E44\u0E2B\u0E19?"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Belle
+      text: "\u0E2B\u0E19\u0E36\u0E48\u0E07\u0E2B\u0E21\u0E39\u0E48\u0E1A\u0E49\u0E32\u0E19\u0E04\u0E48\u0E30"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E1A\u0E49\u0E32\u0E44\u0E1B\u0E41\u0E25\u0E49\u0E27... \u0E21\u0E31\u0E19\u0E44\u0E21\u0E48\u0E1E\u0E2D\u0E2A\u0E23\u0E49\u0E32\u0E07\u0E14\u0E49\u0E27\u0E22\u0E0B\u0E49\u0E33
+        \u0E44\u0E21\u0E48\u0E2A\u0E34 \u0E16\u0E49\u0E32\u0E40\u0E2D\u0E32\u0E44\u0E1B\u0E1E\u0E31\u0E12\u0E19\u0E32\u0E15\u0E48\u0E2D\u0E01\u0E47\u0E2D\u0E32\u0E08\u0E17\u0E33\u0E44\u0E14\u0E49
+        \u0E41\u0E15\u0E48\u0E22\u0E31\u0E07\u0E44\u0E07\u0E01\u0E47\u0E15\u0E49\u0E2D\u0E07\u0E2A\u0E25\u0E30\u0E2A\u0E31\u0E01\u0E2D\u0E22\u0E48\u0E32\u0E07\u0E17\u0E34\u0E49\u0E07\u0E44\u0E1B\u0E2D\u0E22\u0E39\u0E48\u0E14\u0E35"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E2D\u0E30\u0E44\u0E23\u0E04\u0E37\u0E2D\u0E2A\u0E34\u0E48\u0E07\u0E17\u0E35\u0E48\u0E15\u0E49\u0E2D\u0E07\u0E2A\u0E25\u0E30\u0E44\u0E1B\u0E01\u0E31\u0E19\u0E19\u0E30?"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Narrator
+      text: "\u0E40\u0E2D\u0E2A\u0E40\u0E15\u0E2D\u0E23\u0E4C\u0E07\u0E2D\u0E15\u0E31\u0E27\u0E25\u0E38\u0E01\u0E02\u0E36\u0E49\u0E19\u0E19\u0E31\u0E48\u0E07\u0E2B\u0E25\u0E31\u0E07\u0E15\u0E23\u0E07
+        \u0E41\u0E25\u0E49\u0E27\u0E2B\u0E31\u0E19\u0E21\u0E32\u0E21\u0E2D\u0E07\u0E1E\u0E27\u0E01\u0E40\u0E02\u0E32"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Ester
+      text: "...\u0E41\u0E2D"
+      showPlayer: 1
+      showCharacter: 1
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Narrator
+      text: "\u0E17\u0E31\u0E19\u0E43\u0E14\u0E19\u0E31\u0E49\u0E19 \u0E21\u0E35\u0E14\u0E19\u0E49\u0E33\u0E41\u0E02\u0E47\u0E07\u0E01\u0E47\u0E1E\u0E38\u0E48\u0E07\u0E40\u0E02\u0E49\u0E32\u0E21\u0E32\u0E15\u0E31\u0E14\u0E41\u0E02\u0E19\u0E02\u0E2D\u0E07\u0E0B\u0E2D\u0E21\u0E02\u0E32\u0E14\u0E2A\u0E1A\u0E31\u0E49\u0E19
+        \u0E40\u0E2D\u0E2A\u0E40\u0E15\u0E2D\u0E23\u0E4C\u0E01\u0E23\u0E30\u0E2B\u0E19\u0E48\u0E33\u0E40\u0E27\u0E17\u0E21\u0E19\u0E15\u0E23\u0E4C\u0E43\u0E2A\u0E48\u0E17\u0E31\u0E49\u0E07\u0E2A\u0E2D\u0E07\u0E08\u0E19\u0E15\u0E49\u0E2D\u0E07\u0E2B\u0E25\u0E1A\u0E01\u0E31\u0E19\u0E08\u0E49\u0E32\u0E25\u0E30\u0E2B\u0E27\u0E31\u0E48\u0E19"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Belle
+      text: "\u0E0B\u0E2D\u0E21 \u0E41\u0E02\u0E19\u0E04\u0E38\u0E13!"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E2D\u0E48\u0E32 \u0E40\u0E08\u0E47\u0E1A\u0E2D\u0E22\u0E39\u0E48
+        \u0E41\u0E15\u0E48\u0E27\u0E48\u0E32\u0E40\u0E14\u0E35\u0E4B\u0E22\u0E27\u0E01\u0E47\u0E1F\u0E37\u0E49\u0E19\u0E1F\u0E39\u0E41\u0E25\u0E49\u0E27\u0E25\u0E48\u0E30"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E1B\u0E23\u0E32\u0E0A\u0E0D\u0E4C\u0E14\u0E39\u0E08\u0E30\u0E44\u0E21\u0E48\u0E44\u0E14\u0E49\u0E2A\u0E15\u0E34\u0E40\u0E25\u0E22
+        \u0E09\u0E31\u0E19\u0E44\u0E21\u0E48\u0E41\u0E19\u0E48\u0E43\u0E08\u0E27\u0E48\u0E32\u0E40\u0E1B\u0E47\u0E19\u0E40\u0E1E\u0E23\u0E32\u0E30\u0E08\u0E34\u0E15\u0E43\u0E08\u0E2B\u0E23\u0E37\u0E2D\u0E23\u0E30\u0E1A\u0E1A\u0E1B\u0E49\u0E2D\u0E07\u0E01\u0E31\u0E19\u0E01\u0E31\u0E19\u0E41\u0E19\u0E48"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Belle
+      text: "\u0E16\u0E49\u0E32\u0E07\u0E31\u0E49\u0E19\u0E40\u0E23\u0E32\u0E21\u0E32\u0E1E\u0E34\u0E2A\u0E39\u0E08\u0E19\u0E4C\u0E01\u0E31\u0E19\u0E04\u0E48\u0E30"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E1E\u0E34\u0E2A\u0E39\u0E08\u0E19\u0E4C... \u0E19\u0E31\u0E48\u0E19\u0E2A\u0E34\u0E19\u0E30"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    phaseTwoDialogueLines:
+    - characterName: Zom
+      text: "\u0E40\u0E1A\u0E25\u0E25\u0E48\u0E32! \u0E09\u0E31\u0E19\u0E44\u0E14\u0E49\u0E04\u0E33\u0E15\u0E2D\u0E1A\u0E41\u0E25\u0E49\u0E27"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Narrator
+      text: "\u0E0B\u0E2D\u0E21\u0E22\u0E37\u0E19\u0E40\u0E2B\u0E22\u0E35\u0E22\u0E14\u0E15\u0E23\u0E07
+        \u0E0A\u0E35\u0E49\u0E44\u0E1B\u0E17\u0E35\u0E48\u0E14\u0E27\u0E07\u0E08\u0E31\u0E19\u0E17\u0E23\u0E4C\u0E17\u0E35\u0E48\u0E25\u0E2D\u0E22\u0E40\u0E2B\u0E19\u0E37\u0E2D\u0E2B\u0E31\u0E27\u0E1E\u0E27\u0E01\u0E40\u0E02\u0E32"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Belle
+      text: "\u0E14\u0E27\u0E07\u0E08\u0E31\u0E19\u0E17\u0E23\u0E4C\u0E40\u0E2B\u0E23\u0E2D\u0E04\u0E30!?"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E1E\u0E34\u0E18\u0E35\u0E01\u0E23\u0E23\u0E21\u0E19\u0E48\u0E30 \u0E1E\u0E34\u0E18\u0E35\u0E01\u0E23\u0E23\u0E21\u0E15\u0E48\u0E32\u0E07\u0E2B\u0E32\u0E01
+        \u0E04\u0E27\u0E32\u0E21\u0E08\u0E23\u0E34\u0E07\u0E17\u0E35\u0E48\u0E0B\u0E48\u0E2D\u0E19\u0E2D\u0E22\u0E39\u0E48\u0E09\u0E31\u0E19\u0E08\u0E30\u0E40\u0E1B\u0E34\u0E14\u0E42\u0E1B\u0E07\u0E21\u0E31\u0E19\u0E40\u0E2D\u0E07"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E44\u0E2D\u0E49\u0E1E\u0E34\u0E18\u0E35\u0E1A\u0E27\u0E07\u0E2A\u0E23\u0E27\u0E07\u0E40\u0E17\u0E1E\u0E35\u0E41\u0E2B\u0E48\u0E07\u0E04\u0E27\u0E32\u0E21\u0E15\u0E32\u0E22\u0E40\u0E2E\u0E07\u0E0B\u0E27\u0E22\u0E19\u0E35\u0E48\u0E19\u0E48\u0E30
+        \u0E44\u0E21\u0E48\u0E44\u0E14\u0E49\u0E17\u0E33\u0E40\u0E1E\u0E37\u0E48\u0E2D\u0E1A\u0E39\u0E0A\u0E32\u0E40\u0E17\u0E1E\u0E41\u0E2B\u0E48\u0E07\u0E04\u0E27\u0E32\u0E21\u0E15\u0E32\u0E22\u0E2B\u0E23\u0E37\u0E2D\u0E40\u0E1E\u0E37\u0E48\u0E2D\u0E02\u0E2D\u0E1E\u0E23\u0E2D\u0E30\u0E44\u0E23\u0E17\u0E31\u0E49\u0E07\u0E19\u0E31\u0E49\u0E19"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E15\u0E31\u0E27\u0E15\u0E19\u0E17\u0E35\u0E48\u0E41\u0E17\u0E49\u0E08\u0E23\u0E34\u0E07\u0E02\u0E2D\u0E07\u0E21\u0E31\u0E19\u0E04\u0E37\u0E2D\u0E1E\u0E34\u0E18\u0E35\u0E2D\u0E31\u0E19\u0E2A\u0E22\u0E14\u0E2A\u0E22\u0E2D\u0E07\u0E17\u0E35\u0E48\u0E40\u0E23\u0E35\u0E22\u0E01\u0E27\u0E48\u0E32
+        \u0E01\u0E32\u0E23\u0E17\u0E2D\u0E14\u0E2A\u0E30\u0E1E\u0E32\u0E19"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Belle
+      text: "\u0E17\u0E2D\u0E14\u0E2A\u0E30\u0E1E\u0E32\u0E19!?"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E01\u0E32\u0E23\u0E17\u0E2D\u0E14\u0E2A\u0E30\u0E1E\u0E32\u0E19\u0E23\u0E30\u0E2B\u0E27\u0E48\u0E32\u0E07\u0E42\u0E25\u0E01\u0E01\u0E31\u0E1A\u0E14\u0E27\u0E07\u0E08\u0E31\u0E19\u0E17\u0E23\u0E4C
+        \u0E17\u0E33\u0E40\u0E2D\u0E32\u0E09\u0E31\u0E19\u0E2D\u0E22\u0E32\u0E01\u0E23\u0E39\u0E49\u0E40\u0E25\u0E22\u0E27\u0E48\u0E32\u0E40\u0E1B\u0E47\u0E19\u0E44\u0E2D\u0E49\u0E40\u0E25\u0E27\u0E17\u0E35\u0E48\u0E44\u0E2B\u0E19\u0E40\u0E1B\u0E47\u0E19\u0E04\u0E19\u0E23\u0E34\u0E40\u0E23\u0E34\u0E48\u0E21"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Belle
+      text: "\u0E2A\u0E30\u0E1E\u0E32\u0E19\u0E40\u0E0A\u0E37\u0E48\u0E2D\u0E21\u0E2A\u0E2D\u0E07\u0E42\u0E25\u0E01
+        \u0E41\u0E15\u0E48\u0E40\u0E1B\u0E47\u0E19\u0E2A\u0E30\u0E1E\u0E32\u0E19\u0E17\u0E35\u0E48\u0E2A\u0E23\u0E49\u0E32\u0E07\u0E02\u0E36\u0E49\u0E19\u0E21\u0E32\u0E40\u0E1E\u0E37\u0E48\u0E2D\u0E43\u0E04\u0E23\u0E01\u0E31\u0E19\u0E25\u0E48\u0E30\u0E04\u0E30?"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E08\u0E33\u0E17\u0E35\u0E48\u0E09\u0E31\u0E19\u0E40\u0E04\u0E22\u0E1A\u0E2D\u0E01\u0E44\u0E14\u0E49\u0E44\u0E2B\u0E21?
+        \u0E27\u0E34\u0E0D\u0E0D\u0E32\u0E13\u0E08\u0E33\u0E19\u0E27\u0E19\u0E21\u0E2B\u0E32\u0E28\u0E32\u0E25\u0E16\u0E39\u0E01\u0E43\u0E0A\u0E49\u0E40\u0E1E\u0E37\u0E48\u0E2D\u0E2A\u0E23\u0E49\u0E32\u0E07\u0E2A\u0E32\u0E21\u0E2A\u0E48\u0E27\u0E19"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E2A\u0E34\u0E48\u0E07\u0E17\u0E35\u0E48\u0E02\u0E32\u0E14\u0E2B\u0E32\u0E22\u0E44\u0E1B\u0E43\u0E19\u0E01\u0E32\u0E23\u0E2A\u0E23\u0E49\u0E32\u0E07\u0E1B\u0E23\u0E32\u0E0A\u0E0D\u0E4C\u0E01\u0E47\u0E04\u0E37\u0E2D\u0E23\u0E30\u0E1A\u0E1A\u0E1B\u0E49\u0E2D\u0E07\u0E01\u0E31\u0E19\u0E22\u0E31\u0E07\u0E44\u0E07\u0E25\u0E48\u0E30"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Belle
+      text: "\u0E2B\u0E21\u0E32\u0E22\u0E04\u0E27\u0E32\u0E21\u0E27\u0E48\u0E32\u0E21\u0E35\u0E1A\u0E32\u0E07\u0E2A\u0E34\u0E48\u0E07\u0E01\u0E33\u0E25\u0E31\u0E07\u0E04\u0E23\u0E2D\u0E1A\u0E07\u0E33\u0E23\u0E48\u0E32\u0E07\u0E40\u0E18\u0E2D\u0E2D\u0E22\u0E39\u0E48\u0E07\u0E31\u0E49\u0E19\u0E40\u0E2B\u0E23\u0E2D\u0E04\u0E30?"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E43\u0E0A\u0E48 \u0E1A\u0E32\u0E07\u0E2A\u0E34\u0E48\u0E07\u0E17\u0E35\u0E48\u0E15\u0E31\u0E27\u0E09\u0E31\u0E19\u0E40\u0E2D\u0E07\u0E01\u0E47\u0E44\u0E21\u0E48\u0E23\u0E39\u0E49...
+        \u0E15\u0E31\u0E27\u0E15\u0E19\u0E1B\u0E23\u0E34\u0E28\u0E19\u0E32\u0E08\u0E32\u0E01\u0E14\u0E27\u0E07\u0E08\u0E31\u0E19\u0E17\u0E23\u0E4C\u0E44\u0E14\u0E49\u0E2D\u0E27\u0E15\u0E32\u0E23\u0E25\u0E07\u0E21\u0E32\u0E43\u0E19\u0E23\u0E48\u0E32\u0E07\u0E40\u0E18\u0E2D"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E23\u0E48\u0E32\u0E07\u0E01\u0E32\u0E22\u0E02\u0E2D\u0E07\u0E2A\u0E34\u0E48\u0E07\u0E21\u0E35\u0E0A\u0E35\u0E27\u0E34\u0E15\u0E1A\u0E19\u0E42\u0E25\u0E01\u0E21\u0E35\u0E23\u0E30\u0E1A\u0E1A\u0E1B\u0E49\u0E2D\u0E07\u0E01\u0E31\u0E19\u0E01\u0E32\u0E23\u0E41\u0E17\u0E23\u0E01\u0E41\u0E0B\u0E07\u0E17\u0E35\u0E48\u0E22\u0E2D\u0E14\u0E40\u0E22\u0E35\u0E48\u0E22\u0E21
+        \u0E08\u0E36\u0E07\u0E22\u0E32\u0E01\u0E17\u0E35\u0E48\u0E21\u0E31\u0E19\u0E08\u0E30\u0E40\u0E02\u0E49\u0E32\u0E21\u0E32\u0E04\u0E23\u0E2D\u0E1A\u0E07\u0E33\u0E44\u0E14\u0E49\u0E2A\u0E33\u0E40\u0E23\u0E47\u0E08"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E40\u0E23\u0E37\u0E48\u0E2D\u0E07\u0E40\u0E25\u0E48\u0E32\u0E02\u0E2D\u0E07\u0E40\u0E18\u0E2D\u0E01\u0E47\u0E41\u0E2A\u0E14\u0E07\u0E43\u0E2B\u0E49\u0E40\u0E2B\u0E47\u0E19\u0E41\u0E25\u0E49\u0E27
+        \u0E23\u0E48\u0E32\u0E07\u0E17\u0E35\u0E48\u0E01\u0E23\u0E30\u0E15\u0E38\u0E01\u0E04\u0E37\u0E2D\u0E01\u0E32\u0E23\u0E15\u0E48\u0E2D\u0E15\u0E49\u0E32\u0E19\u0E20\u0E31\u0E22
+        \u0E40\u0E21\u0E37\u0E48\u0E2D\u0E23\u0E48\u0E32\u0E07\u0E01\u0E32\u0E22\u0E15\u0E49\u0E32\u0E19\u0E17\u0E32\u0E19\u0E44\u0E21\u0E48\u0E44\u0E14\u0E49
+        \u0E21\u0E31\u0E19\u0E01\u0E47\u0E2B\u0E22\u0E38\u0E14\u0E17\u0E33\u0E07\u0E32\u0E19\u0E25\u0E07\u0E42\u0E14\u0E22\u0E2A\u0E21\u0E1A\u0E39\u0E23\u0E13\u0E4C"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E1C\u0E34\u0E14\u0E01\u0E31\u0E1A\u0E23\u0E48\u0E32\u0E07\u0E02\u0E2D\u0E07\u0E1B\u0E23\u0E32\u0E0A\u0E0D\u0E4C\u0E17\u0E35\u0E48\u0E44\u0E21\u0E48\u0E21\u0E35\u0E23\u0E30\u0E1A\u0E1A\u0E1B\u0E49\u0E2D\u0E07\u0E01\u0E31\u0E19
+        \u0E21\u0E31\u0E19\u0E08\u0E36\u0E07\u0E2D\u0E27\u0E15\u0E32\u0E23\u0E25\u0E07\u0E21\u0E32\u0E44\u0E14\u0E49
+        \u0E41\u0E15\u0E48\u0E22\u0E31\u0E07\u0E15\u0E49\u0E2D\u0E07\u0E43\u0E0A\u0E49\u0E40\u0E27\u0E25\u0E32\u0E01\u0E27\u0E48\u0E32\u0E08\u0E30\u0E2A\u0E21\u0E1A\u0E39\u0E23\u0E13\u0E4C"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Belle
+      text: "\u0E16\u0E49\u0E32\u0E2D\u0E22\u0E48\u0E32\u0E07\u0E07\u0E31\u0E49\u0E19\u0E40\u0E23\u0E32\u0E04\u0E27\u0E23\u0E41\u0E01\u0E49\u0E44\u0E02\u0E22\u0E31\u0E07\u0E44\u0E07?"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E09\u0E31\u0E19\u0E21\u0E35\u0E27\u0E34\u0E18\u0E35\u0E2D\u0E22\u0E39\u0E48
+        \u0E41\u0E15\u0E48\u0E27\u0E48\u0E32\u0E21\u0E31\u0E19\u0E08\u0E30\u0E15\u0E49\u0E2D\u0E07\u0E1E\u0E36\u0E48\u0E07\u0E40\u0E18\u0E2D\u0E2B\u0E19\u0E31\u0E01\u2014"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Belle
+      text: "\u0E40\u0E2D\u0E32\u0E2A\u0E34 \u0E40\u0E1E\u0E37\u0E48\u0E2D\u0E40\u0E2D\u0E2A\u0E40\u0E15\u0E2D\u0E23\u0E4C\u0E41\u0E25\u0E49\u0E27\u0E09\u0E31\u0E19\u0E22\u0E2D\u0E21\u0E44\u0E14\u0E49\u0E2B\u0E21\u0E14\u0E41\u0E2B\u0E25\u0E30"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Narrator
+      text: "\u0E04\u0E27\u0E32\u0E21\u0E21\u0E38\u0E48\u0E07\u0E21\u0E31\u0E48\u0E19\u0E40\u0E1B\u0E25\u0E48\u0E07\u0E1B\u0E23\u0E30\u0E01\u0E32\u0E22\u0E1C\u0E48\u0E32\u0E19\u0E41\u0E27\u0E27\u0E15\u0E32\u0E02\u0E2D\u0E07\u0E40\u0E1A\u0E25\u0E25\u0E48\u0E32
+        \u0E08\u0E19\u0E0B\u0E2D\u0E21\u0E23\u0E39\u0E49\u0E2A\u0E36\u0E01\u0E44\u0E14\u0E49"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E2A\u0E34\u0E48\u0E07\u0E17\u0E35\u0E48\u0E40\u0E23\u0E32\u0E15\u0E49\u0E2D\u0E07\u0E17\u0E33\u0E04\u0E37\u0E2D\u0E40\u0E23\u0E35\u0E22\u0E01\u0E15\u0E31\u0E27\u0E40\u0E18\u0E2D\u0E01\u0E25\u0E31\u0E1A\u0E21\u0E32\u0E04\u0E38\u0E21\u0E23\u0E48\u0E32\u0E07\u0E41\u0E17\u0E19\u0E44\u0E2D\u0E49\u0E40\u0E1A\u0E37\u0E49\u0E2D\u0E01\u0E19\u0E31\u0E48\u0E19"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E09\u0E31\u0E19\u0E2D\u0E22\u0E32\u0E01\u0E43\u0E2B\u0E49\u0E40\u0E18\u0E2D\u0E2A\u0E23\u0E49\u0E32\u0E07\u0E2B\u0E21\u0E2D\u0E01\u0E04\u0E27\u0E32\u0E21\u0E17\u0E23\u0E07\u0E08\u0E33\u0E02\u0E36\u0E49\u0E19\u0E21\u0E32\u0E2D\u0E35\u0E01\u0E04\u0E23\u0E31\u0E49\u0E07
+        \u0E41\u0E15\u0E48\u0E04\u0E23\u0E32\u0E27\u0E19\u0E35\u0E49\u0E44\u0E21\u0E48\u0E43\u0E0A\u0E48\u0E04\u0E27\u0E32\u0E21\u0E17\u0E23\u0E07\u0E08\u0E33\u0E02\u0E2D\u0E07\u0E09\u0E31\u0E19"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E40\u0E1B\u0E47\u0E19\u0E04\u0E27\u0E32\u0E21\u0E17\u0E23\u0E07\u0E08\u0E33\u0E43\u0E19\u0E2D\u0E14\u0E35\u0E15\u0E02\u0E2D\u0E07\u0E1E\u0E27\u0E01\u0E40\u0E18\u0E2D\u0E2A\u0E2D\u0E07\u0E04\u0E19
+        \u0E08\u0E38\u0E14\u0E40\u0E23\u0E34\u0E48\u0E21\u0E15\u0E49\u0E19\u0E02\u0E2D\u0E07\u0E42\u0E28\u0E01\u0E19\u0E32\u0E0F\u0E01\u0E23\u0E23\u0E21\u0E17\u0E31\u0E49\u0E07\u0E2B\u0E21\u0E14"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Belle
+      text: "\u0E44\u0E14\u0E49\u0E04\u0E48\u0E30!"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Narrator
+      text: "\u0E21\u0E48\u0E32\u0E19\u0E2B\u0E21\u0E2D\u0E01\u0E1B\u0E01\u0E04\u0E25\u0E38\u0E21\u0E15\u0E31\u0E27\u0E0B\u0E2D\u0E21
+        \u0E04\u0E27\u0E32\u0E21\u0E07\u0E48\u0E27\u0E07\u0E40\u0E02\u0E49\u0E32\u0E04\u0E23\u0E2D\u0E1A\u0E07\u0E33\u0E40\u0E02\u0E32\u0E43\u0E19\u0E17\u0E31\u0E19\u0E17\u0E35"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Narrator
+      text: "\u0E22\u0E49\u0E2D\u0E19\u0E2D\u0E14\u0E35\u0E15"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E09\u0E31\u0E19\u0E25\u0E37\u0E21\u0E15\u0E32\u0E02\u0E36\u0E49\u0E19\u0E21\u0E32\u0E2D\u0E35\u0E01\u0E04\u0E23\u0E31\u0E49\u0E07
+        \u0E04\u0E23\u0E32\u0E27\u0E19\u0E35\u0E49\u0E14\u0E39\u0E40\u0E2B\u0E21\u0E37\u0E2D\u0E19\u0E08\u0E30\u0E15\u0E37\u0E48\u0E19\u0E2D\u0E22\u0E39\u0E48\u0E1A\u0E19\u0E01\u0E2D\u0E07\u0E1F\u0E32\u0E07\u0E43\u0E19\u0E22\u0E38\u0E49\u0E07\u0E09\u0E32\u0E07"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E17\u0E35\u0E48\u0E44\u0E2B\u0E19\u0E01\u0E31\u0E19\u0E25\u0E48\u0E30\u0E40\u0E19\u0E35\u0E48\u0E22!?
+        \u0E42\u0E2D\u0E22 \u0E1B\u0E27\u0E14\u0E2B\u0E31\u0E27\u0E0A\u0E30\u0E21\u0E31\u0E14
+        \u0E40\u0E1B\u0E47\u0E19\u0E40\u0E1E\u0E23\u0E32\u0E30\u0E23\u0E35\u0E1A\u0E2A\u0E48\u0E07\u0E40\u0E02\u0E49\u0E32\u0E21\u0E32\u0E41\u0E19\u0E48
+        \u0E46 \u0E40\u0E25\u0E22"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E14\u0E39\u0E40\u0E2B\u0E21\u0E37\u0E2D\u0E19\u0E08\u0E30\u0E16\u0E39\u0E01\u0E2A\u0E48\u0E07\u0E21\u0E32\u0E41\u0E1A\u0E1A\u0E41\u0E23\u0E01\u0E2A\u0E34\u0E19\u0E30
+        \u0E21\u0E35\u0E01\u0E32\u0E22\u0E2B\u0E22\u0E32\u0E1A\u0E14\u0E49\u0E27\u0E22
+        \u0E41\u0E15\u0E48\u0E14\u0E39\u0E40\u0E14\u0E47\u0E01\u0E01\u0E27\u0E48\u0E32\u0E09\u0E31\u0E19\u0E44\u0E1B\u0E2B\u0E25\u0E32\u0E22\u0E02\u0E38\u0E21\u0E40\u0E25\u0E22\u0E19\u0E30\u0E40\u0E19\u0E35\u0E48\u0E22"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Narrator
+      text: "\u0E40\u0E2A\u0E35\u0E22\u0E07\u0E40\u0E08\u0E37\u0E49\u0E2D\u0E22\u0E41\u0E08\u0E49\u0E27\u0E02\u0E49\u0E32\u0E07\u0E19\u0E2D\u0E01\u0E14\u0E36\u0E07\u0E14\u0E39\u0E14\u0E04\u0E27\u0E32\u0E21\u0E2A\u0E19\u0E43\u0E08\u0E02\u0E2D\u0E07\u0E0B\u0E2D\u0E21
+        \u0E40\u0E14\u0E47\u0E01\u0E2B\u0E0D\u0E34\u0E07\u0E2A\u0E2D\u0E07\u0E04\u0E19\u0E40\u0E14\u0E34\u0E19\u0E40\u0E02\u0E49\u0E32\u0E21\u0E32
+        \u0E40\u0E02\u0E32\u0E08\u0E36\u0E07\u0E23\u0E35\u0E1A\u0E0B\u0E38\u0E01\u0E40\u0E02\u0E49\u0E32\u0E01\u0E2D\u0E07\u0E1F\u0E32\u0E07\u0E14\u0E49\u0E27\u0E22\u0E2A\u0E31\u0E0D\u0E0A\u0E32\u0E15\u0E0D\u0E32\u0E13"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "(\u0E17\u0E33\u0E44\u0E21\u0E09\u0E31\u0E19\u0E15\u0E49\u0E2D\u0E07\u0E0B\u0E48\u0E2D\u0E19\u0E14\u0E49\u0E27\u0E22\u0E40\u0E19\u0E35\u0E48\u0E22?)"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: ???
+      text: "\u0E40\u0E2D\u0E2A\u0E40\u0E15\u0E2D\u0E23\u0E4C \u0E40\u0E14\u0E34\u0E19\u0E40\u0E2B\u0E19\u0E37\u0E48\u0E2D\u0E22\u0E44\u0E2B\u0E21?
+        \u0E43\u0E2B\u0E49\u0E09\u0E31\u0E19\u0E0A\u0E48\u0E27\u0E22\u0E16\u0E37\u0E2D\u0E40\u0E16\u0E2D\u0E30"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Ester
+      text: "\u0E40\u0E1A\u0E25\u0E25\u0E48\u0E32 \u0E41\u0E04\u0E48\u0E19\u0E34\u0E14\u0E40\u0E14\u0E35\u0E22\u0E27\u0E40\u0E2D\u0E07"
+      showPlayer: 1
+      showCharacter: 1
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Narrator
+      text: "\u0E0A\u0E37\u0E48\u0E2D\u0E17\u0E35\u0E48\u0E04\u0E38\u0E49\u0E19\u0E40\u0E04\u0E22\u0E17\u0E33\u0E43\u0E2B\u0E49\u0E0B\u0E2D\u0E21\u0E0A\u0E30\u0E42\u0E07\u0E01\u0E2B\u0E19\u0E49\u0E32\u0E02\u0E36\u0E49\u0E19\u0E21\u0E32\u0E14\u0E39
+        \u0E1E\u0E27\u0E01\u0E40\u0E18\u0E2D\u0E04\u0E37\u0E2D\u0E40\u0E2D\u0E2A\u0E40\u0E15\u0E2D\u0E23\u0E4C\u0E41\u0E25\u0E30\u0E40\u0E1A\u0E25\u0E25\u0E48\u0E32\u0E43\u0E19\u0E27\u0E31\u0E22\u0E40\u0E14\u0E47\u0E01"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "(\u0E42\u0E2D\u0E4A\u0E30 \u0E40\u0E08\u0E2D\u0E44\u0E27\u0E01\u0E27\u0E48\u0E32\u0E17\u0E35\u0E48\u0E04\u0E34\u0E14)"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Ester
+      text: "\u0E22\u0E31\u0E07\u0E40\u0E2B\u0E25\u0E37\u0E2D\u0E40\u0E01\u0E47\u0E1A\u0E40\u0E1A\u0E2D\u0E23\u0E4C\u0E23\u0E35\u0E48\u0E2D\u0E22\u0E39\u0E48\u0E19\u0E35\u0E48
+        \u0E43\u0E0A\u0E48\u0E44\u0E2B\u0E21?"
+      showPlayer: 1
+      showCharacter: 1
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Belle
+      text: "\u0E44\u0E21\u0E48\u0E44\u0E14\u0E49 \u0E46 \u0E40\u0E2D\u0E2A\u0E40\u0E15\u0E2D\u0E23\u0E4C\u0E19\u0E48\u0E30\u0E01\u0E25\u0E31\u0E1A\u0E44\u0E1B\u0E40\u0E25\u0E22
+        \u0E40\u0E14\u0E35\u0E4B\u0E22\u0E27\u0E09\u0E31\u0E19\u0E08\u0E31\u0E14\u0E01\u0E32\u0E23\u0E15\u0E48\u0E2D\u0E40\u0E2D\u0E07"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Ester
+      text: "\u0E02\u0E2D\u0E09\u0E31\u0E19\u0E40\u0E16\u0E2D\u0E30\u0E19\u0E30 \u0E44\u0E2B\u0E19
+        \u0E46 \u0E01\u0E47\u0E44\u0E14\u0E49\u0E2D\u0E2D\u0E01\u0E21\u0E32\u0E41\u0E25\u0E49\u0E27
+        \u0E01\u0E47\u0E2D\u0E22\u0E32\u0E01\u0E43\u0E0A\u0E49\u0E40\u0E27\u0E25\u0E32\u0E43\u0E2B\u0E49\u0E04\u0E38\u0E49\u0E21\u0E2A\u0E31\u0E01\u0E2B\u0E19\u0E48\u0E2D\u0E22"
+      showPlayer: 1
+      showCharacter: 1
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Narrator
+      text: "\u0E40\u0E2D\u0E2A\u0E40\u0E15\u0E2D\u0E23\u0E4C\u0E1E\u0E19\u0E21\u0E21\u0E37\u0E2D\u0E02\u0E2D\u0E23\u0E49\u0E2D\u0E07\u0E08\u0E19\u0E40\u0E1A\u0E25\u0E25\u0E48\u0E32\u0E43\u0E08\u0E2D\u0E48\u0E2D\u0E19\u0E22\u0E2D\u0E21\u0E43\u0E2B\u0E49\u0E44\u0E1B\u0E14\u0E49\u0E27\u0E22
+        \u0E40\u0E18\u0E2D\u0E14\u0E35\u0E43\u0E08\u0E08\u0E19\u0E1E\u0E38\u0E48\u0E07\u0E40\u0E02\u0E49\u0E32\u0E44\u0E1B\u0E01\u0E2D\u0E14\u0E40\u0E1A\u0E25\u0E25\u0E48\u0E32"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Ester
+      text: "\u0E40\u0E1A\u0E25\u0E25\u0E48\u0E32 \u0E02\u0E2D\u0E1A\u0E04\u0E38\u0E13\u0E19\u0E49\u0E32\u0E32\u0E32"
       showPlayer: 1
       showCharacter: 1
       isPlayerSpeaking: 0
       characterPortrait: {fileID: 0}
     - characterName: Zom
-      text: "\u0E43\u0E08\u0E40\u0E22\u0E47\u0E19\u0E01\u0E48\u0E2D\u0E19\u0E2A\u0E34\u0E04\u0E23\u0E31\u0E1A!"
+      text: "(\u0E15\u0E32\u0E21\u0E44\u0E1B\u0E14\u0E39\u0E01\u0E47\u0E41\u0E25\u0E49\u0E27\u0E01\u0E31\u0E19)"
       showPlayer: 1
-      showCharacter: 1
+      showCharacter: 0
       isPlayerSpeaking: 1
       characterPortrait: {fileID: 0}
-    - characterName: '{BOSS}'
-      text: "\u0E21\u0E32\u0E2A\u0E19\u0E38\u0E01\u0E14\u0E49\u0E27\u0E22\u0E01\u0E31\u0E19\u0E2B\u0E19\u0E48\u0E2D\u0E22\u0E44\u0E2B\u0E21?"
+    - characterName: Narrator
+      text: "\u0E0B\u0E2D\u0E21\u0E41\u0E2D\u0E1A\u0E15\u0E32\u0E21\u0E17\u0E31\u0E49\u0E07\u0E2A\u0E2D\u0E07\u0E04\u0E19\u0E40\u0E02\u0E49\u0E32\u0E44\u0E1B\u0E43\u0E19\u0E1B\u0E48\u0E32\u0E08\u0E19\u0E1E\u0E27\u0E01\u0E40\u0E18\u0E2D\u0E2B\u0E22\u0E38\u0E14\u0E2D\u0E22\u0E39\u0E48\u0E2B\u0E19\u0E49\u0E32\u0E1E\u0E38\u0E48\u0E21\u0E40\u0E1A\u0E2D\u0E23\u0E4C\u0E23\u0E35\u0E48"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Ester
+      text: "\u0E40\u0E1A\u0E25\u0E25\u0E48\u0E32\u0E1E\u0E1A\u0E17\u0E35\u0E48\u0E19\u0E35\u0E48\u0E44\u0E14\u0E49\u0E44\u0E07
+        \u0E40\u0E1A\u0E2D\u0E23\u0E4C\u0E23\u0E35\u0E48\u0E40\u0E22\u0E2D\u0E30\u0E21\u0E32\u0E01\u0E40\u0E25\u0E22"
       showPlayer: 1
       showCharacter: 1
       isPlayerSpeaking: 0
       characterPortrait: {fileID: 0}
-    victoryDialogueLines: []
+    - characterName: Belle
+      text: "\u0E01\u0E47\u0E19\u0E48\u0E30\u0E19\u0E30\u2014"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Narrator
+      text: "\u0E17\u0E31\u0E19\u0E43\u0E14\u0E19\u0E31\u0E49\u0E19 \u0E2B\u0E21\u0E32\u0E1B\u0E48\u0E32\u0E2A\u0E32\u0E21\u0E15\u0E31\u0E27\u0E01\u0E47\u0E40\u0E14\u0E34\u0E19\u0E2D\u0E2D\u0E01\u0E21\u0E32\u0E08\u0E32\u0E01\u0E1E\u0E38\u0E48\u0E21\u0E2B\u0E0D\u0E49\u0E32\u0E43\u0E01\u0E25\u0E49
+        \u0E46 \u0E17\u0E33\u0E43\u0E2B\u0E49\u0E17\u0E31\u0E49\u0E07\u0E2A\u0E2D\u0E07\u0E15\u0E01\u0E43\u0E08"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Belle
+      text: "\u0E40\u0E2D\u0E2A\u0E40\u0E15\u0E2D\u0E23\u0E4C \u0E2D\u0E22\u0E39\u0E48\u0E02\u0E49\u0E32\u0E07\u0E2B\u0E25\u0E31\u0E07\u0E09\u0E31\u0E19\u0E40\u0E2D\u0E32\u0E44\u0E27\u0E49\u0E19\u0E30"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Belle
+      text: "\u0E1E\u0E2D\u0E09\u0E31\u0E19\u0E43\u0E2B\u0E49\u0E2A\u0E31\u0E0D\u0E0D\u0E32\u0E13
+        \u0E01\u0E47\u0E43\u0E2B\u0E49\u0E27\u0E34\u0E48\u0E07\u0E2B\u0E19\u0E35\u0E44\u0E1B\u0E01\u0E48\u0E2D\u0E19\u0E40\u0E25\u0E22"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Ester
+      text: "\u0E40\u0E1A\u0E25\u0E25\u0E48\u0E32... \u0E41\u0E04\u0E48\u0E01! \u0E41\u0E04\u0E48\u0E01!"
+      showPlayer: 1
+      showCharacter: 1
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Belle
+      text: "\u0E40\u0E2D\u0E2A\u0E40\u0E15\u0E2D\u0E23\u0E4C!"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Narrator
+      text: "\u0E40\u0E2D\u0E2A\u0E40\u0E15\u0E2D\u0E23\u0E4C\u0E25\u0E07\u0E44\u0E1B\u0E01\u0E2D\u0E07\u0E01\u0E31\u0E1A\u0E1E\u0E37\u0E49\u0E19\u0E40\u0E1E\u0E23\u0E32\u0E30\u0E44\u0E2D\u0E2B\u0E19\u0E31\u0E01
+        \u0E2B\u0E21\u0E32\u0E1B\u0E48\u0E32\u0E15\u0E31\u0E27\u0E2B\u0E19\u0E36\u0E48\u0E07\u0E01\u0E23\u0E30\u0E42\u0E08\u0E19\u0E43\u0E2A\u0E48\u0E17\u0E31\u0E49\u0E07\u0E2A\u0E2D\u0E07
+        \u0E0B\u0E2D\u0E21\u0E08\u0E36\u0E07\u0E1E\u0E38\u0E48\u0E07\u0E40\u0E2D\u0E32\u0E41\u0E02\u0E19\u0E02\u0E27\u0E32\u0E44\u0E1B\u0E23\u0E31\u0E1A\u0E1B\u0E32\u0E01\u0E21\u0E31\u0E19\u0E44\u0E27\u0E49"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E41\u0E2B\u0E21 \u0E04\u0E34\u0E14\u0E27\u0E48\u0E32\u0E09\u0E31\u0E19\u0E08\u0E30\u0E19\u0E31\u0E48\u0E07\u0E1A\u0E37\u0E49\u0E2D\u0E23\u0E36\u0E44\u0E07
+        \u0E08\u0E31\u0E4A\u0E14\u0E07\u0E48\u0E32\u0E27\u0E40\u0E2D\u0E4A\u0E22!"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Narrator
+      text: "\u0E40\u0E02\u0E32\u0E1F\u0E32\u0E14\u0E2B\u0E21\u0E32\u0E1B\u0E48\u0E32\u0E17\u0E35\u0E48\u0E01\u0E31\u0E14\u0E41\u0E02\u0E19\u0E25\u0E07\u0E01\u0E31\u0E1A\u0E1E\u0E37\u0E49\u0E19
+        \u0E01\u0E48\u0E2D\u0E19\u0E40\u0E15\u0E30\u0E2A\u0E48\u0E07\u0E21\u0E31\u0E19\u0E01\u0E25\u0E31\u0E1A\u0E44\u0E1B\u0E2B\u0E32\u0E40\u0E1E\u0E37\u0E48\u0E2D\u0E19
+        \u0E2B\u0E21\u0E32\u0E1B\u0E48\u0E32\u0E17\u0E31\u0E49\u0E07\u0E2A\u0E32\u0E21\u0E08\u0E36\u0E07\u0E16\u0E2D\u0E22\u0E01\u0E25\u0E31\u0E1A\u0E40\u0E02\u0E49\u0E32\u0E1B\u0E48\u0E32"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Belle
+      text: "\u0E40\u0E2D\u0E2A\u0E40\u0E15\u0E2D\u0E23\u0E4C \u0E44\u0E2B\u0E27\u0E44\u0E2B\u0E21?
+        \u0E40\u0E14\u0E35\u0E4B\u0E22\u0E27\u0E09\u0E31\u0E19\u0E23\u0E35\u0E1A\u0E1E\u0E32\u0E40\u0E18\u0E2D\u0E44\u0E1B\u0E40\u0E2D\u0E07"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E40\u0E2E\u0E49\u0E22 \u0E46 \u0E43\u0E2B\u0E49\u0E09\u0E31\u0E19\u0E0A\u0E48\u0E27\u0E22\u0E14\u0E35\u0E01\u0E27\u0E48\u0E32"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Narrator
+      text: "\u0E0B\u0E2D\u0E21\u0E2D\u0E38\u0E49\u0E21\u0E40\u0E2D\u0E2A\u0E40\u0E15\u0E2D\u0E23\u0E4C\u0E02\u0E36\u0E49\u0E19\u0E21\u0E32
+        \u0E40\u0E1A\u0E25\u0E25\u0E48\u0E32\u0E08\u0E36\u0E07\u0E19\u0E33\u0E17\u0E32\u0E07\u0E40\u0E02\u0E32\u0E44\u0E1B\u0E22\u0E31\u0E07\u0E2A\u0E16\u0E32\u0E19\u0E40\u0E25\u0E35\u0E49\u0E22\u0E07\u0E40\u0E14\u0E47\u0E01\u0E01\u0E33\u0E1E\u0E23\u0E49\u0E32"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Belle
+      text: "\u0E41\u0E02\u0E19\u0E19\u0E32\u0E22\u0E40\u0E1B\u0E47\u0E19\u0E22\u0E31\u0E07\u0E44\u0E07\u0E1A\u0E49\u0E32\u0E07?"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E2B\u0E19\u0E31\u0E01\u0E01\u0E27\u0E48\u0E32\u0E19\u0E35\u0E49\u0E01\u0E47\u0E40\u0E04\u0E22\u0E42\u0E14\u0E19\u0E21\u0E32\u0E41\u0E25\u0E49\u0E27
+        \u0E41\u0E04\u0E48\u0E19\u0E35\u0E49\u0E2A\u0E34\u0E27 \u0E46"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Belle
+      text: "\u0E19\u0E32\u0E22\u0E0A\u0E37\u0E48\u0E2D\u0E2D\u0E30\u0E44\u0E23\u0E40\u0E2B\u0E23\u0E2D?"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E09\u0E31\u0E19\u0E0A\u0E37\u0E48\u0E2D\u0E0B\u0E2D\u0E21 \u0E40\u0E1B\u0E47\u0E19\u0E0B\u0E2D\u2014
+        \u0E40\u0E1B\u0E47\u0E19\u0E21\u0E19\u0E38\u0E29\u0E22\u0E4C"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Ester
+      text: "\u0E2D\u0E30\u0E44\u0E23\u0E25\u0E48\u0E30\u0E19\u0E31\u0E48\u0E19 \u0E02\u0E2D\u0E1A\u0E04\u0E38\u0E13\u0E17\u0E35\u0E48\u0E0A\u0E48\u0E27\u0E22\u0E19\u0E30
+        \u0E0B\u0E2D\u0E21"
+      showPlayer: 1
+      showCharacter: 1
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E2D\u0E37\u0E21"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Narrator
+      text: "\u0E1B\u0E23\u0E30\u0E15\u0E39\u0E2A\u0E16\u0E32\u0E19\u0E40\u0E25\u0E35\u0E49\u0E22\u0E07\u0E40\u0E14\u0E47\u0E01\u0E01\u0E33\u0E1E\u0E23\u0E49\u0E32\u0E40\u0E1B\u0E34\u0E14\u0E2D\u0E2D\u0E01
+        \u0E40\u0E1C\u0E22\u0E43\u0E2B\u0E49\u0E40\u0E2B\u0E47\u0E19\u0E0A\u0E32\u0E22\u0E2B\u0E0D\u0E34\u0E07\u0E2D\u0E32\u0E22\u0E38\u0E23\u0E32\u0E27\u0E2A\u0E32\u0E21\u0E2A\u0E34\u0E1A"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Belle
+      text: "\u0E04\u0E38\u0E13\u0E1E\u0E48\u0E2D \u0E04\u0E38\u0E13\u0E41\u0E21\u0E48\u0E04\u0E30
+        \u0E40\u0E2D\u0E2A\u0E40\u0E15\u0E2D\u0E23\u0E4C..."
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Father
+      text: "\u0E44\u0E21\u0E48\u0E40\u0E1B\u0E47\u0E19\u0E44\u0E23 \u0E2A\u0E48\u0E07\u0E40\u0E18\u0E2D\u0E21\u0E32\u0E19\u0E35\u0E48
+        \u0E40\u0E14\u0E35\u0E4B\u0E22\u0E27\u0E09\u0E31\u0E19\u0E08\u0E31\u0E14\u0E01\u0E32\u0E23\u0E15\u0E48\u0E2D\u0E40\u0E2D\u0E07"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Mother
+      text: "\u0E41\u0E25\u0E49\u0E27\u0E40\u0E14\u0E47\u0E01\u0E2B\u0E19\u0E38\u0E48\u0E21\u0E04\u0E19\u0E19\u0E35\u0E49\u0E43\u0E04\u0E23\u0E01\u0E31\u0E19\u0E40\u0E2B\u0E23\u0E2D\u0E08\u0E4A\u0E30?"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E1C\u0E21\u0E0B\u0E2D\u0E21\u0E04\u0E23\u0E31\u0E1A"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Belle
+      text: "\u0E40\u0E02\u0E32\u0E42\u0E1C\u0E25\u0E48\u0E21\u0E32\u0E08\u0E32\u0E01\u0E1B\u0E48\u0E32\u0E0A\u0E48\u0E27\u0E22\u0E1E\u0E27\u0E01\u0E40\u0E23\u0E32\u0E17\u0E31\u0E49\u0E07\u0E04\u0E39\u0E48\u0E08\u0E32\u0E01\u0E2B\u0E21\u0E32\u0E1B\u0E48\u0E32\u0E19\u0E48\u0E30\u0E04\u0E48\u0E30"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Mother
+      text: "\u0E08\u0E32\u0E01\u0E1B\u0E48\u0E32\u0E2A\u0E34\u0E19\u0E30... \u0E41\u0E1B\u0E25\u0E01\u0E08\u0E23\u0E34\u0E07\u0E40\u0E0A\u0E35\u0E22\u0E27
+        \u0E40\u0E02\u0E49\u0E32\u0E21\u0E32\u0E01\u0E48\u0E2D\u0E19\u0E40\u0E16\u0E2D\u0E30\u0E08\u0E49\u0E30"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Narrator
+      text: "\u0E17\u0E31\u0E49\u0E07\u0E04\u0E39\u0E48\u0E40\u0E14\u0E34\u0E19\u0E40\u0E02\u0E49\u0E32\u0E44\u0E1B\u0E15\u0E32\u0E21\u0E04\u0E33\u0E40\u0E0A\u0E37\u0E49\u0E2D\u0E40\u0E0A\u0E34\u0E0D\u0E02\u0E2D\u0E07\u0E40\u0E18\u0E2D"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E04\u0E38\u0E13\u0E1E\u0E48\u0E2D\u0E04\u0E38\u0E13\u0E41\u0E21\u0E48\u0E02\u0E2D\u0E07\u0E40\u0E1A\u0E25\u0E25\u0E48\u0E32\u0E40\u0E2B\u0E23\u0E2D?"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Belle
+      text: "\u0E40\u0E02\u0E49\u0E32\u0E43\u0E08\u0E1C\u0E34\u0E14\u0E41\u0E25\u0E49\u0E27
+        \u0E1E\u0E48\u0E2D\u0E41\u0E21\u0E48\u0E40\u0E2D\u0E2A\u0E40\u0E15\u0E2D\u0E23\u0E4C\u0E15\u0E48\u0E32\u0E07\u0E2B\u0E32\u0E01"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Belle
+      text: "\u0E17\u0E35\u0E48\u0E09\u0E31\u0E19\u0E40\u0E23\u0E35\u0E22\u0E01\u0E2D\u0E22\u0E48\u0E32\u0E07\u0E07\u0E31\u0E49\u0E19\u0E40\u0E1E\u0E23\u0E32\u0E30\u0E40\u0E14\u0E47\u0E01\u0E01\u0E33\u0E1E\u0E23\u0E49\u0E32\u0E17\u0E38\u0E01\u0E04\u0E19\u0E21\u0E2D\u0E07\u0E1E\u0E27\u0E01\u0E17\u0E48\u0E32\u0E19\u0E40\u0E1B\u0E47\u0E19\u0E1E\u0E48\u0E2D\u0E01\u0E31\u0E1A\u0E41\u0E21\u0E48\u0E19\u0E48\u0E30"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Mother
+      text: "\u0E0B\u0E2D\u0E21 \u0E40\u0E18\u0E2D\u0E21\u0E32\u0E08\u0E32\u0E01\u0E44\u0E2B\u0E19\u0E40\u0E2B\u0E23\u0E2D\u0E08\u0E4A\u0E30?
+        \u0E09\u0E31\u0E19\u0E08\u0E30\u0E44\u0E14\u0E49\u0E44\u0E1B\u0E2A\u0E48\u0E07\u0E40\u0E18\u0E2D\u0E01\u0E25\u0E31\u0E1A\u0E1A\u0E49\u0E32\u0E19"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E2D\u0E4B\u0E2D \u0E04\u0E37\u0E2D\u0E27\u0E48\u0E32... \u0E1C\u0E21\u0E40\u0E1B\u0E47\u0E19\u0E40\u0E14\u0E47\u0E01\u0E40\u0E23\u0E48\u0E23\u0E48\u0E2D\u0E19\u0E19\u0E48\u0E30\u0E04\u0E23\u0E31\u0E1A"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Mother
+      text: "\u0E2D\u0E22\u0E48\u0E32\u0E07\u0E07\u0E31\u0E49\u0E19\u0E40\u0E2B\u0E23\u0E2D\u0E08\u0E4A\u0E30
+        \u0E16\u0E49\u0E32\u0E2D\u0E22\u0E48\u0E32\u0E07\u0E07\u0E31\u0E49\u0E19\u0E2D\u0E22\u0E32\u0E01\u0E21\u0E32\u0E2D\u0E22\u0E39\u0E48\u0E01\u0E31\u0E1A\u0E1E\u0E27\u0E01\u0E40\u0E23\u0E32\u0E44\u0E2B\u0E21?"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E23\u0E39\u0E49\u0E15\u0E31\u0E27\u0E2D\u0E35\u0E01\u0E17\u0E35\u0E09\u0E31\u0E19\u0E01\u0E47\u0E40\u0E14\u0E34\u0E19\u0E15\u0E32\u0E21\u0E40\u0E1A\u0E25\u0E25\u0E48\u0E32\u0E21\u0E32\u0E2B\u0E22\u0E38\u0E14\u0E2D\u0E22\u0E39\u0E48\u0E2B\u0E19\u0E49\u0E32\u0E42\u0E23\u0E07\u0E2D\u0E32\u0E2B\u0E32\u0E23
+        \u0E40\u0E14\u0E47\u0E01\u0E0A\u0E32\u0E22\u0E2B\u0E0D\u0E34\u0E07\u0E21\u0E32\u0E01\u0E2B\u0E19\u0E49\u0E32\u0E2B\u0E25\u0E32\u0E22\u0E15\u0E32\u0E19\u0E31\u0E48\u0E07\u0E40\u0E25\u0E48\u0E19\u0E04\u0E38\u0E22\u0E01\u0E31\u0E19\u0E2D\u0E22\u0E48\u0E32\u0E07\u0E2A\u0E19\u0E38\u0E01\u0E2A\u0E19\u0E32\u0E19"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Belle
+      text: "\u0E17\u0E35\u0E48\u0E19\u0E35\u0E48\u0E04\u0E37\u0E2D\u0E2B\u0E49\u0E2D\u0E07\u0E2D\u0E32\u0E2B\u0E32\u0E23
+        \u0E40\u0E1B\u0E47\u0E19\u0E17\u0E35\u0E48\u0E23\u0E27\u0E21\u0E15\u0E31\u0E27\u0E02\u0E2D\u0E07\u0E1E\u0E27\u0E01\u0E40\u0E23\u0E32\u0E01\u0E48\u0E2D\u0E19\u0E2D\u0E2D\u0E01\u0E44\u0E1B\u0E27\u0E34\u0E48\u0E07\u0E40\u0E25\u0E48\u0E19"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E2D\u0E37\u0E2D \u0E2E\u0E36"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: ???
+      text: "\u0E2D\u0E30\u0E44\u0E23\u0E01\u0E31\u0E19 \u0E44\u0E2D\u0E49\u0E1B\u0E0F\u0E34\u0E01\u0E34\u0E23\u0E34\u0E22\u0E32\u0E2D\u0E22\u0E48\u0E32\u0E07\u0E07\u0E31\u0E49\u0E19?"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Belle
+      text: "\u0E44\u0E21\u0E48\u0E40\u0E2D\u0E32\u0E19\u0E48\u0E32 \u0E41\u0E08\u0E47\u0E04"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Jack
+      text: "\u0E01\u0E47\u0E14\u0E39\u0E17\u0E35\u0E48\u0E21\u0E31\u0E19\u0E17\u0E33\u0E17\u0E48\u0E32\u0E17\u0E33\u0E17\u0E32\u0E07\u0E2A\u0E34\u0E1E\u0E35\u0E48\u0E40\u0E1A\u0E25\u0E25\u0E48\u0E32
+        \u0E41\u0E25\u0E49\u0E27\u0E2D\u0E35\u0E01\u0E2D\u0E22\u0E48\u0E32\u0E07\u0E44\u0E2D\u0E49\u0E2B\u0E21\u0E2D\u0E19\u0E35\u0E48\u0E01\u0E47\u0E15\u0E49\u0E2D\u0E07\u0E2D\u0E22\u0E39\u0E48\u0E01\u0E31\u0E1A\u0E40\u0E23\u0E32\u0E15\u0E48\u0E2D\u0E08\u0E32\u0E01\u0E19\u0E35\u0E49\u0E14\u0E49\u0E27\u0E22\u0E19\u0E35\u0E48
+        \u0E08\u0E30\u0E43\u0E2B\u0E49\u0E43\u0E08\u0E2D\u0E48\u0E2D\u0E19\u0E40\u0E21\u0E34\u0E19\u0E44\u0E1B\u0E44\u0E21\u0E48\u0E44\u0E14\u0E49\u0E2B\u0E23\u0E2D\u0E01"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E41\u0E08\u0E47\u0E04\u0E40\u0E1B\u0E47\u0E19\u0E2B\u0E19\u0E36\u0E48\u0E07\u0E43\u0E19\u0E44\u0E21\u0E48\u0E01\u0E35\u0E48\u0E04\u0E19\u0E17\u0E35\u0E48\u0E09\u0E31\u0E19\u0E08\u0E33\u0E44\u0E14\u0E49\u0E17\u0E35\u0E48\u0E19\u0E35\u0E48
+        \u0E17\u0E48\u0E32\u0E17\u0E35\u0E22\u0E35\u0E22\u0E27\u0E19\u0E01\u0E27\u0E19\u0E1B\u0E23\u0E30\u0E2A\u0E32\u0E17\u0E02\u0E2D\u0E07\u0E40\u0E02\u0E32\u0E17\u0E33\u0E43\u0E2B\u0E49\u0E09\u0E31\u0E19\u0E2B\u0E07\u0E38\u0E14\u0E2B\u0E07\u0E34\u0E14\u0E2D\u0E22\u0E39\u0E48\u0E01\u0E25\u0E32\u0E22
+        \u0E46"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Narrator
+      text: "\u0E40\u0E1A\u0E25\u0E25\u0E48\u0E32\u0E1E\u0E32\u0E0B\u0E2D\u0E21\u0E44\u0E1B\u0E22\u0E31\u0E07\u0E2B\u0E49\u0E2D\u0E07\u0E16\u0E31\u0E14\u0E44\u0E1B
+        \u0E2B\u0E49\u0E2D\u0E07\u0E19\u0E2D\u0E19\u0E02\u0E2D\u0E07\u0E40\u0E2D\u0E2A\u0E40\u0E15\u0E2D\u0E23\u0E4C"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Belle
+      text: "\u0E40\u0E2D\u0E2A\u0E40\u0E15\u0E2D\u0E23\u0E4C~"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Ester
+      text: "\u0E40\u0E1A\u0E25\u0E25\u0E48\u0E32~"
+      showPlayer: 1
+      showCharacter: 1
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Ester
+      text: "\u0E02\u0E2D\u0E1A\u0E04\u0E38\u0E13\u0E19\u0E30\u0E0B\u0E2D\u0E21"
+      showPlayer: 1
+      showCharacter: 1
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E40\u0E2D\u0E4A\u0E30 \u0E09\u0E31\u0E19\u0E22\u0E31\u0E07\u0E44\u0E21\u0E48\u0E44\u0E14\u0E49\u0E41\u0E19\u0E30\u0E19\u0E33\u0E15\u0E31\u0E27\u0E40\u0E25\u0E22\u0E19\u0E30"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Ester
+      text: "\u0E09\u0E31\u0E19\u0E41\u0E04\u0E48\u0E44\u0E2D \u0E44\u0E21\u0E48\u0E44\u0E14\u0E49\u0E2B\u0E39\u0E2B\u0E19\u0E27\u0E01\u0E19\u0E30"
+      showPlayer: 1
+      showCharacter: 1
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Narrator
+      text: "\u0E40\u0E21\u0E37\u0E48\u0E2D\u0E15\u0E01\u0E40\u0E22\u0E47\u0E19 \u0E17\u0E38\u0E01\u0E04\u0E19\u0E40\u0E02\u0E49\u0E32\u0E19\u0E2D\u0E19\u0E43\u0E19\u0E2B\u0E49\u0E2D\u0E07\u0E23\u0E27\u0E21\u0E01\u0E48\u0E2D\u0E19\u0E08\u0E30\u0E15\u0E37\u0E48\u0E19\u0E21\u0E32\u0E1E\u0E1A\u0E1F\u0E49\u0E32\u0E43\u0E2A
+        \u0E41\u0E15\u0E48\u0E0B\u0E2D\u0E21\u0E23\u0E39\u0E49\u0E15\u0E31\u0E27\u0E2D\u0E35\u0E01\u0E17\u0E35\u0E01\u0E47\u0E15\u0E49\u0E2D\u0E07\u0E21\u0E32\u0E1E\u0E23\u0E27\u0E19\u0E14\u0E34\u0E19\u0E15\u0E32\u0E01\u0E40\u0E2B\u0E07\u0E37\u0E48\u0E2D\u0E43\u0E19\u0E44\u0E23\u0E48\u0E0B\u0E30\u0E41\u0E25\u0E49\u0E27"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "(\u0E40\u0E2D\u0E4A\u0E30 \u0E44\u0E2B\u0E07\u0E09\u0E31\u0E19\u0E21\u0E32\u0E40\u0E1B\u0E47\u0E19\u0E17\u0E48\u0E32\u0E19\u0E35\u0E49\u0E44\u0E14\u0E49\u0E25\u0E48\u0E30\u0E40\u0E19\u0E35\u0E48\u0E22?)"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Jack
+      text: "\u0E17\u0E33\u0E2B\u0E19\u0E49\u0E32\u0E2D\u0E22\u0E48\u0E32\u0E07\u0E07\u0E31\u0E49\u0E19
+        \u0E1B\u0E01\u0E15\u0E34\u0E44\u0E21\u0E48\u0E17\u0E33\u0E07\u0E32\u0E19\u0E2D\u0E30\u0E44\u0E23\u0E2D\u0E22\u0E48\u0E32\u0E07\u0E07\u0E35\u0E49\u0E25\u0E48\u0E30\u0E2A\u0E34\u0E17\u0E48\u0E32"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E40\u0E2D\u0E2D\u0E14\u0E34 \u0E40\u0E14\u0E47\u0E01\u0E40\u0E1B\u0E23\u0E15"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Jack
+      text: "\u0E40\u0E2E\u0E49\u0E22 \u0E1E\u0E39\u0E14\u0E27\u0E48\u0E32\u0E2D\u0E30\u0E44\u0E23\u0E19\u0E30\u0E40\u0E21\u0E37\u0E48\u0E2D\u0E01\u0E35\u0E49!"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Belle
+      text: "\u0E41\u0E08\u0E47\u0E04"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E2B\u0E36"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Belle
+      text: "\u0E0B\u0E2D\u0E21\u0E14\u0E49\u0E27\u0E22"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: ...
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E19\u0E35\u0E48... \u0E16\u0E36\u0E07\u0E08\u0E30\u0E14\u0E39\u0E16\u0E32\u0E21\u0E0A\u0E49\u0E32\u0E44\u0E1B\u0E2B\u0E19\u0E48\u0E2D\u0E22
+        \u0E41\u0E15\u0E48\u0E27\u0E48\u0E32\u0E40\u0E2D\u0E2A\u0E40\u0E15\u0E2D\u0E23\u0E4C\u0E40\u0E18\u0E2D\u0E40\u0E1B\u0E47\u0E19\u0E42\u0E23\u0E04\u0E2D\u0E30\u0E44\u0E23\u0E07\u0E31\u0E49\u0E19\u0E40\u0E2B\u0E23\u0E2D?"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Narrator
+      text: "\u0E1A\u0E23\u0E23\u0E22\u0E32\u0E01\u0E32\u0E28\u0E40\u0E07\u0E35\u0E22\u0E1A\u0E25\u0E07
+        \u0E17\u0E38\u0E01\u0E04\u0E19\u0E17\u0E33\u0E2B\u0E19\u0E49\u0E32\u0E15\u0E36\u0E07\u0E40\u0E04\u0E23\u0E35\u0E22\u0E14\u0E08\u0E19\u0E0B\u0E2D\u0E21\u0E23\u0E39\u0E49\u0E2A\u0E36\u0E01\u0E27\u0E48\u0E32\u0E44\u0E21\u0E48\u0E19\u0E48\u0E32\u0E16\u0E32\u0E21\u0E2D\u0E2D\u0E01\u0E44\u0E1B"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Belle
+      text: "\u0E42\u0E23\u0E04\u0E21\u0E32\u0E19\u0E32\u0E40\u0E1B\u0E47\u0E19\u0E1E\u0E34\u0E29
+        \u0E17\u0E33\u0E43\u0E2B\u0E49\u0E23\u0E48\u0E32\u0E07\u0E01\u0E32\u0E22\u0E40\u0E18\u0E2D\u0E2D\u0E48\u0E2D\u0E19\u0E41\u0E2D\u0E25\u0E07\u0E40\u0E23\u0E37\u0E48\u0E2D\u0E22
+        \u0E46 \u0E19\u0E48\u0E30\u0E2A\u0E34 \u0E2D\u0E35\u0E01\u0E44\u0E21\u0E48\u0E01\u0E35\u0E48\u0E40\u0E14\u0E37\u0E2D\u0E19\u2014"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Jack
+      text: "\u0E44\u0E21\u0E48\u0E40\u0E2D\u0E32\u0E19\u0E48\u0E32! \u0E2D\u0E22\u0E48\u0E32\u0E17\u0E33\u0E2A\u0E35\u0E2B\u0E19\u0E49\u0E32\u0E2D\u0E22\u0E48\u0E32\u0E07\u0E07\u0E31\u0E49\u0E19\u0E2A\u0E34
+        \u0E2D\u0E22\u0E48\u0E32\u0E25\u0E37\u0E21\u0E19\u0E30\u0E27\u0E48\u0E32\u0E27\u0E31\u0E19\u0E19\u0E35\u0E49\u0E40\u0E23\u0E32\u0E21\u0E35\u0E41\u0E1C\u0E19\u0E01\u0E32\u0E23\u0E2D\u0E30\u0E44\u0E23"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Belle
+      text: "\u0E44\u0E21\u0E48\u0E25\u0E37\u0E21\u0E2B\u0E23\u0E2D\u0E01! \u0E16\u0E49\u0E32\u0E07\u0E31\u0E49\u0E19\u0E15\u0E2D\u0E19\u0E40\u0E22\u0E47\u0E19\u0E40\u0E23\u0E32\u0E44\u0E1B\u0E01\u0E31\u0E19"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E40\u0E2D\u0E4A\u0E30 \u0E44\u0E1B\u0E44\u0E2B\u0E19?"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Belle
+      text: "\u0E40\u0E02\u0E49\u0E32\u0E44\u0E1B\u0E43\u0E19\u0E40\u0E21\u0E37\u0E2D\u0E07\u0E44\u0E07\u0E40\u0E25\u0E48\u0E32!"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Narrator
+      text: "\u0E40\u0E22\u0E47\u0E19\u0E27\u0E31\u0E19\u0E19\u0E31\u0E49\u0E19 \u0E01\u0E25\u0E38\u0E48\u0E21\u0E40\u0E14\u0E47\u0E01\u0E08\u0E32\u0E01\u0E2A\u0E16\u0E32\u0E19\u0E40\u0E25\u0E35\u0E49\u0E22\u0E07\u0E40\u0E14\u0E47\u0E01\u0E01\u0E33\u0E1E\u0E23\u0E49\u0E32\u0E40\u0E14\u0E34\u0E19\u0E40\u0E02\u0E49\u0E32\u0E40\u0E21\u0E37\u0E2D\u0E07\u0E44\u0E1B\u0E0B\u0E37\u0E49\u0E2D\u0E02\u0E2D\u0E07\u0E02\u0E27\u0E31\u0E0D\u0E43\u0E2B\u0E49\u0E40\u0E2D\u0E2A\u0E40\u0E15\u0E2D\u0E23\u0E4C
+        \u0E14\u0E49\u0E27\u0E22\u0E40\u0E07\u0E34\u0E19\u0E40\u0E01\u0E47\u0E1A\u0E17\u0E35\u0E48\u0E0A\u0E48\u0E27\u0E22\u0E01\u0E31\u0E19\u0E23\u0E27\u0E1A\u0E23\u0E27\u0E21\u0E21\u0E32\u0E15\u0E25\u0E2D\u0E14\u0E2B\u0E25\u0E32\u0E22\u0E40\u0E14\u0E37\u0E2D\u0E19"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Jack
+      text: "\u0E19\u0E35\u0E48 \u0E46 \u0E1E\u0E35\u0E48\u0E40\u0E1A\u0E25\u0E25\u0E48\u0E32
+        \u0E16\u0E49\u0E32\u0E40\u0E1B\u0E47\u0E19\u0E40\u0E08\u0E49\u0E32\u0E19\u0E35\u0E48\u0E25\u0E48\u0E30
+        \u0E04\u0E34\u0E14\u0E27\u0E48\u0E32\u0E44\u0E07!"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Belle
+      text: "\u0E41\u0E08\u0E48\u0E21\u0E40\u0E25\u0E22\u0E25\u0E48\u0E30"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E2D\u0E22\u0E48\u0E32\u0E07\u0E07\u0E35\u0E49\u0E19\u0E35\u0E48\u0E40\u0E2D\u0E07"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Narrator
+      text: "\u0E04\u0E37\u0E19\u0E19\u0E31\u0E49\u0E19\u0E40\u0E2D\u0E2A\u0E40\u0E15\u0E2D\u0E23\u0E4C\u0E40\u0E2D\u0E19\u0E15\u0E31\u0E27\u0E2D\u0E48\u0E32\u0E19\u0E19\u0E34\u0E17\u0E32\u0E19\u0E2D\u0E22\u0E39\u0E48\u0E1A\u0E19\u0E40\u0E15\u0E35\u0E22\u0E07
+        \u0E42\u0E14\u0E22\u0E21\u0E35\u0E40\u0E1E\u0E35\u0E22\u0E07\u0E41\u0E2A\u0E07\u0E08\u0E31\u0E19\u0E17\u0E23\u0E4C\u0E2A\u0E48\u0E2D\u0E07\u0E43\u0E2B\u0E49\u0E40\u0E2B\u0E47\u0E19\u0E15\u0E31\u0E27\u0E2B\u0E19\u0E31\u0E07\u0E2A\u0E37\u0E2D"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Narrator
+      text: "\u0E1B\u0E23\u0E30\u0E15\u0E39\u0E2B\u0E49\u0E2D\u0E07\u0E41\u0E07\u0E49\u0E21\u0E2D\u0E2D\u0E01
+        \u0E41\u0E2A\u0E07\u0E08\u0E32\u0E01\u0E15\u0E30\u0E40\u0E01\u0E35\u0E22\u0E07\u0E2A\u0E27\u0E48\u0E32\u0E07\u0E02\u0E36\u0E49\u0E19\u0E08\u0E19\u0E40\u0E18\u0E2D\u0E44\u0E21\u0E48\u0E15\u0E49\u0E2D\u0E07\u0E1E\u0E36\u0E48\u0E07\u0E41\u0E2A\u0E07\u0E08\u0E31\u0E19\u0E17\u0E23\u0E4C\u0E2D\u0E35\u0E01"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Narrator
+      text: "\u0E40\u0E14\u0E47\u0E01 \u0E46 \u0E1E\u0E32\u0E01\u0E31\u0E19\u0E21\u0E38\u0E07\u0E23\u0E2D\u0E1A\u0E15\u0E31\u0E27\u0E40\u0E2D\u0E2A\u0E40\u0E15\u0E2D\u0E23\u0E4C
+        \u0E42\u0E0A\u0E27\u0E4C\u0E15\u0E30\u0E40\u0E01\u0E35\u0E22\u0E07\u0E02\u0E2D\u0E07\u0E02\u0E27\u0E31\u0E0D\u0E43\u0E2B\u0E49\u0E40\u0E18\u0E2D
+        \u0E41\u0E25\u0E49\u0E27\u0E1F\u0E31\u0E07\u0E40\u0E18\u0E2D\u0E2D\u0E48\u0E32\u0E19\u0E19\u0E34\u0E17\u0E32\u0E19"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Narrator
+      text: "\u0E0B\u0E2D\u0E21\u0E15\u0E37\u0E48\u0E19\u0E02\u0E36\u0E49\u0E19\u0E21\u0E32\u0E01\u0E25\u0E32\u0E07\u0E14\u0E36\u0E01
+        \u0E40\u0E2B\u0E47\u0E19\u0E17\u0E38\u0E01\u0E04\u0E19\u0E2B\u0E25\u0E31\u0E1A\u0E2A\u0E19\u0E34\u0E17\u0E08\u0E36\u0E07\u0E2D\u0E2D\u0E01\u0E44\u0E1B\u0E40\u0E02\u0E49\u0E32\u0E2B\u0E49\u0E2D\u0E07\u0E19\u0E49\u0E33
+        \u0E02\u0E32\u0E01\u0E25\u0E31\u0E1A\u0E40\u0E02\u0E32\u0E40\u0E2B\u0E47\u0E19\u0E1E\u0E48\u0E2D\u0E41\u0E21\u0E48\u0E02\u0E2D\u0E07\u0E40\u0E2D\u0E2A\u0E40\u0E15\u0E2D\u0E23\u0E4C\u0E2D\u0E2D\u0E01\u0E21\u0E32\u0E40\u0E14\u0E34\u0E19\u0E14\u0E36\u0E01
+        \u0E46 \u0E14\u0E37\u0E48\u0E19 \u0E46 \u0E08\u0E36\u0E07\u0E41\u0E2D\u0E1A\u0E15\u0E32\u0E21\u0E44\u0E1B"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Mother
+      text: "\u0E1E\u0E34\u0E18\u0E35\u0E01\u0E23\u0E23\u0E21\u0E08\u0E30\u0E40\u0E23\u0E34\u0E48\u0E21\u0E1E\u0E23\u0E38\u0E48\u0E07\u0E19\u0E35\u0E49\u0E41\u0E25\u0E49\u0E27\u0E43\u0E0A\u0E48\u0E44\u0E2B\u0E21?"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Father
+      text: "\u0E41\u0E19\u0E48\u0E19\u0E2D\u0E19"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Mother
+      text: "\u0E15\u0E2D\u0E19\u0E41\u0E23\u0E01\u0E09\u0E31\u0E19\u0E01\u0E31\u0E07\u0E27\u0E25\u0E08\u0E23\u0E34\u0E07
+        \u0E46 \u0E17\u0E35\u0E48\u0E08\u0E39\u0E48 \u0E46 \u0E01\u0E47\u0E21\u0E35\u0E40\u0E14\u0E47\u0E01\u0E21\u0E32\u0E1B\u0E23\u0E32\u0E01\u0E0F\u0E15\u0E31\u0E27\u0E02\u0E36\u0E49\u0E19\u0E01\u0E30\u0E17\u0E31\u0E19\u0E2B\u0E31\u0E19"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Father
+      text: "\u0E41\u0E15\u0E48\u0E40\u0E02\u0E32\u0E01\u0E47\u0E44\u0E21\u0E48\u0E43\u0E0A\u0E48\u0E1B\u0E31\u0E0D\u0E2B\u0E32\u0E41\u0E25\u0E49\u0E27\u0E44\u0E21\u0E48\u0E43\u0E0A\u0E48\u0E23\u0E36\u0E44\u0E07?"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Mother
+      text: "\u0E44\u0E21\u0E48\u0E40\u0E1B\u0E47\u0E19\u0E1B\u0E31\u0E0D\u0E2B\u0E32\u0E40\u0E1E\u0E23\u0E32\u0E30\u0E09\u0E31\u0E19\u0E23\u0E48\u0E32\u0E22\u0E40\u0E27\u0E17\u0E21\u0E19\u0E15\u0E23\u0E4C\u0E2B\u0E25\u0E31\u0E1A\u0E43\u0E2B\u0E25\u0E43\u0E2A\u0E48\u0E1E\u0E27\u0E01\u0E40\u0E02\u0E32\u0E17\u0E38\u0E01\u0E04\u0E19\u0E41\u0E25\u0E49\u0E27\u0E44\u0E07"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Father
+      text: "\u0E1E\u0E27\u0E01\u0E40\u0E02\u0E32\u0E08\u0E30\u0E22\u0E31\u0E07\u0E04\u0E07\u0E44\u0E21\u0E48\u0E44\u0E14\u0E49\u0E2A\u0E15\u0E34\u0E08\u0E19\u0E16\u0E36\u0E07\u0E15\u0E2D\u0E19\u0E1E\u0E34\u0E18\u0E35\u0E01\u0E23\u0E23\u0E21
+        \u0E41\u0E25\u0E30\u0E08\u0E30\u0E08\u0E32\u0E01\u0E44\u0E1B\u0E42\u0E14\u0E22\u0E2A\u0E07\u0E1A"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Father
+      text: "\u0E14\u0E49\u0E27\u0E22\u0E07\u0E32\u0E19\u0E27\u0E34\u0E08\u0E31\u0E22\u0E17\u0E35\u0E48\u0E2B\u0E25\u0E07\u0E40\u0E2B\u0E25\u0E37\u0E2D\u0E08\u0E32\u0E01\u0E04\u0E19\u0E1C\u0E39\u0E49\u0E19\u0E31\u0E49\u0E19
+        \u0E09\u0E31\u0E19\u0E01\u0E47\u0E2A\u0E32\u0E21\u0E32\u0E23\u0E16\u0E17\u0E33\u0E21\u0E31\u0E19\u0E43\u0E2B\u0E49\u0E40\u0E1B\u0E47\u0E19\u0E08\u0E23\u0E34\u0E07\u0E44\u0E14\u0E49"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Mother
+      text: "\u0E25\u0E39\u0E01\u0E02\u0E2D\u0E07\u0E40\u0E23\u0E32\u0E08\u0E30\u0E01\u0E25\u0E31\u0E1A\u0E21\u0E32\u0E21\u0E35\u0E0A\u0E35\u0E27\u0E34\u0E15\u0E1B\u0E01\u0E15\u0E34\u0E2D\u0E35\u0E01\u0E04\u0E23\u0E31\u0E49\u0E07"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "(\u0E1A\u0E49\u0E32\u0E2D\u0E30\u0E44\u0E23\u0E27\u0E30\u0E40\u0E19\u0E35\u0E48\u0E22!?)"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Narrator
+      text: "\u0E0B\u0E2D\u0E21\u0E23\u0E35\u0E1A\u0E01\u0E25\u0E31\u0E1A\u0E40\u0E02\u0E49\u0E32\u0E2B\u0E49\u0E2D\u0E07\u0E19\u0E2D\u0E19
+        \u0E1E\u0E22\u0E32\u0E22\u0E32\u0E21\u0E1B\u0E25\u0E38\u0E01\u0E17\u0E38\u0E01\u0E04\u0E19
+        \u0E41\u0E15\u0E48\u0E44\u0E21\u0E48\u0E21\u0E35\u0E43\u0E04\u0E23\u0E15\u0E37\u0E48\u0E19"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Narrator
+      text: "\u0E21\u0E37\u0E2D\u0E02\u0E2D\u0E07\u0E40\u0E02\u0E32\u0E04\u0E48\u0E2D\u0E22
+        \u0E46 \u0E08\u0E32\u0E07\u0E25\u0E07 \u0E40\u0E02\u0E32\u0E08\u0E36\u0E07\u0E19\u0E36\u0E01\u0E44\u0E14\u0E49\u0E27\u0E48\u0E32\u0E19\u0E35\u0E48\u0E40\u0E1B\u0E47\u0E19\u0E40\u0E1E\u0E35\u0E22\u0E07\u0E1A\u0E31\u0E19\u0E17\u0E36\u0E01\u0E04\u0E27\u0E32\u0E21\u0E17\u0E23\u0E07\u0E08\u0E33\u0E17\u0E35\u0E48\u0E40\u0E02\u0E32\u0E40\u0E1B\u0E25\u0E35\u0E48\u0E22\u0E19\u0E2D\u0E30\u0E44\u0E23\u0E44\u0E21\u0E48\u0E44\u0E14\u0E49"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Narrator
+      text: "\u0E0B\u0E2D\u0E21\u0E01\u0E25\u0E31\u0E1A\u0E44\u0E1B\u0E0B\u0E48\u0E2D\u0E19\u0E15\u0E31\u0E27\u0E43\u0E19\u0E22\u0E38\u0E49\u0E07\u0E09\u0E32\u0E07\u0E17\u0E35\u0E48\u0E15\u0E37\u0E48\u0E19\u0E02\u0E36\u0E49\u0E19\u0E21\u0E32\u0E41\u0E25\u0E30\u0E23\u0E2D\u0E08\u0E19\u0E40\u0E0A\u0E49\u0E32
+        \u0E20\u0E32\u0E1E\u0E15\u0E23\u0E07\u0E2B\u0E19\u0E49\u0E32\u0E17\u0E33\u0E43\u0E2B\u0E49\u0E40\u0E02\u0E32\u0E44\u0E21\u0E48\u0E21\u0E35\u0E27\u0E31\u0E19\u0E25\u0E37\u0E21"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Narrator
+      text: "\u0E40\u0E2A\u0E32\u0E44\u0E21\u0E49\u0E2A\u0E39\u0E07\u0E15\u0E23\u0E30\u0E2B\u0E07\u0E48\u0E32\u0E19\u0E15\u0E31\u0E49\u0E07\u0E2D\u0E22\u0E39\u0E48\u0E17\u0E31\u0E48\u0E27\u0E1E\u0E37\u0E49\u0E19\u0E17\u0E35\u0E48
+        \u0E1A\u0E19\u0E41\u0E15\u0E48\u0E25\u0E30\u0E40\u0E2A\u0E32\u0E21\u0E35\u0E20\u0E32\u0E1E\u0E17\u0E35\u0E48\u0E22\u0E32\u0E01\u0E08\u0E30\u0E1A\u0E23\u0E23\u0E22\u0E32\u0E22\u0E40\u0E1B\u0E47\u0E19\u0E04\u0E33\u0E1E\u0E39\u0E14"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E02\u0E2D\u0E42\u0E17\u0E29\u0E19\u0E30"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Narrator
+      text: "\u0E0B\u0E2D\u0E21\u0E27\u0E34\u0E48\u0E07\u0E01\u0E25\u0E31\u0E1A\u0E40\u0E02\u0E49\u0E32\u0E2A\u0E16\u0E32\u0E19\u0E40\u0E25\u0E35\u0E49\u0E22\u0E07\u0E40\u0E14\u0E47\u0E01\u0E01\u0E33\u0E1E\u0E23\u0E49\u0E32
+        \u0E1E\u0E2D\u0E44\u0E14\u0E49\u0E22\u0E34\u0E19\u0E40\u0E2A\u0E35\u0E22\u0E07\u0E23\u0E49\u0E2D\u0E07\u0E02\u0E2D\u0E07\u0E40\u0E2D\u0E2A\u0E40\u0E15\u0E2D\u0E23\u0E4C\u0E08\u0E32\u0E01\u0E43\u0E19\u0E2B\u0E49\u0E2D\u0E07
+        \u0E40\u0E02\u0E32\u0E08\u0E36\u0E07\u0E1E\u0E31\u0E07\u0E1B\u0E23\u0E30\u0E15\u0E39\u0E17\u0E35\u0E48\u0E16\u0E39\u0E01\u0E25\u0E47\u0E2D\u0E01\u0E14\u0E49\u0E27\u0E22\u0E40\u0E27\u0E17\u0E21\u0E19\u0E15\u0E23\u0E4C\u0E41\u0E25\u0E30\u0E1E\u0E32\u0E40\u0E18\u0E2D\u0E2D\u0E2D\u0E01\u0E21\u0E32\u0E40\u0E2B\u0E47\u0E19\u0E2A\u0E34\u0E48\u0E07\u0E17\u0E35\u0E48\u0E40\u0E01\u0E34\u0E14\u0E02\u0E36\u0E49\u0E19"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Narrator
+      text: "\u0E40\u0E2D\u0E2A\u0E40\u0E15\u0E2D\u0E23\u0E4C\u0E23\u0E35\u0E1A\u0E27\u0E34\u0E48\u0E07\u0E15\u0E32\u0E21\u0E2B\u0E32\u0E40\u0E1A\u0E25\u0E25\u0E48\u0E32\u0E44\u0E1B\u0E17\u0E31\u0E48\u0E27
+        \u0E08\u0E19\u0E01\u0E23\u0E30\u0E17\u0E31\u0E48\u0E07\u0E40\u0E08\u0E2D\u0E23\u0E48\u0E32\u0E07\u0E02\u0E2D\u0E07\u0E40\u0E18\u0E2D"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Narrator
+      text: "\u0E1A\u0E17\u0E15\u0E31\u0E14\u0E2A\u0E34\u0E19"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Narrator
+      text: "\u0E23\u0E48\u0E32\u0E07\u0E17\u0E35\u0E48\u0E40\u0E2D\u0E2A\u0E40\u0E15\u0E2D\u0E23\u0E4C\u0E42\u0E2D\u0E1A\u0E01\u0E2D\u0E14\u0E04\u0E48\u0E2D\u0E22
+        \u0E46 \u0E2A\u0E25\u0E32\u0E22\u0E40\u0E1B\u0E47\u0E19\u0E1D\u0E38\u0E48\u0E19\u0E1C\u0E07
+        \u0E25\u0E2D\u0E14\u0E1C\u0E48\u0E32\u0E19\u0E07\u0E48\u0E32\u0E21\u0E19\u0E34\u0E49\u0E27\u0E02\u0E2D\u0E07\u0E40\u0E18\u0E2D\u0E44\u0E1B"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Ester
+      text: "\u0E40\u0E1A\u0E25\u0E25\u0E48\u0E32... \u0E44\u0E21\u0E48\u0E40\u0E2D\u0E32\u0E19\u0E30...
+        \u0E40\u0E21\u0E37\u0E48\u0E2D\u0E04\u0E37\u0E19\u0E40\u0E18\u0E2D\u0E22\u0E31\u0E07\u0E1F\u0E31\u0E07\u0E19\u0E34\u0E17\u0E32\u0E19\u0E44\u0E21\u0E48\u0E08\u0E1A\u0E40\u0E25\u0E22\u0E19\u0E35\u0E48"
+      showPlayer: 1
+      showCharacter: 1
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Father
+      text: "\u0E14\u0E39\u0E2A\u0E34\u0E41\u0E21\u0E48 \u0E25\u0E39\u0E01\u0E40\u0E23\u0E32\u0E22\u0E37\u0E19\u0E44\u0E14\u0E49\u0E14\u0E49\u0E27\u0E22\u0E15\u0E31\u0E27\u0E40\u0E2D\u0E07\u0E41\u0E25\u0E49\u0E27!"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Mother
+      text: "\u0E22\u0E34\u0E19\u0E14\u0E35\u0E14\u0E49\u0E27\u0E22\u0E19\u0E30\u0E08\u0E4A\u0E30
+        \u0E15\u0E48\u0E2D\u0E08\u0E32\u0E01\u0E19\u0E35\u0E49\u0E25\u0E39\u0E01\u0E01\u0E47\u0E40\u0E1B\u0E47\u0E19\u0E41\u0E1A\u0E1A\u0E1E\u0E27\u0E01\u0E40\u0E23\u0E32\u0E41\u0E25\u0E49\u0E27
+        \u0E21\u0E19\u0E38\u0E29\u0E22\u0E4C\u0E19\u0E34\u0E23\u0E31\u0E19\u0E14\u0E23\u0E4C\u0E22\u0E31\u0E07\u0E44\u0E07\u0E25\u0E48\u0E30"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "(\u0E22\u0E34\u0E19\u0E14\u0E35\u0E01\u0E31\u0E1A\u0E1C\u0E35\u0E19\u0E48\u0E30\u0E2A\u0E34!)"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Narrator
+      text: "\u0E0B\u0E2D\u0E21\u0E01\u0E33\u0E2B\u0E21\u0E31\u0E14\u0E41\u0E19\u0E48\u0E19\u0E1E\u0E38\u0E48\u0E07\u0E40\u0E02\u0E49\u0E32\u0E43\u0E2A\u0E48
+        \u0E41\u0E15\u0E48\u0E2B\u0E21\u0E31\u0E14\u0E01\u0E25\u0E31\u0E1A\u0E17\u0E30\u0E25\u0E38\u0E1C\u0E48\u0E32\u0E19\u0E23\u0E48\u0E32\u0E07\u0E44\u0E1B\u0E23\u0E32\u0E27\u0E01\u0E31\u0E1A\u0E15\u0E48\u0E2D\u0E22\u0E2D\u0E32\u0E01\u0E32\u0E28"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "(\u0E08\u0E23\u0E34\u0E07\u0E14\u0E49\u0E27\u0E22... \u0E21\u0E31\u0E19\u0E08\u0E1A\u0E44\u0E1B\u0E15\u0E31\u0E49\u0E07\u0E19\u0E32\u0E19\u0E41\u0E25\u0E49\u0E27)"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Narrator
+      text: "\u0E17\u0E31\u0E19\u0E43\u0E14\u0E19\u0E31\u0E49\u0E19\u0E40\u0E2A\u0E35\u0E22\u0E07\u0E1D\u0E35\u0E40\u0E17\u0E49\u0E32\u0E01\u0E47\u0E14\u0E31\u0E07\u0E21\u0E32\u0E08\u0E32\u0E01\u0E43\u0E19\u0E1B\u0E48\u0E32
+        \u0E2B\u0E0D\u0E34\u0E07\u0E2A\u0E32\u0E27\u0E1C\u0E34\u0E27\u0E14\u0E33\u0E2A\u0E19\u0E34\u0E17\u0E14\u0E31\u0E48\u0E07\u0E04\u0E27\u0E32\u0E21\u0E27\u0E48\u0E32\u0E07\u0E40\u0E1B\u0E25\u0E48\u0E32\u0E40\u0E14\u0E34\u0E19\u0E2D\u0E2D\u0E01\u0E21\u0E32\u0E1E\u0E23\u0E49\u0E2D\u0E21\u0E40\u0E04\u0E35\u0E22\u0E27\u0E43\u0E19\u0E21\u0E37\u0E2D"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Father
+      text: "\u0E22\u0E21\u0E17\u0E39\u0E15\u0E07\u0E31\u0E49\u0E19\u0E40\u0E2B\u0E23\u0E2D!?"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Belle
+      text: "\u0E40\u0E2D\u0E32\u0E17\u0E38\u0E01\u0E04\u0E19\u0E04\u0E37\u0E19\u0E21\u0E32"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Narrator
+      text: "\u0E04\u0E21\u0E40\u0E04\u0E35\u0E22\u0E27\u0E1B\u0E30\u0E17\u0E30\u0E27\u0E07\u0E40\u0E27\u0E17\u0E04\u0E23\u0E31\u0E49\u0E07\u0E41\u0E25\u0E49\u0E27\u0E04\u0E23\u0E31\u0E49\u0E07\u0E40\u0E25\u0E48\u0E32
+        \u0E41\u0E15\u0E48\u0E1A\u0E32\u0E14\u0E41\u0E1C\u0E25\u0E02\u0E2D\u0E07\u0E04\u0E19\u0E17\u0E31\u0E49\u0E07\u0E2A\u0E2D\u0E07\u0E01\u0E25\u0E31\u0E1A\u0E2A\u0E21\u0E32\u0E19\u0E43\u0E19\u0E1E\u0E23\u0E34\u0E1A\u0E15\u0E32
+        \u0E22\u0E21\u0E17\u0E39\u0E15\u0E17\u0E35\u0E48\u0E40\u0E1E\u0E34\u0E48\u0E07\u0E25\u0E37\u0E21\u0E15\u0E32\u0E08\u0E36\u0E07\u0E16\u0E39\u0E01\u0E0B\u0E31\u0E14\u0E25\u0E07\u0E44\u0E1B\u0E08\u0E21\u0E01\u0E2D\u0E07\u0E1D\u0E38\u0E48\u0E19"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Ester
+      text: "\u0E1E\u0E2D\u0E44\u0E14\u0E49\u0E41\u0E25\u0E49\u0E27\u0E04\u0E48\u0E30...
+        \u0E04\u0E38\u0E13\u0E1E\u0E48\u0E2D \u0E04\u0E38\u0E13\u0E41\u0E21\u0E48
+        \u0E1E\u0E2D\u0E40\u0E16\u0E2D\u0E30\u0E19\u0E30\u0E04\u0E30"
+      showPlayer: 1
+      showCharacter: 1
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Narrator
+      text: "\u0E40\u0E2D\u0E2A\u0E40\u0E15\u0E2D\u0E23\u0E4C\u0E40\u0E14\u0E34\u0E19\u0E40\u0E02\u0E49\u0E32\u0E44\u0E1B\u0E42\u0E1C\u0E01\u0E2D\u0E14\u0E17\u0E31\u0E49\u0E07\u0E2A\u0E2D\u0E07
+        \u0E41\u0E21\u0E48\u0E25\u0E39\u0E1A\u0E2B\u0E31\u0E27\u0E25\u0E39\u0E01\u0E2A\u0E32\u0E27\u0E14\u0E49\u0E27\u0E22\u0E23\u0E2D\u0E22\u0E22\u0E34\u0E49\u0E21"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Mother
+      text: "\u0E08\u0E49\u0E30 \u0E46 \u0E1E\u0E2D\u0E41\u0E25\u0E49\u0E27\u0E08\u0E49\u0E30
+        \u0E40\u0E23\u0E32\u0E01\u0E25\u0E31\u0E1A\u0E1A\u0E49\u0E32\u0E19\u0E01\u0E31\u0E19\u0E19\u0E30"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Ester
+      text: "\u0E2B\u0E19\u0E39\u0E23\u0E31\u0E01\u0E04\u0E38\u0E13\u0E1E\u0E48\u0E2D\u0E04\u0E38\u0E13\u0E41\u0E21\u0E48\u0E19\u0E30\u0E04\u0E30"
+      showPlayer: 1
+      showCharacter: 1
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Narrator
+      text: "\u0E21\u0E35\u0E14\u0E19\u0E49\u0E33\u0E41\u0E02\u0E47\u0E07\u0E17\u0E34\u0E48\u0E21\u0E17\u0E30\u0E25\u0E38\u0E2B\u0E31\u0E27\u0E43\u0E08\u0E02\u0E2D\u0E07\u0E17\u0E31\u0E49\u0E07\u0E04\u0E39\u0E48\u0E08\u0E32\u0E01\u0E14\u0E49\u0E32\u0E19\u0E2B\u0E25\u0E31\u0E07
+        \u0E2D\u0E49\u0E2D\u0E21\u0E01\u0E2D\u0E14\u0E19\u0E31\u0E49\u0E19\u0E44\u0E21\u0E48\u0E44\u0E14\u0E49\u0E04\u0E25\u0E32\u0E22\u0E2D\u0E2D\u0E01\u0E08\u0E19\u0E01\u0E23\u0E30\u0E17\u0E31\u0E48\u0E07\u0E17\u0E31\u0E49\u0E07\u0E2A\u0E2D\u0E07\u0E2A\u0E34\u0E49\u0E19\u0E43\u0E08"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Ester
+      text: "\u0E40\u0E1B\u0E47\u0E19\u0E40\u0E1E\u0E23\u0E32\u0E30\u0E09\u0E31\u0E19...
+        \u0E16\u0E49\u0E32\u0E09\u0E31\u0E19\u0E15\u0E32\u0E22 \u0E46 \u0E44\u0E1B\u0E15\u0E31\u0E49\u0E07\u0E41\u0E15\u0E48\u0E41\u0E23\u0E01
+        \u0E17\u0E38\u0E01\u0E04\u0E19\u0E01\u0E47\u0E04\u0E07..."
+      showPlayer: 1
+      showCharacter: 1
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E44\u0E21\u0E48\u0E43\u0E0A\u0E48\u0E04\u0E27\u0E32\u0E21\u0E1C\u0E34\u0E14\u0E40\u0E18\u0E2D!"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Narrator
+      text: "\u0E0B\u0E2D\u0E21\u0E15\u0E30\u0E42\u0E01\u0E19\u0E2A\u0E38\u0E14\u0E40\u0E2A\u0E35\u0E22\u0E07\u0E17\u0E31\u0E49\u0E07\u0E17\u0E35\u0E48\u0E23\u0E39\u0E49\u0E27\u0E48\u0E32\u0E40\u0E18\u0E2D\u0E44\u0E21\u0E48\u0E21\u0E35\u0E17\u0E32\u0E07\u0E44\u0E14\u0E49\u0E22\u0E34\u0E19
+        \u0E41\u0E15\u0E48\u0E40\u0E14\u0E47\u0E01\u0E2A\u0E32\u0E27\u0E01\u0E25\u0E31\u0E1A\u0E40\u0E07\u0E22\u0E2B\u0E19\u0E49\u0E32\u0E02\u0E36\u0E49\u0E19\u0E21\u0E32"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Ester
+      text: "\u0E0B\u0E2D\u0E21...?"
+      showPlayer: 1
+      showCharacter: 1
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E44\u0E14\u0E49\u0E22\u0E34\u0E19\u0E09\u0E31\u0E19\u0E2A\u0E34\u0E19\u0E30!
+        \u0E1F\u0E31\u0E07\u0E43\u0E2B\u0E49\u0E14\u0E35\u0E25\u0E48\u0E30 \u0E2D\u0E22\u0E48\u0E32\u0E40\u0E1E\u0E34\u0E48\u0E07\u0E22\u0E2D\u0E21\u0E41\u0E1E\u0E49
+        \u0E09\u0E31\u0E19\u0E08\u0E30\u0E44\u0E1B\u0E23\u0E31\u0E1A\u0E40\u0E18\u0E2D\u0E40\u0E2D\u0E07!"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Narrator
+      text: "\u0E42\u0E25\u0E01\u0E43\u0E19\u0E04\u0E27\u0E32\u0E21\u0E17\u0E23\u0E07\u0E08\u0E33\u0E40\u0E23\u0E34\u0E48\u0E21\u0E41\u0E15\u0E01\u0E23\u0E49\u0E32\u0E27
+        \u0E23\u0E48\u0E32\u0E07\u0E02\u0E2D\u0E07\u0E0B\u0E2D\u0E21\u0E16\u0E39\u0E01\u0E14\u0E36\u0E07\u0E01\u0E25\u0E31\u0E1A\u0E02\u0E36\u0E49\u0E19\u0E44\u0E1B\u0E23\u0E32\u0E27\u0E01\u0E31\u0E1A\u0E21\u0E35\u0E43\u0E04\u0E23\u0E01\u0E23\u0E30\u0E0A\u0E32\u0E01\u0E04\u0E2D\u0E40\u0E2A\u0E37\u0E49\u0E2D"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Narrator
+      text: "\u0E01\u0E25\u0E31\u0E1A\u0E2A\u0E39\u0E48\u0E1B\u0E31\u0E08\u0E08\u0E38\u0E1A\u0E31\u0E19"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Belle
+      text: "\u0E0B\u0E2D\u0E21! \u0E15\u0E37\u0E48\u0E19\u0E2A\u0E34\u0E04\u0E30!
+        \u0E09\u0E31\u0E19\u0E15\u0E49\u0E32\u0E19\u0E44\u0E27\u0E49\u0E44\u0E14\u0E49\u0E2D\u0E35\u0E01\u0E44\u0E21\u0E48\u0E19\u0E32\u0E19\u0E41\u0E25\u0E49\u0E27!"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E42\u0E17\u0E29\u0E17\u0E35 \u0E01\u0E25\u0E31\u0E1A\u0E21\u0E32\u0E41\u0E25\u0E49\u0E27"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Belle
+      text: "\u0E44\u0E14\u0E49\u0E40\u0E23\u0E37\u0E48\u0E2D\u0E07\u0E44\u0E2B\u0E21\u0E04\u0E30?"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E44\u0E14\u0E49\u0E2A\u0E34 \u0E40\u0E1E\u0E37\u0E48\u0E2D\u0E19\u0E40\u0E18\u0E2D\u0E22\u0E31\u0E07\u0E2D\u0E22\u0E39\u0E48\u0E43\u0E19\u0E19\u0E31\u0E49\u0E19
+        \u0E41\u0E25\u0E49\u0E27\u0E01\u0E47\u0E01\u0E33\u0E25\u0E31\u0E07\u0E42\u0E17\u0E29\u0E15\u0E31\u0E27\u0E40\u0E2D\u0E07\u0E2D\u0E22\u0E39\u0E48\u0E04\u0E19\u0E40\u0E14\u0E35\u0E22\u0E27\u0E40\u0E25\u0E22"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Belle
+      text: "\u0E40\u0E18\u0E2D\u0E04\u0E19\u0E19\u0E31\u0E49\u0E19..."
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E40\u0E1B\u0E34\u0E14\u0E17\u0E32\u0E07\u0E43\u0E2B\u0E49\u0E09\u0E31\u0E19\u0E17\u0E35
+        \u0E17\u0E35\u0E48\u0E40\u0E2B\u0E25\u0E37\u0E2D\u0E08\u0E30\u0E15\u0E30\u0E42\u0E01\u0E19\u0E43\u0E2B\u0E49\u0E16\u0E36\u0E07\u0E2B\u0E39\u0E40\u0E25\u0E22!"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    victoryDialogueLines:
+    - characterName: Narrator
+      text: "\u0E14\u0E27\u0E07\u0E08\u0E31\u0E19\u0E17\u0E23\u0E4C\u0E25\u0E31\u0E1A\u0E02\u0E2D\u0E1A\u0E1F\u0E49\u0E32\u0E44\u0E1B\u0E41\u0E25\u0E49\u0E27
+        \u0E41\u0E2A\u0E07\u0E2D\u0E23\u0E38\u0E13\u0E25\u0E2D\u0E14\u0E1C\u0E48\u0E32\u0E19\u0E01\u0E23\u0E30\u0E08\u0E01\u0E1A\u0E19\u0E40\u0E1E\u0E14\u0E32\u0E19\u0E25\u0E07\u0E21\u0E32\u0E41\u0E17\u0E19\u0E17\u0E35\u0E48"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Narrator
+      text: "\u0E40\u0E1A\u0E25\u0E25\u0E48\u0E32\u0E2B\u0E25\u0E31\u0E1A\u0E1E\u0E34\u0E07\u0E41\u0E17\u0E48\u0E19\u0E1E\u0E34\u0E18\u0E35\u0E01\u0E23\u0E23\u0E21
+        \u0E21\u0E37\u0E2D\u0E22\u0E31\u0E07\u0E01\u0E38\u0E21\u0E21\u0E37\u0E2D\u0E40\u0E1E\u0E37\u0E48\u0E2D\u0E19\u0E40\u0E2D\u0E32\u0E44\u0E27\u0E49\u0E44\u0E21\u0E48\u0E1B\u0E25\u0E48\u0E2D\u0E22"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: '{BOSS}'
+      text: "\u0E22\u0E31\u0E07\u0E44\u0E21\u0E48\u0E44\u0E1B\u0E2D\u0E35\u0E01\u0E40\u0E2B\u0E23\u0E2D?"
+      showPlayer: 1
+      showCharacter: 1
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E02\u0E2D\u0E19\u0E31\u0E48\u0E07\u0E1E\u0E31\u0E01\u0E2D\u0E22\u0E39\u0E48\u0E19\u0E48\u0E30
+        \u0E41\u0E02\u0E19\u0E01\u0E47\u0E40\u0E1E\u0E34\u0E48\u0E07\u0E07\u0E2D\u0E01\u0E14\u0E49\u0E27\u0E22"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: '{BOSS}'
+      text: "\u0E02\u0E2D\u0E42\u0E17\u0E29\u0E19\u0E30"
+      showPlayer: 1
+      showCharacter: 1
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E41\u0E02\u0E19\u0E19\u0E48\u0E30\u0E0A\u0E48\u0E32\u0E07\u0E21\u0E31\u0E19\u0E40\u0E16\u0E2D\u0E30
+        \u0E41\u0E15\u0E48\u0E09\u0E31\u0E19\u0E21\u0E35\u0E40\u0E23\u0E37\u0E48\u0E2D\u0E07\u0E15\u0E49\u0E2D\u0E07\u0E02\u0E2D\u0E42\u0E17\u0E29\u0E40\u0E18\u0E2D\u0E21\u0E32\u0E01\u0E01\u0E27\u0E48\u0E32"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Narrator
+      text: "\u0E0B\u0E2D\u0E21\u0E14\u0E36\u0E07\u0E21\u0E37\u0E2D\u0E17\u0E35\u0E48\u0E25\u0E49\u0E27\u0E07\u0E01\u0E23\u0E30\u0E40\u0E1B\u0E4B\u0E32\u0E01\u0E32\u0E07\u0E40\u0E01\u0E07\u0E2D\u0E22\u0E39\u0E48\u0E15\u0E25\u0E2D\u0E14\u0E2D\u0E2D\u0E01\u0E21\u0E32\u0E27\u0E32\u0E07\u0E44\u0E27\u0E49\u0E1A\u0E19\u0E15\u0E31\u0E01"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E07\u0E32\u0E19\u0E27\u0E34\u0E08\u0E31\u0E22\u0E17\u0E35\u0E48\u0E1E\u0E48\u0E2D\u0E41\u0E21\u0E48\u0E40\u0E18\u0E2D\u0E43\u0E0A\u0E49\u0E17\u0E33\u0E1E\u0E34\u0E18\u0E35\u0E43\u0E19\u0E04\u0E37\u0E19\u0E19\u0E31\u0E49\u0E19...
+        \u0E40\u0E1B\u0E47\u0E19\u0E02\u0E2D\u0E07\u0E09\u0E31\u0E19\u0E40\u0E2D\u0E07"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: '{BOSS}'
+      text: "\u0E09\u0E31\u0E19\u0E23\u0E39\u0E49 \u0E14\u0E2D\u0E01\u0E40\u0E15\u0E2D\u0E23\u0E4C\u0E42\u0E0B\u0E21\u0E32"
+      showPlayer: 1
+      showCharacter: 1
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E15\u0E2D\u0E19\u0E19\u0E35\u0E49\u0E09\u0E31\u0E19\u0E0A\u0E37\u0E48\u0E2D\u0E0B\u0E2D\u0E21
+        \u0E41\u0E15\u0E48\u0E08\u0E30\u0E1A\u0E2D\u0E01\u0E27\u0E48\u0E32\u0E44\u0E21\u0E48\u0E40\u0E01\u0E35\u0E48\u0E22\u0E27\u0E01\u0E31\u0E1A\u0E09\u0E31\u0E19\u0E01\u0E47\u0E04\u0E07\u0E44\u0E21\u0E48\u0E44\u0E14\u0E49"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E09\u0E31\u0E19\u0E2D\u0E22\u0E32\u0E01\u0E44\u0E14\u0E49\u0E04\u0E19\u0E04\u0E19\u0E2B\u0E19\u0E36\u0E48\u0E07\u0E01\u0E25\u0E31\u0E1A\u0E21\u0E32
+        \u0E08\u0E19\u0E44\u0E21\u0E48\u0E2A\u0E19\u0E27\u0E48\u0E32\u0E43\u0E04\u0E23\u0E15\u0E49\u0E2D\u0E07\u0E15\u0E32\u0E22\u0E1A\u0E49\u0E32\u0E07
+        \u0E41\u0E25\u0E49\u0E27\u0E21\u0E31\u0E19\u0E01\u0E47\u0E25\u0E32\u0E21\u0E21\u0E32\u0E16\u0E36\u0E07\u0E1E\u0E27\u0E01\u0E40\u0E18\u0E2D"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E44\u0E21\u0E48\u0E15\u0E49\u0E2D\u0E07\u0E22\u0E01\u0E42\u0E17\u0E29\u0E43\u0E2B\u0E49\u0E01\u0E47\u0E44\u0E14\u0E49
+        \u0E41\u0E04\u0E48\u0E2D\u0E22\u0E32\u0E01\u0E43\u0E2B\u0E49\u0E23\u0E39\u0E49\u0E27\u0E48\u0E32\u0E09\u0E31\u0E19\u0E08\u0E30\u0E44\u0E21\u0E48\u0E2B\u0E19\u0E35\u0E21\u0E31\u0E19\u0E41\u0E25\u0E49\u0E27"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Narrator
+      text: "\u0E40\u0E2D\u0E2A\u0E40\u0E15\u0E2D\u0E23\u0E4C\u0E40\u0E07\u0E35\u0E22\u0E1A\u0E44\u0E1B\u0E19\u0E32\u0E19\u0E08\u0E19\u0E0B\u0E2D\u0E21\u0E40\u0E23\u0E34\u0E48\u0E21\u0E19\u0E31\u0E48\u0E07\u0E44\u0E21\u0E48\u0E15\u0E34\u0E14"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: '{BOSS}'
+      text: "\u0E09\u0E31\u0E19\u0E22\u0E31\u0E07\u0E22\u0E01\u0E42\u0E17\u0E29\u0E43\u0E2B\u0E49\u0E44\u0E21\u0E48\u0E44\u0E14\u0E49\u0E2B\u0E23\u0E2D\u0E01"
+      showPlayer: 1
+      showCharacter: 1
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E2D\u0E37\u0E21"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: '{BOSS}'
+      text: "\u0E41\u0E21\u0E49\u0E41\u0E15\u0E48\u0E15\u0E31\u0E27\u0E09\u0E31\u0E19\u0E40\u0E2D\u0E07\u0E01\u0E47\u0E22\u0E31\u0E07\u0E22\u0E01\u0E42\u0E17\u0E29\u0E43\u0E2B\u0E49\u0E44\u0E21\u0E48\u0E44\u0E14\u0E49\u0E40\u0E25\u0E22"
+      showPlayer: 1
+      showCharacter: 1
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E07\u0E31\u0E49\u0E19\u0E01\u0E47\u0E04\u0E48\u0E2D\u0E22 \u0E46
+        \u0E17\u0E33\u0E44\u0E1B\u0E01\u0E47\u0E44\u0E14\u0E49\u0E19\u0E35\u0E48
+        \u0E40\u0E18\u0E2D\u0E21\u0E35\u0E40\u0E27\u0E25\u0E32\u0E40\u0E2B\u0E25\u0E37\u0E2D\u0E40\u0E1F\u0E37\u0E2D\u0E40\u0E25\u0E22\u0E44\u0E21\u0E48\u0E43\u0E0A\u0E48\u0E23\u0E36\u0E44\u0E07"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: '{BOSS}'
+      text: "\u0E1E\u0E39\u0E14\u0E07\u0E48\u0E32\u0E22\u0E08\u0E31\u0E07\u0E19\u0E30"
+      showPlayer: 1
+      showCharacter: 1
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E08\u0E23\u0E34\u0E07\u0E2A\u0E34 \u0E25\u0E37\u0E21\u0E44\u0E1B\u0E40\u0E25\u0E22
+        \u0E02\u0E2D\u0E1A\u0E04\u0E38\u0E13\u0E2A\u0E33\u0E2B\u0E23\u0E31\u0E1A\u0E1A\u0E31\u0E15\u0E23\u0E40\u0E0A\u0E34\u0E0D\u0E19\u0E30
+        \u0E40\u0E1B\u0E47\u0E19\u0E04\u0E37\u0E19\u0E17\u0E35\u0E48\u0E2A\u0E19\u0E38\u0E01\u0E2A\u0E38\u0E14
+        \u0E46 \u0E44\u0E1B\u0E40\u0E25\u0E22"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: '{BOSS}'
+      text: "\u0E2A\u0E19\u0E38\u0E01? \u0E42\u0E14\u0E19\u0E1F\u0E31\u0E19\u0E41\u0E02\u0E19\u0E02\u0E32\u0E14\u0E40\u0E19\u0E35\u0E48\u0E22\u0E19\u0E30"
+      showPlayer: 1
+      showCharacter: 1
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E01\u0E47\u0E44\u0E14\u0E49\u0E40\u0E08\u0E2D\u0E04\u0E19\u0E15\u0E31\u0E49\u0E07\u0E40\u0E22\u0E2D\u0E30\u0E19\u0E35\u0E48\u0E19\u0E32"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: '{BOSS}'
+      text: "...\u0E15\u0E2D\u0E19\u0E17\u0E35\u0E48\u0E1B\u0E32\u0E21\u0E31\u0E19\u0E25\u0E07\u0E44\u0E1B
+        \u0E25\u0E36\u0E01 \u0E46 \u0E09\u0E31\u0E19\u0E01\u0E47\u0E2B\u0E27\u0E31\u0E07\u0E27\u0E48\u0E32\u0E08\u0E30\u0E21\u0E35\u0E43\u0E04\u0E23\u0E2A\u0E31\u0E01\u0E04\u0E19\u0E21\u0E32\u0E2B\u0E22\u0E38\u0E14\u0E09\u0E31\u0E19\u0E40\u0E2D\u0E32\u0E44\u0E27\u0E49"
+      showPlayer: 1
+      showCharacter: 1
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: '{BOSS}'
+      text: "\u0E41\u0E25\u0E49\u0E27\u0E19\u0E32\u0E22\u0E21\u0E32\u0E07\u0E32\u0E19\u0E19\u0E35\u0E49\u0E17\u0E33\u0E44\u0E21\u0E01\u0E31\u0E19\u0E41\u0E19\u0E48?"
+      showPlayer: 1
+      showCharacter: 1
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E21\u0E32\u0E2B\u0E32\u0E41\u0E1F\u0E19"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: '{BOSS}'
+      text: "...\u0E2B\u0E4A\u0E30?"
+      showPlayer: 1
+      showCharacter: 1
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E21\u0E32\u0E2B\u0E32\u0E41\u0E1F\u0E19! \u0E44\u0E2D\u0E49\u0E41\u0E01\u0E23\u0E23\u0E35\u0E48\u0E21\u0E31\u0E19\u0E14\u0E39\u0E16\u0E39\u0E01\u0E09\u0E31\u0E19\u0E44\u0E27\u0E49\u0E19\u0E48\u0E30\u0E2A\u0E34"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: '{BOSS}'
+      text: "\u0E1E\u0E23\u0E37\u0E14... \u0E2E\u0E48\u0E32 \u0E2E\u0E48\u0E32 \u0E2E\u0E48\u0E32!"
+      showPlayer: 1
+      showCharacter: 1
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: '{BOSS}'
+      text: "\u0E04\u0E19\u0E17\u0E35\u0E48\u0E2B\u0E22\u0E38\u0E14\u0E09\u0E31\u0E19\u0E44\u0E14\u0E49\u0E44\u0E21\u0E48\u0E43\u0E0A\u0E48\u0E2E\u0E35\u0E42\u0E23\u0E48\u0E17\u0E35\u0E48\u0E44\u0E2B\u0E19
+        \u0E41\u0E15\u0E48\u0E40\u0E1B\u0E47\u0E19\u0E0B\u0E2D\u0E21\u0E1A\u0E35\u0E49\u0E17\u0E35\u0E48\u0E2D\u0E22\u0E32\u0E01\u0E21\u0E35\u0E41\u0E1F\u0E19\u0E40\u0E19\u0E35\u0E48\u0E22\u0E19\u0E30!"
+      showPlayer: 1
+      showCharacter: 1
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E2B\u0E31\u0E27\u0E40\u0E23\u0E32\u0E30\u0E02\u0E19\u0E32\u0E14\u0E19\u0E31\u0E49\u0E19\u0E40\u0E25\u0E22\u0E40\u0E23\u0E2D\u0E30!"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: '{BOSS}'
+      text: "\u0E16\u0E49\u0E32\u0E41\u0E1F\u0E19\u0E09\u0E31\u0E19\u0E04\u0E07\u0E40\u0E1B\u0E47\u0E19\u0E43\u0E2B\u0E49\u0E44\u0E21\u0E48\u0E44\u0E14\u0E49\u0E2B\u0E23\u0E2D\u0E01"
+      showPlayer: 1
+      showCharacter: 1
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "(\u0E42\u0E14\u0E19\u0E2D\u0E35\u0E01\u0E41\u0E25\u0E49\u0E27\u0E2A\u0E34\u0E19\u0E30)"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: '{BOSS}'
+      text: "\u0E41\u0E15\u0E48\u0E16\u0E49\u0E32\u0E41\u0E04\u0E48\u0E19\u0E31\u0E48\u0E07\u0E04\u0E38\u0E22\u0E01\u0E31\u0E19\u0E01\u0E48\u0E2D\u0E19\u0E01\u0E47\u0E04\u0E07\u0E44\u0E21\u0E48\u0E40\u0E2A\u0E35\u0E22\u0E2B\u0E32\u0E22\u0E2D\u0E30\u0E44\u0E23
+        \u0E19\u0E32\u0E22\u0E14\u0E39\u0E2A\u0E19\u0E38\u0E01\u0E14\u0E35\u0E19\u0E35\u0E48"
+      showPlayer: 1
+      showCharacter: 1
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Zom
+      text: "\u0E08\u0E23\u0E34\u0E07\u0E40\u0E2B\u0E23\u0E2D! \u0E40\u0E08\u0E4B\u0E07\u0E40\u0E1B\u0E4B\u0E07!"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 1
+      characterPortrait: {fileID: 0}
+    - characterName: Belle
+      text: "\u0E40\u0E1A\u0E32 \u0E46 \u0E2B\u0E19\u0E48\u0E2D\u0E22\u0E2A\u0E34\u0E04\u0E30
+        \u0E04\u0E19\u0E08\u0E30\u0E19\u0E2D\u0E19..."
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
+    - characterName: Narrator
+      text: "\u0E17\u0E31\u0E49\u0E07\u0E2A\u0E2D\u0E07\u0E2B\u0E31\u0E19\u0E21\u0E32\u0E21\u0E2D\u0E07\u0E2B\u0E19\u0E49\u0E32\u0E01\u0E31\u0E19\u0E01\u0E48\u0E2D\u0E19\u0E01\u0E25\u0E31\u0E49\u0E19\u0E2B\u0E31\u0E27\u0E40\u0E23\u0E32\u0E30
+        \u0E40\u0E2D\u0E2A\u0E40\u0E15\u0E2D\u0E23\u0E4C\u0E22\u0E01\u0E15\u0E30\u0E40\u0E01\u0E35\u0E22\u0E07\u0E43\u0E1A\u0E40\u0E01\u0E48\u0E32\u0E02\u0E36\u0E49\u0E19\u0E21\u0E32\u0E27\u0E32\u0E07\u0E02\u0E49\u0E32\u0E07\u0E15\u0E31\u0E27
+        \u0E41\u0E21\u0E49\u0E22\u0E32\u0E21\u0E40\u0E0A\u0E49\u0E32\u0E08\u0E30\u0E2A\u0E27\u0E48\u0E32\u0E07\u0E08\u0E19\u0E44\u0E21\u0E48\u0E08\u0E33\u0E40\u0E1B\u0E47\u0E19\u0E15\u0E49\u0E2D\u0E07\u0E08\u0E38\u0E14\u0E21\u0E31\u0E19\u0E41\u0E25\u0E49\u0E27\u0E01\u0E47\u0E15\u0E32\u0E21"
+      showPlayer: 1
+      showCharacter: 0
+      isPlayerSpeaking: 0
+      characterPortrait: {fileID: 0}
 --- !u!4 &1071212755
 Transform:
   m_ObjectHideFlags: 0
@@ -15400,6 +16890,810 @@ MonoBehaviour:
       choice1: 1
       choice2: 2
       choice3: 0
+  - bossClassName: Belle
+    bossDisplayName: Belle
+    bossPortrait: {fileID: 5324776813969665471, guid: 93695b10527af4d4686ceab8a565747f, type: 3}
+    hp80:
+      introductionLines:
+      - characterName: '{BOSS}'
+        text: "\u0E01\u0E32\u0E23\u0E01\u0E23\u0E30\u0E17\u0E33\u0E02\u0E2D\u0E07\u0E04\u0E38\u0E13\u0E21\u0E31\u0E19\u0E44\u0E23\u0E49\u0E1B\u0E23\u0E30\u0E42\u0E22\u0E0A\u0E19\u0E4C
+          \u0E04\u0E27\u0E32\u0E21\u0E0A\u0E31\u0E48\u0E27\u0E23\u0E49\u0E32\u0E22\u0E02\u0E2D\u0E07\u0E04\u0E38\u0E13\u0E08\u0E30\u0E44\u0E1B\u0E0A\u0E48\u0E27\u0E22\u0E43\u0E04\u0E23\u0E44\u0E14\u0E49!?"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "(\u0E08\u0E30\u0E15\u0E2D\u0E1A\u0E27\u0E48\u0E32\u0E2D\u0E30\u0E44\u0E23\u0E14\u0E35\u0E19\u0E30)"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      question: "\u0E08\u0E30\u0E15\u0E2D\u0E1A\u0E27\u0E48\u0E32\u0E2D\u0E30\u0E44\u0E23\u0E14\u0E35\u0E19\u0E30"
+      perfectAnswer: "\u0E44\u0E23\u0E49\u0E1B\u0E23\u0E30\u0E42\u0E22\u0E0A\u0E19\u0E4C\u0E40\u0E2B\u0E23\u0E2D?
+        \u0E43\u0E04\u0E23\u0E40\u0E1B\u0E47\u0E19\u0E04\u0E19\u0E15\u0E31\u0E14\u0E2A\u0E34\u0E19\u0E01\u0E31\u0E19\u0E25\u0E48\u0E30!?"
+      perfectDialogue:
+      - characterName: Zom
+        text: "\u0E44\u0E23\u0E49\u0E1B\u0E23\u0E30\u0E42\u0E22\u0E0A\u0E19\u0E4C
+          \u0E40\u0E23\u0E37\u0E48\u0E2D\u0E07\u0E19\u0E31\u0E49\u0E19\u0E43\u0E04\u0E23\u0E40\u0E1B\u0E47\u0E19\u0E04\u0E19\u0E15\u0E31\u0E14\u0E2A\u0E34\u0E19\u0E01\u0E31\u0E19\u0E25\u0E48\u0E30!?"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "\u0E0A\u0E31\u0E48\u0E27\u0E23\u0E49\u0E32\u0E22? \u0E40\u0E2D\u0E48\u0E2D
+          \u0E43\u0E19\u0E2D\u0E14\u0E35\u0E15\u0E09\u0E31\u0E19\u0E21\u0E31\u0E19\u0E01\u0E47\u0E0A\u0E31\u0E48\u0E27\u0E08\u0E23\u0E34\u0E07!
+          \u0E41\u0E15\u0E48\u0E15\u0E2D\u0E19\u0E19\u0E35\u0E49\u0E21\u0E31\u0E19\u0E44\u0E21\u0E48\u0E43\u0E0A\u0E48"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: '{BOSS}'
+        text: "\u0E41\u0E25\u0E49\u0E27\u0E04\u0E38\u0E13\u0E08\u0E30\u0E23\u0E39\u0E49\u0E44\u0E14\u0E49\u0E22\u0E31\u0E07\u0E44\u0E07\u0E27\u0E48\u0E32\u0E21\u0E31\u0E19\u0E44\u0E21\u0E48\u0E43\u0E0A\u0E48!"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "\u0E04\u0E27\u0E32\u0E21\u0E23\u0E39\u0E49\u0E2A\u0E36\u0E01\u0E22\u0E31\u0E07\u0E44\u0E07\u0E25\u0E48\u0E30!"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: '{BOSS}'
+        text: "\u0E04\u0E27\u0E32\u0E21\u0E23\u0E39\u0E49\u0E2A\u0E36\u0E01\u0E40\u0E19\u0E35\u0E48\u0E22\u0E19\u0E30..."
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "\u0E41\u0E15\u0E48\u0E01\u0E47\u0E40\u0E1E\u0E23\u0E32\u0E30\u0E04\u0E27\u0E32\u0E21\u0E23\u0E39\u0E49\u0E2A\u0E36\u0E01\u0E44\u0E21\u0E48\u0E43\u0E0A\u0E48\u0E23\u0E36\u0E44\u0E07!?
+          \u0E17\u0E35\u0E48\u0E17\u0E33\u0E43\u0E2B\u0E49\u0E40\u0E18\u0E2D\u0E2D\u0E22\u0E32\u0E01\u0E08\u0E30\u0E0A\u0E48\u0E27\u0E22\u0E40\u0E1E\u0E37\u0E48\u0E2D\u0E19\u0E40\u0E18\u0E2D!"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: '{BOSS}'
+        text: "\u0E04\u0E38\u0E13\u0E08\u0E30\u0E44\u0E1B\u0E23\u0E39\u0E49\u0E2D\u0E30\u0E44\u0E23!"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "\u0E23\u0E39\u0E49\u0E2A\u0E34! \u0E01\u0E47\u0E40\u0E1E\u0E23\u0E32\u0E30\u0E21\u0E31\u0E19\u0E41\u0E2A\u0E14\u0E07\u0E2D\u0E2D\u0E01\u0E21\u0E32\u0E1C\u0E48\u0E32\u0E19\u0E01\u0E32\u0E23\u0E01\u0E23\u0E30\u0E17\u0E33\u0E02\u0E2D\u0E07\u0E40\u0E18\u0E2D\u0E41\u0E25\u0E49\u0E27\u0E44\u0E21\u0E48\u0E43\u0E0A\u0E48\u0E23\u0E36\u0E44\u0E07!"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: '{BOSS}'
+        text: "\u0E04\u0E27\u0E32\u0E21\u0E23\u0E39\u0E49\u0E2A\u0E36\u0E01\u0E2A\u0E34\u0E19\u0E30..."
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      goodAnswer: "\u0E44\u0E21\u0E48\u0E21\u0E35\u0E2A\u0E34\u0E48\u0E07\u0E44\u0E2B\u0E19\u0E17\u0E35\u0E48\u0E44\u0E23\u0E49\u0E1B\u0E23\u0E30\u0E42\u0E22\u0E0A\u0E19\u0E4C\u0E2B\u0E23\u0E2D\u0E01"
+      goodDialogue:
+      - characterName: Zom
+        text: "\u0E40\u0E1A\u0E25\u0E25\u0E48\u0E32 \u0E09\u0E31\u0E19\u0E19\u0E48\u0E30\u0E04\u0E34\u0E14\u0E15\u0E48\u0E32\u0E07\u0E19\u0E30
+          \u0E21\u0E31\u0E19\u0E44\u0E21\u0E48\u0E21\u0E35\u0E2A\u0E34\u0E48\u0E07\u0E44\u0E2B\u0E19\u0E2B\u0E23\u0E2D\u0E01\u0E17\u0E35\u0E48\u0E44\u0E23\u0E49\u0E1B\u0E23\u0E30\u0E42\u0E22\u0E0A\u0E19\u0E4C"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "\u0E44\u0E21\u0E48\u0E27\u0E48\u0E32\u0E08\u0E30\u0E40\u0E25\u0E47\u0E01\u0E41\u0E04\u0E48\u0E44\u0E2B\u0E19
+          \u0E44\u0E21\u0E48\u0E27\u0E48\u0E32\u0E21\u0E31\u0E19\u0E08\u0E30\u0E14\u0E39\u0E44\u0E21\u0E48\u0E44\u0E14\u0E49\u0E04\u0E27\u0E32\u0E21\u0E2D\u0E30\u0E44\u0E23
+          \u0E41\u0E15\u0E48\u0E2A\u0E38\u0E14\u0E17\u0E49\u0E32\u0E22\u0E21\u0E31\u0E19\u0E01\u0E47\u0E04\u0E37\u0E2D\u0E2A\u0E34\u0E48\u0E07\u0E17\u0E35\u0E48\u0E09\u0E31\u0E19\u0E15\u0E31\u0E49\u0E07\u0E43\u0E08\u0E17\u0E33"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: '{BOSS}'
+        text: "\u0E04\u0E38\u0E13\u0E08\u0E30\u0E1A\u0E2D\u0E01\u0E27\u0E48\u0E32\u0E43\u0E19\u0E2A\u0E07\u0E04\u0E23\u0E32\u0E21\u0E21\u0E31\u0E19\u0E01\u0E47\u0E04\u0E37\u0E2D\u0E2A\u0E34\u0E48\u0E07\u0E17\u0E35\u0E48\u0E04\u0E38\u0E13\u0E15\u0E31\u0E49\u0E07\u0E43\u0E08\u0E2A\u0E34\u0E19\u0E30"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "\u0E19\u0E31\u0E48\u0E19\u0E01\u0E47\u0E16\u0E39\u0E01\u0E15\u0E49\u0E2D\u0E07
+          \u0E21\u0E31\u0E19\u0E40\u0E1B\u0E47\u0E19\u0E2A\u0E34\u0E48\u0E07\u0E17\u0E35\u0E48\u0E15\u0E31\u0E27\u0E09\u0E31\u0E19\u0E04\u0E19\u0E40\u0E01\u0E48\u0E32\u0E44\u0E14\u0E49\u0E17\u0E33\u0E25\u0E07\u0E44\u0E1B"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "\u0E41\u0E15\u0E48\u0E16\u0E36\u0E07\u0E2D\u0E22\u0E48\u0E32\u0E07\u0E19\u0E31\u0E49\u0E19\u0E04\u0E23\u0E31\u0E49\u0E07\u0E19\u0E35\u0E49\u0E09\u0E31\u0E19\u0E01\u0E47\u0E2D\u0E22\u0E32\u0E01\u0E08\u0E30\u0E17\u0E33\u0E2D\u0E30\u0E44\u0E23\u0E2A\u0E31\u0E01\u0E2D\u0E22\u0E48\u0E32\u0E07\u0E17\u0E35\u0E48\u0E08\u0E30\u0E40\u0E1B\u0E25\u0E35\u0E48\u0E22\u0E19\u0E41\u0E1B\u0E25\u0E07\u0E04\u0E27\u0E32\u0E21\u0E40\u0E0A\u0E37\u0E48\u0E2D\u0E40\u0E2B\u0E25\u0E48\u0E32\u0E19\u0E31\u0E49\u0E19"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "\u0E09\u0E31\u0E19\u0E2D\u0E22\u0E32\u0E01\u0E08\u0E30\u0E0A\u0E48\u0E27\u0E22\u0E40\u0E1E\u0E37\u0E48\u0E2D\u0E19\u0E02\u0E2D\u0E07\u0E40\u0E18\u0E2D!"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: '{BOSS}'
+        text: ...
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      badAnswer: ...
+      badDialogue:
+      - characterName: Zom
+        text: ...
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: '{BOSS}'
+        text: "\u0E40\u0E07\u0E35\u0E22\u0E1A\u0E41\u0E25\u0E49\u0E27\u0E40\u0E2B\u0E23\u0E2D\u0E04\u0E30!"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: '{BOSS}'
+        text: "\u0E2A\u0E38\u0E14\u0E17\u0E49\u0E32\u0E22\u0E04\u0E38\u0E13\u0E21\u0E31\u0E19\u0E01\u0E47\u0E41\u0E04\u0E48\u0E04\u0E19\u0E17\u0E35\u0E48\u0E17\u0E33\u0E44\u0E14\u0E49\u0E41\u0E04\u0E48\u0E01\u0E48\u0E2D\u0E40\u0E23\u0E37\u0E48\u0E2D\u0E07
+          \u0E41\u0E25\u0E49\u0E27\u0E09\u0E31\u0E19\u0E08\u0E30\u0E44\u0E1B\u0E1D\u0E32\u0E01\u0E04\u0E27\u0E32\u0E21\u0E2B\u0E27\u0E31\u0E07\u0E01\u0E31\u0E1A\u0E04\u0E38\u0E13\u0E44\u0E14\u0E49\u0E22\u0E31\u0E07\u0E44\u0E07\u0E01\u0E31\u0E19!"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      choice1: 0
+      choice2: 1
+      choice3: 2
+    hp50:
+      introductionLines:
+      - characterName: '{BOSS}'
+        text: "\u0E16\u0E49\u0E32\u0E04\u0E38\u0E13\u0E44\u0E21\u0E48\u0E2A\u0E23\u0E49\u0E32\u0E07\u0E2A\u0E07\u0E04\u0E23\u0E32\u0E21\u0E02\u0E36\u0E49\u0E19
+          \u0E40\u0E2D\u0E2A\u0E40\u0E15\u0E2D\u0E23\u0E4C\u0E01\u0E47\u0E04\u0E07\u0E44\u0E21\u0E48\u0E15\u0E49\u0E2D\u0E07\u0E21\u0E32\u0E17\u0E33\u0E2D\u0E22\u0E48\u0E32\u0E07\u0E07\u0E35\u0E49
+          \u0E41\u0E16\u0E21\u0E04\u0E38\u0E13\u0E27\u0E34\u0E01\u0E42\u0E15\u0E40\u0E25\u0E35\u0E22\u0E01\u0E47\u0E44\u0E21\u0E48\u0E15\u0E49\u0E2D\u0E07\u0E15\u0E32\u0E22\u0E14\u0E49\u0E27\u0E22"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "(\u0E08\u0E30\u0E15\u0E2D\u0E1A\u0E27\u0E48\u0E32\u0E2D\u0E30\u0E44\u0E23\u0E14\u0E35\u0E19\u0E30)"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      question: "\u0E08\u0E30\u0E15\u0E2D\u0E1A\u0E27\u0E48\u0E32\u0E2D\u0E30\u0E44\u0E23\u0E14\u0E35\u0E19\u0E30"
+      perfectAnswer: "\u0E2A\u0E07\u0E04\u0E23\u0E32\u0E21\u0E40\u0E1B\u0E47\u0E19\u0E04\u0E27\u0E32\u0E21\u0E40\u0E2B\u0E47\u0E19\u0E41\u0E01\u0E48\u0E15\u0E31\u0E27\u0E02\u0E2D\u0E07\u0E09\u0E31\u0E19
+        \u0E41\u0E25\u0E30\u0E09\u0E31\u0E19\u0E02\u0E2D\u0E22\u0E2D\u0E21\u0E23\u0E31\u0E1A\u0E21\u0E31\u0E19"
+      perfectDialogue:
+      - characterName: Zom
+        text: "\u0E2A\u0E07\u0E04\u0E23\u0E32\u0E21\u0E40\u0E1B\u0E47\u0E19\u0E40\u0E2B\u0E15\u0E38\u0E08\u0E32\u0E01\u0E04\u0E27\u0E32\u0E21\u0E40\u0E2B\u0E47\u0E19\u0E41\u0E01\u0E48\u0E15\u0E31\u0E27\u0E02\u0E2D\u0E07\u0E09\u0E31\u0E19\u0E40\u0E2D\u0E07"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: '{BOSS}'
+        text: "\u0E17\u0E31\u0E49\u0E07 \u0E46 \u0E17\u0E35\u0E48\u0E23\u0E39\u0E49\u0E15\u0E31\u0E27\u0E2D\u0E22\u0E39\u0E48\u0E41\u0E25\u0E49\u0E27\u0E19\u0E35\u0E48!"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "\u0E41\u0E19\u0E48\u0E19\u0E2D\u0E19 \u0E23\u0E27\u0E21\u0E16\u0E36\u0E07\u0E0A\u0E30\u0E15\u0E32\u0E01\u0E23\u0E23\u0E21\u0E02\u0E2D\u0E07\u0E43\u0E04\u0E23\u0E15\u0E48\u0E2D\u0E43\u0E04\u0E23\u0E17\u0E35\u0E48\u0E40\u0E0A\u0E37\u0E48\u0E2D\u0E21\u0E42\u0E22\u0E07\u0E01\u0E31\u0E1A\u0E09\u0E31\u0E19
+          \u0E1E\u0E27\u0E01\u0E40\u0E02\u0E32\u0E15\u0E48\u0E32\u0E07\u0E08\u0E21\u0E2D\u0E22\u0E39\u0E48\u0E01\u0E31\u0E1A\u0E04\u0E27\u0E32\u0E21\u0E17\u0E38\u0E01\u0E02\u0E4C"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "\u0E09\u0E31\u0E19\u0E08\u0E36\u0E07\u0E2D\u0E22\u0E32\u0E01\u0E0A\u0E48\u0E27\u0E22\u0E43\u0E04\u0E23\u0E2A\u0E31\u0E01\u0E04\u0E19\u0E43\u0E2B\u0E49\u0E44\u0E14\u0E49\u0E01\u0E47\u0E22\u0E31\u0E07\u0E14\u0E35
+          \u0E44\u0E21\u0E48\u0E43\u0E0A\u0E48\u0E40\u0E1E\u0E37\u0E48\u0E2D\u0E15\u0E31\u0E27\u0E09\u0E31\u0E19\u0E40\u0E2D\u0E07\u0E40\u0E1E\u0E35\u0E22\u0E07\u0E04\u0E19\u0E40\u0E14\u0E35\u0E22\u0E27
+          \u0E40\u0E1B\u0E47\u0E19\u0E21\u0E42\u0E19\u0E04\u0E15\u0E34 \u0E44\u0E21\u0E48\u0E2A\u0E34
+          \u0E2D\u0E38\u0E14\u0E21\u0E04\u0E15\u0E34\u0E15\u0E48\u0E32\u0E07\u0E2B\u0E32\u0E01!"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: '{BOSS}'
+        text: "\u0E2D\u0E38\u0E14\u0E21\u0E04\u0E15\u0E34\u0E2D\u0E30\u0E44\u0E23\u0E01\u0E31\u0E19?"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "\u0E43\u0E0A\u0E48 \u0E2D\u0E38\u0E14\u0E21\u0E04\u0E15\u0E34\u0E02\u0E2D\u0E07\u0E40\u0E1E\u0E37\u0E48\u0E2D\u0E19\u0E40\u0E01\u0E48\u0E32\u0E02\u0E2D\u0E07\u0E09\u0E31\u0E19\u0E19\u0E48\u0E30
+          \u0E40\u0E18\u0E2D\u0E15\u0E49\u0E2D\u0E07\u0E01\u0E32\u0E23\u0E43\u0E2B\u0E49\u0E42\u0E25\u0E01\u0E14\u0E35\u0E02\u0E36\u0E49\u0E19"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: '{BOSS}'
+        text: "\u0E40\u0E1B\u0E47\u0E19\u0E2D\u0E38\u0E14\u0E21\u0E04\u0E15\u0E34\u0E17\u0E35\u0E48\u0E2A\u0E39\u0E07\u0E2A\u0E48\u0E07
+          \u0E41\u0E15\u0E01\u0E15\u0E48\u0E32\u0E07\u0E08\u0E32\u0E01\u0E04\u0E38\u0E13\u0E25\u0E34\u0E1A\u0E25\u0E31\u0E1A\u0E40\u0E25\u0E22\u0E19\u0E30\u0E04\u0E30"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "\u0E2A\u0E33\u0E2B\u0E23\u0E31\u0E1A\u0E09\u0E31\u0E19\u0E21\u0E31\u0E19\u0E14\u0E39\u0E2A\u0E39\u0E07\u0E2A\u0E48\u0E07\u0E40\u0E01\u0E34\u0E19\u0E44\u0E1B\u0E08\u0E23\u0E34\u0E07
+          \u0E46 \u0E19\u0E31\u0E48\u0E19\u0E41\u0E2B\u0E25\u0E30 \u0E2D\u0E22\u0E48\u0E32\u0E07\u0E19\u0E49\u0E2D\u0E22\u0E09\u0E31\u0E19\u0E01\u0E47\u0E2D\u0E22\u0E32\u0E01\u0E08\u0E30\u0E0A\u0E48\u0E27\u0E22\u0E43\u0E2B\u0E49\u0E21\u0E31\u0E19\u0E14\u0E35\u0E02\u0E36\u0E49\u0E19\u0E2A\u0E31\u0E01\u0E19\u0E34\u0E14\u0E01\u0E47\u0E22\u0E31\u0E07\u0E14\u0E35"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "\u0E40\u0E1E\u0E37\u0E48\u0E2D\u0E40\u0E1E\u0E37\u0E48\u0E2D\u0E19"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: '{BOSS}'
+        text: "\u0E40\u0E1E\u0E37\u0E48\u0E2D\u0E19\u0E2A\u0E34\u0E19\u0E30..."
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      goodAnswer: "\u0E40\u0E23\u0E37\u0E48\u0E2D\u0E07\u0E19\u0E31\u0E49\u0E19\u0E09\u0E31\u0E19\u0E40\u0E2A\u0E35\u0E22\u0E43\u0E08
+        \u0E41\u0E15\u0E48..."
+      goodDialogue:
+      - characterName: Zom
+        text: "\u0E40\u0E23\u0E37\u0E48\u0E2D\u0E07\u0E19\u0E31\u0E49\u0E19\u0E09\u0E31\u0E19\u0E40\u0E2A\u0E35\u0E22\u0E43\u0E08"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: '{BOSS}'
+        text: "\u0E40\u0E2A\u0E35\u0E22\u0E43\u0E08\u0E41\u0E25\u0E49\u0E27\u0E41\u0E01\u0E49\u0E44\u0E02\u0E2D\u0E30\u0E44\u0E23\u0E44\u0E14\u0E49\u0E23\u0E36\u0E44\u0E07\u0E01\u0E31\u0E19\u0E04\u0E30!?"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "\u0E01\u0E47\u0E40\u0E1E\u0E23\u0E32\u0E30\u0E21\u0E31\u0E19\u0E41\u0E01\u0E49\u0E44\u0E02\u0E2D\u0E30\u0E44\u0E23\u0E44\u0E21\u0E48\u0E44\u0E14\u0E49\u0E01\u0E47\u0E40\u0E25\u0E22\u0E15\u0E49\u0E2D\u0E07\u0E01\u0E49\u0E32\u0E27\u0E1C\u0E48\u0E32\u0E19\u0E21\u0E31\u0E19\u0E44\u0E1B\u0E44\u0E07!"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "\u0E09\u0E31\u0E19\u0E23\u0E39\u0E49\u0E14\u0E35\u0E27\u0E48\u0E32\u0E04\u0E27\u0E32\u0E21\u0E1C\u0E34\u0E14\u0E1E\u0E25\u0E32\u0E14\u0E2B\u0E25\u0E32\u0E22\u0E2D\u0E22\u0E48\u0E32\u0E07\u0E40\u0E01\u0E34\u0E14\u0E02\u0E36\u0E49\u0E19\u0E08\u0E32\u0E01\u0E09\u0E31\u0E19
+          \u0E41\u0E15\u0E48\u0E16\u0E36\u0E07\u0E2D\u0E22\u0E48\u0E32\u0E07\u0E07\u0E31\u0E49\u0E19\u0E09\u0E31\u0E19\u0E01\u0E47\u0E08\u0E30\u0E1E\u0E22\u0E32\u0E22\u0E32\u0E21\u0E41\u0E01\u0E49\u0E44\u0E02\u0E21\u0E31\u0E19\u0E43\u0E2B\u0E49\u0E16\u0E36\u0E07\u0E17\u0E35\u0E48\u0E2A\u0E38\u0E14!"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      badAnswer: "\u0E21\u0E31\u0E19\u0E44\u0E21\u0E48\u0E43\u0E0A\u0E48\u0E04\u0E27\u0E32\u0E21\u0E1C\u0E34\u0E14\u0E09\u0E31\u0E19\u0E0B\u0E30\u0E2B\u0E19\u0E48\u0E2D\u0E22"
+      badDialogue:
+      - characterName: Zom
+        text: "\u0E21\u0E31\u0E19\u0E44\u0E21\u0E48\u0E43\u0E0A\u0E48\u0E04\u0E27\u0E32\u0E21\u0E1C\u0E34\u0E14\u0E02\u0E2D\u0E07\u0E09\u0E31\u0E19"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: '{BOSS}'
+        text: "\u0E44\u0E21\u0E48\u0E43\u0E0A\u0E48\u0E04\u0E27\u0E32\u0E21\u0E1C\u0E34\u0E14\u0E02\u0E2D\u0E07\u0E04\u0E38\u0E13
+          \u0E21\u0E31\u0E19\u0E08\u0E30\u0E40\u0E2B\u0E47\u0E19\u0E41\u0E01\u0E48\u0E15\u0E31\u0E27\u0E21\u0E32\u0E01\u0E40\u0E01\u0E34\u0E19\u0E44\u0E1B\u0E41\u0E25\u0E49\u0E27\u0E19\u0E30\u0E04\u0E30!"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      choice1: 1
+      choice2: 2
+      choice3: 0
+    hp20:
+      introductionLines:
+      - characterName: '{BOSS}'
+        text: "\u0E09\u0E31\u0E19\u0E08\u0E30\u0E44\u0E21\u0E48\u0E22\u0E2D\u0E21\u0E41\u0E1E\u0E49\u0E2B\u0E23\u0E2D\u0E01\u0E19\u0E30\u0E04\u0E30
+          \u0E40\u0E1E\u0E23\u0E32\u0E30\u0E16\u0E49\u0E32\u0E2B\u0E32\u0E01\u0E22\u0E2D\u0E21\u0E15\u0E2D\u0E19\u0E19\u0E35\u0E49\u0E40\u0E2D\u0E2A\u0E40\u0E15\u0E2D\u0E23\u0E4C\u0E01\u0E47\u0E08\u0E30..."
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "(\u0E08\u0E30\u0E15\u0E2D\u0E1A\u0E27\u0E48\u0E32\u0E2D\u0E30\u0E44\u0E23\u0E14\u0E35\u0E19\u0E30)"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      question: "\u0E08\u0E30\u0E15\u0E2D\u0E1A\u0E27\u0E48\u0E32\u0E2D\u0E30\u0E44\u0E23\u0E14\u0E35\u0E19\u0E30"
+      perfectAnswer: "\u0E09\u0E31\u0E19\u0E01\u0E31\u0E1A\u0E40\u0E18\u0E2D\u0E08\u0E30\u0E17\u0E33\u0E21\u0E31\u0E19\u0E14\u0E49\u0E27\u0E22\u0E01\u0E31\u0E19"
+      perfectDialogue:
+      - characterName: Zom
+        text: "\u0E16\u0E49\u0E32\u0E40\u0E2D\u0E2A\u0E40\u0E15\u0E2D\u0E23\u0E4C\u0E21\u0E35\u0E1B\u0E31\u0E0D\u0E2B\u0E32\u0E21\u0E32\u0E01\u0E21\u0E32\u0E22\u0E02\u0E19\u0E32\u0E14\u0E19\u0E31\u0E49\u0E19"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "\u0E16\u0E36\u0E07\u0E40\u0E1B\u0E47\u0E19\u0E09\u0E31\u0E19\u0E01\u0E47\u0E0A\u0E48\u0E27\u0E22\u0E44\u0E21\u0E48\u0E44\u0E2B\u0E27\u0E2B\u0E23\u0E2D\u0E01"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: '{BOSS}'
+        text: "\u0E2A\u0E38\u0E14\u0E17\u0E49\u0E32\u0E22\u0E04\u0E38\u0E13\u0E01\u0E47\u2014"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "\u0E14\u0E31\u0E07\u0E19\u0E31\u0E49\u0E19\u0E09\u0E31\u0E19\u0E08\u0E36\u0E07\u0E15\u0E49\u0E2D\u0E07\u0E01\u0E32\u0E23\u0E41\u0E23\u0E07\u0E02\u0E2D\u0E07\u0E40\u0E18\u0E2D\u0E0A\u0E48\u0E27\u0E22\u0E14\u0E49\u0E27\u0E22"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: '{BOSS}'
+        text: "\u0E09\u0E31\u0E19\u0E19\u0E35\u0E48\u0E19\u0E30\u0E0A\u0E48\u0E27\u0E22..."
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "\u0E43\u0E04\u0E23\u0E08\u0E30\u0E0A\u0E48\u0E27\u0E22\u0E40\u0E18\u0E2D\u0E04\u0E19\u0E19\u0E31\u0E49\u0E19\u0E44\u0E14\u0E49\u0E14\u0E35\u0E44\u0E1B\u0E01\u0E27\u0E48\u0E32\u0E40\u0E1E\u0E37\u0E48\u0E2D\u0E19\u0E2A\u0E19\u0E34\u0E17\u0E02\u0E2D\u0E07\u0E40\u0E18\u0E2D\u0E01\u0E31\u0E19\u0E40\u0E25\u0E48\u0E32!"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: '{BOSS}'
+        text: "\u0E40\u0E1E\u0E37\u0E48\u0E2D\u0E19\u0E2A\u0E19\u0E34\u0E17\u0E02\u0E2D\u0E07\u0E40\u0E2D\u0E2A\u0E40\u0E15\u0E2D\u0E23\u0E4C..."
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      goodAnswer: "\u0E09\u0E31\u0E19\u0E08\u0E30\u0E40\u0E1B\u0E47\u0E19\u0E04\u0E19\u0E0A\u0E48\u0E27\u0E22\u0E40\u0E2D\u0E07!"
+      goodDialogue:
+      - characterName: Zom
+        text: "\u0E09\u0E31\u0E19\u0E08\u0E30\u0E40\u0E1B\u0E47\u0E19\u0E04\u0E19\u0E0A\u0E48\u0E27\u0E22\u0E40\u0E2D\u0E07!"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "\u0E44\u0E21\u0E48\u0E27\u0E48\u0E32\u0E08\u0E30\u0E22\u0E32\u0E01\u0E41\u0E04\u0E48\u0E44\u0E2B\u0E19
+          \u0E2D\u0E31\u0E19\u0E15\u0E23\u0E32\u0E22\u0E40\u0E1E\u0E35\u0E22\u0E07\u0E43\u0E14
+          \u0E09\u0E31\u0E19\u0E01\u0E47\u0E08\u0E30\u0E1D\u0E48\u0E32\u0E1F\u0E31\u0E19\u0E44\u0E1B"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: '{BOSS}'
+        text: "\u0E04\u0E34\u0E14\u0E27\u0E48\u0E32\u0E09\u0E31\u0E19\u0E08\u0E30\u0E40\u0E0A\u0E37\u0E48\u0E2D\u0E04\u0E33\u0E1B\u0E23\u0E38\u0E07\u0E41\u0E15\u0E48\u0E07\u0E1E\u0E27\u0E01\u0E19\u0E31\u0E49\u0E19\u0E23\u0E36\u0E22\u0E31\u0E07\u0E44\u0E07\u0E01\u0E31\u0E19\u0E04\u0E30"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "\u0E40\u0E1B\u0E25\u0E48\u0E32\u0E40\u0E25\u0E22 \u0E09\u0E31\u0E19\u0E44\u0E21\u0E48\u0E44\u0E14\u0E49\u0E1B\u0E23\u0E38\u0E07\u0E41\u0E15\u0E48\u0E07\u0E2D\u0E30\u0E44\u0E23\u0E40\u0E25\u0E22
+          \u0E19\u0E35\u0E48\u0E40\u0E1B\u0E47\u0E19\u0E04\u0E27\u0E32\u0E21\u0E15\u0E31\u0E49\u0E07\u0E43\u0E08\u0E02\u0E2D\u0E07\u0E09\u0E31\u0E19\u0E15\u0E48\u0E32\u0E07\u0E2B\u0E32\u0E01"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "\u0E09\u0E31\u0E19\u0E15\u0E49\u0E2D\u0E07\u0E01\u0E32\u0E23\u0E08\u0E30\u0E0A\u0E48\u0E27\u0E22
+          \u0E21\u0E31\u0E19\u0E01\u0E47\u0E41\u0E04\u0E48\u0E19\u0E31\u0E49\u0E19!"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      badAnswer: "\u0E21\u0E31\u0E19\u0E04\u0E37\u0E2D\u0E01\u0E32\u0E23\u0E15\u0E31\u0E14\u0E2A\u0E34\u0E19\u0E43\u0E08\u0E02\u0E2D\u0E07\u0E15\u0E31\u0E27\u0E40\u0E18\u0E2D"
+      badDialogue:
+      - characterName: Zom
+        text: "\u0E21\u0E31\u0E19\u0E04\u0E37\u0E2D\u0E01\u0E32\u0E23\u0E15\u0E31\u0E14\u0E2A\u0E34\u0E19\u0E43\u0E08\u0E02\u0E2D\u0E07\u0E15\u0E31\u0E27\u0E40\u0E18\u0E2D"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "\u0E2B\u0E32\u0E01\u0E40\u0E18\u0E2D\u0E2D\u0E22\u0E32\u0E01\u0E08\u0E30\u0E43\u0E2B\u0E49\u0E09\u0E31\u0E19\u0E0A\u0E48\u0E27\u0E22
+          \u0E09\u0E31\u0E19\u0E01\u0E47\u0E08\u0E30\u0E0A\u0E48\u0E27\u0E22\u0E40\u0E15\u0E47\u0E21\u0E17\u0E35\u0E48"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: '{BOSS}'
+        text: ...
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      choice1: 1
+      choice2: 2
+      choice3: 0
+  - bossClassName: Ester
+    bossDisplayName: Ester
+    bossPortrait: {fileID: -8727915533206654756, guid: aaeabd2bcfb48764fad00dd5dc396cae, type: 3}
+    hp80:
+      introductionLines:
+      - characterName: Belle
+        text: "\u0E2D\u0E13\u0E39\u0E40\u0E27\u0E17\u0E21\u0E19\u0E15\u0E23\u0E4C\u0E17\u0E35\u0E48\u0E17\u0E33\u0E43\u0E2B\u0E49\u0E2D\u0E36\u0E14\u0E2D\u0E31\u0E14\u0E14\u0E39\u0E40\u0E2B\u0E21\u0E37\u0E2D\u0E19\u0E08\u0E30\u0E23\u0E38\u0E19\u0E41\u0E23\u0E07\u0E02\u0E36\u0E49\u0E19\u0E40\u0E23\u0E37\u0E48\u0E2D\u0E22
+          \u0E46 \u0E40\u0E25\u0E22\u0E19\u0E30\u0E04\u0E30!"
+        showPlayer: 1
+        showCharacter: 0
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "(\u0E08\u0E30\u0E15\u0E2D\u0E1A\u0E27\u0E48\u0E32\u0E2D\u0E30\u0E44\u0E23\u0E14\u0E35\u0E19\u0E30)"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      question: "\u0E08\u0E30\u0E15\u0E2D\u0E1A\u0E27\u0E48\u0E32\u0E2D\u0E30\u0E44\u0E23\u0E14\u0E35\u0E19\u0E30"
+      perfectAnswer: "\u0E1B\u0E01\u0E15\u0E34\u0E1B\u0E23\u0E32\u0E0A\u0E0D\u0E4C\u0E23\u0E48\u0E32\u0E22\u0E40\u0E27\u0E17\u0E21\u0E19\u0E15\u0E23\u0E4C\u0E21\u0E35\u0E2D\u0E13\u0E39\u0E40\u0E27\u0E17\u0E21\u0E19\u0E15\u0E23\u0E4C\u0E41\u0E1A\u0E1A\u0E19\u0E35\u0E49\u0E44\u0E2B\u0E21?"
+      perfectDialogue:
+      - characterName: Zom
+        text: "\u0E40\u0E1A\u0E25\u0E25\u0E48\u0E32 \u0E1B\u0E01\u0E15\u0E34\u0E1B\u0E23\u0E32\u0E0A\u0E0D\u0E4C\u0E40\u0E1B\u0E47\u0E19\u0E41\u0E1A\u0E1A\u0E19\u0E35\u0E49\u0E40\u0E2B\u0E23\u0E2D!?"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Belle
+        text: "\u0E2B\u0E21\u0E32\u0E22\u0E04\u0E27\u0E32\u0E21\u0E27\u0E48\u0E32\u0E44\u0E07\u0E04\u0E30!"
+        showPlayer: 1
+        showCharacter: 0
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "\u0E2D\u0E13\u0E39\u0E40\u0E27\u0E17\u0E21\u0E19\u0E15\u0E23\u0E4C\u0E44\u0E07!"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Belle
+        text: "\u0E44\u0E21\u0E48\u0E04\u0E48\u0E30 \u0E2D\u0E13\u0E39\u0E40\u0E27\u0E17\u0E21\u0E19\u0E15\u0E23\u0E4C\u0E44\u0E21\u0E48\u0E21\u0E35\u0E01\u0E32\u0E23\u0E23\u0E31\u0E48\u0E27\u0E44\u0E2B\u0E25\u0E2D\u0E2D\u0E01\u0E21\u0E32\u0E40\u0E25\u0E22\u0E41\u0E21\u0E49\u0E41\u0E15\u0E48\u0E19\u0E49\u0E2D\u0E22"
+        showPlayer: 1
+        showCharacter: 0
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "\u0E44\u0E21\u0E48\u0E21\u0E35\u0E40\u0E25\u0E22\u0E2A\u0E34\u0E19\u0E30!
+          \u0E07\u0E31\u0E49\u0E19\u0E01\u0E47\u0E40\u0E2B\u0E25\u0E37\u0E2D\u0E41\u0E04\u0E48\u0E17\u0E14\u0E2A\u0E2D\u0E1A\u0E2D\u0E22\u0E48\u0E32\u0E07\u0E40\u0E14\u0E35\u0E22\u0E27\u0E41\u0E25\u0E49\u0E27!"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "\u0E40\u0E08\u0E4B\u0E07\u0E21\u0E32\u0E01\u0E40\u0E1A\u0E25\u0E25\u0E48\u0E32!"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      goodAnswer: "\u0E19\u0E48\u0E32\u0E08\u0E30\u0E40\u0E1B\u0E47\u0E19\u0E08\u0E34\u0E15\u0E43\u0E08
+        \u0E40\u0E23\u0E32\u0E21\u0E32\u0E40\u0E0A\u0E47\u0E01\u0E01\u0E31\u0E19!"
+      goodDialogue:
+      - characterName: Zom
+        text: "\u0E09\u0E31\u0E19\u0E27\u0E48\u0E32\u0E2D\u0E32\u0E08\u0E08\u0E30\u0E40\u0E1B\u0E47\u0E19\u0E17\u0E35\u0E48\u0E2A\u0E20\u0E32\u0E1E\u0E08\u0E34\u0E15\u0E43\u0E08\u0E17\u0E35\u0E48\u0E44\u0E21\u0E48\u0E40\u0E2A\u0E16\u0E35\u0E22\u0E23\u0E01\u0E47\u0E44\u0E14\u0E49!"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Belle
+        text: "\u0E16\u0E49\u0E32\u0E40\u0E1B\u0E47\u0E19\u0E2D\u0E22\u0E48\u0E32\u0E07\u0E07\u0E31\u0E49\u0E19\u0E21\u0E31\u0E19\u0E01\u0E47\u0E15\u0E49\u0E2D\u0E07\u0E21\u0E35\u0E2A\u0E34\u0E48\u0E07\u0E40\u0E23\u0E49\u0E32\u0E2A\u0E34\u0E04\u0E30"
+        showPlayer: 1
+        showCharacter: 0
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "\u0E2D\u0E32\u0E08\u0E08\u0E30\u0E40\u0E1B\u0E47\u0E19\u0E40\u0E23\u0E37\u0E48\u0E2D\u0E07\u0E43\u0E19\u0E2D\u0E14\u0E35\u0E15\u0E01\u0E47\u0E44\u0E14\u0E49\u0E19\u0E30"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "(\u0E44\u0E21\u0E48\u0E2A\u0E34 \u0E21\u0E31\u0E19\u0E44\u0E21\u0E48\u0E2A\u0E21\u0E40\u0E2B\u0E15\u0E38\u0E2A\u0E21\u0E1C\u0E25\u0E2D\u0E22\u0E39\u0E48\u0E14\u0E35
+          \u0E40\u0E1E\u0E23\u0E32\u0E30\u0E2B\u0E32\u0E01\u0E40\u0E1B\u0E47\u0E19\u0E2D\u0E22\u0E48\u0E32\u0E07\u0E07\u0E31\u0E49\u0E19\u0E40\u0E18\u0E2D\u0E01\u0E47\u0E19\u0E48\u0E32\u0E08\u0E30\u0E01\u0E25\u0E32\u0E22\u0E40\u0E1B\u0E47\u0E19\u0E2D\u0E22\u0E48\u0E32\u0E07\u0E07\u0E35\u0E49\u0E44\u0E1B\u0E19\u0E32\u0E19\u0E41\u0E25\u0E49\u0E27)"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      badAnswer: "(\u0E2D\u0E36\u0E14\u0E2D\u0E31\u0E14\u0E08\u0E31\u0E07)"
+      badDialogue:
+      - characterName: Zom
+        text: "(\u0E2D\u0E36\u0E14\u0E2D\u0E31\u0E14\u0E0A\u0E30\u0E21\u0E31\u0E14)"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Belle
+        text: "\u0E0B\u0E2D\u0E21\u0E04\u0E34\u0E14\u0E2D\u0E2D\u0E01\u0E23\u0E36\u0E22\u0E31\u0E07\u0E04\u0E30?"
+        showPlayer: 1
+        showCharacter: 0
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "\u0E2D\u0E4A\u0E30! \u0E42\u0E17\u0E29\u0E17\u0E35 \u0E09\u0E31\u0E19\u0E08\u0E30\u0E04\u0E34\u0E14\u0E43\u0E2B\u0E49\u0E2D\u0E2D\u0E01\u0E40\u0E14\u0E35\u0E4B\u0E22\u0E27\u0E19\u0E35\u0E49\u0E41\u0E2B\u0E25\u0E30"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Belle
+        text: "\u0E15\u0E31\u0E49\u0E07\u0E2A\u0E15\u0E34\u0E2B\u0E19\u0E48\u0E2D\u0E22\u0E2A\u0E34\u0E04\u0E30!"
+        showPlayer: 1
+        showCharacter: 0
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      choice1: 1
+      choice2: 2
+      choice3: 0
+    hp50:
+      introductionLines:
+      - characterName: '{BOSS}'
+        text: "\u0E41\u0E2D... \u0E41\u0E2D..."
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Belle
+        text: "\u0E40\u0E2A\u0E35\u0E22\u0E07\u0E23\u0E49\u0E2D\u0E07\u0E02\u0E2D\u0E07\u0E40\u0E18\u0E2D\u0E21\u0E31\u0E19\u0E17\u0E33\u0E43\u0E2B\u0E49\u0E09\u0E31\u0E19\u0E04\u0E38\u0E49\u0E19\u0E08\u0E31\u0E07"
+        showPlayer: 1
+        showCharacter: 0
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "\u0E0A\u0E48\u0E27\u0E22\u0E19\u0E36\u0E01\u0E43\u0E2B\u0E49\u0E2D\u0E2D\u0E01\u0E17\u0E35
+          \u0E2D\u0E32\u0E08\u0E08\u0E30\u0E0A\u0E48\u0E27\u0E22\u0E2D\u0E30\u0E44\u0E23\u0E44\u0E14\u0E49\u0E1A\u0E49\u0E32\u0E07!"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Belle
+        text: "\u0E2D\u0E37\u0E21... \u0E2D\u0E4B\u0E2D! \u0E40\u0E2A\u0E35\u0E22\u0E07\u0E40\u0E14\u0E47\u0E01\u0E23\u0E49\u0E2D\u0E07\u0E22\u0E31\u0E07\u0E44\u0E07\u0E04\u0E30"
+        showPlayer: 1
+        showCharacter: 0
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "(\u0E08\u0E30\u0E15\u0E2D\u0E1A\u0E27\u0E48\u0E32\u0E2D\u0E30\u0E44\u0E23\u0E14\u0E35\u0E19\u0E30)"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      question: "\u0E08\u0E30\u0E15\u0E2D\u0E1A\u0E27\u0E48\u0E32\u0E2D\u0E30\u0E44\u0E23\u0E14\u0E35\u0E19\u0E30"
+      perfectAnswer: "\u0E21\u0E31\u0E19\u0E40\u0E01\u0E35\u0E48\u0E22\u0E27\u0E02\u0E49\u0E2D\u0E07\u0E01\u0E31\u0E1A\u0E1E\u0E34\u0E18\u0E35\u0E01\u0E23\u0E23\u0E21\u0E44\u0E2B\u0E21\u0E19\u0E30"
+      perfectDialogue:
+      - characterName: Zom
+        text: "(\u0E21\u0E31\u0E19\u0E08\u0E30\u0E40\u0E01\u0E35\u0E48\u0E22\u0E27\u0E02\u0E49\u0E2D\u0E07\u0E01\u0E31\u0E1A\u0E1E\u0E34\u0E18\u0E35\u0E1A\u0E27\u0E07\u0E2A\u0E23\u0E27\u0E07\u0E23\u0E36\u0E40\u0E1B\u0E25\u0E48\u0E32\u0E19\u0E30)"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "\u0E40\u0E1A\u0E25\u0E25\u0E48\u0E32! \u0E1E\u0E34\u0E18\u0E35\u0E1A\u0E27\u0E07\u0E2A\u0E23\u0E27\u0E07\u0E40\u0E17\u0E1E\u0E35\u0E41\u0E2B\u0E48\u0E07\u0E04\u0E27\u0E32\u0E21\u0E15\u0E32\u0E22
+          \u0E21\u0E31\u0E19\u0E40\u0E23\u0E34\u0E48\u0E21\u0E15\u0E2D\u0E19\u0E44\u0E2B\u0E19!?"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Narrator
+        text: "\u0E40\u0E1A\u0E25\u0E25\u0E48\u0E32\u0E40\u0E07\u0E22\u0E2B\u0E19\u0E49\u0E32\u0E21\u0E2D\u0E07\u0E14\u0E27\u0E07\u0E08\u0E31\u0E19\u0E17\u0E23\u0E4C\u0E17\u0E35\u0E48\u0E2A\u0E48\u0E2D\u0E07\u0E25\u0E2D\u0E14\u0E01\u0E23\u0E30\u0E08\u0E01\u0E1A\u0E19\u0E40\u0E1E\u0E14\u0E32\u0E19"
+        showPlayer: 1
+        showCharacter: 0
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Belle
+        text: "\u0E21\u0E31\u0E19\u0E40\u0E23\u0E34\u0E48\u0E21\u0E44\u0E1B\u0E41\u0E25\u0E49\u0E27\u0E04\u0E48\u0E30
+          \u0E40\u0E23\u0E32\u0E21\u0E32\u0E0A\u0E49\u0E32\u0E44\u0E1B"
+        showPlayer: 1
+        showCharacter: 0
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "\u0E1B\u0E01\u0E15\u0E34\u0E41\u0E25\u0E49\u0E27\u0E1E\u0E34\u0E18\u0E35\u0E19\u0E35\u0E49\u0E2A\u0E31\u0E07\u0E40\u0E27\u0E22\u0E04\u0E19\u0E22\u0E31\u0E07\u0E44\u0E07\u0E40\u0E2B\u0E23\u0E2D!?"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Belle
+        text: "\u0E40\u0E02\u0E35\u0E22\u0E19\u0E27\u0E07\u0E41\u0E2B\u0E27\u0E19
+          \u0E08\u0E32\u0E01\u0E19\u0E31\u0E49\u0E19\u0E27\u0E32\u0E07\u0E04\u0E19\u0E44\u0E27\u0E49\u0E1A\u0E19\u0E41\u0E17\u0E48\u0E19
+          \u0E41\u0E25\u0E49\u0E27\u0E23\u0E2D\u0E43\u0E2B\u0E49\u0E1E\u0E23\u0E30\u0E08\u0E31\u0E19\u0E17\u0E23\u0E4C\u0E40\u0E15\u0E47\u0E21\u0E14\u0E27\u0E07\u0E25\u0E2D\u0E22\u0E2D\u0E22\u0E39\u0E48\u0E40\u0E2B\u0E19\u0E37\u0E2D\u0E2B\u0E31\u0E27\u0E04\u0E48\u0E30"
+        showPlayer: 1
+        showCharacter: 0
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "\u0E08\u0E32\u0E01\u0E19\u0E31\u0E49\u0E19\u0E25\u0E48\u0E30 \u0E2B\u0E25\u0E31\u0E07\u0E1B\u0E23\u0E30\u0E01\u0E2D\u0E1A\u0E1E\u0E34\u0E18\u0E35\u0E01\u0E23\u0E23\u0E21\u0E40\u0E01\u0E34\u0E14\u0E2D\u0E30\u0E44\u0E23\u0E02\u0E36\u0E49\u0E19\u0E1A\u0E49\u0E32\u0E07?"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Belle
+        text: "\u0E23\u0E32\u0E22\u0E25\u0E30\u0E40\u0E2D\u0E35\u0E22\u0E14\u0E09\u0E31\u0E19\u0E23\u0E39\u0E49\u0E44\u0E21\u0E48\u0E21\u0E32\u0E01\u0E2B\u0E23\u0E2D\u0E01\u0E04\u0E48\u0E30
+          \u0E41\u0E15\u0E48\u0E27\u0E48\u0E32\u0E40\u0E02\u0E32\u0E40\u0E25\u0E48\u0E32\u0E01\u0E31\u0E19\u0E27\u0E48\u0E32\u0E23\u0E48\u0E32\u0E07\u0E08\u0E30\u0E40\u0E01\u0E34\u0E14\u0E2D\u0E32\u0E01\u0E32\u0E23\u0E01\u0E23\u0E30\u0E15\u0E38\u0E01
+          \u0E08\u0E32\u0E01\u0E19\u0E31\u0E49\u0E19\u0E01\u0E47\u0E08\u0E30\u0E15\u0E32\u0E22\u0E2D\u0E22\u0E48\u0E32\u0E07\u0E41\u0E17\u0E49\u0E08\u0E23\u0E34\u0E07"
+        showPlayer: 1
+        showCharacter: 0
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "\u0E2D\u0E22\u0E48\u0E32\u0E07\u0E07\u0E31\u0E49\u0E19\u0E19\u0E35\u0E48\u0E40\u0E2D\u0E07...
+          \u0E40\u0E02\u0E49\u0E32\u0E43\u0E08\u0E17\u0E38\u0E01\u0E2D\u0E22\u0E48\u0E32\u0E07\u0E41\u0E25\u0E49\u0E27\u0E25\u0E48\u0E30
+          \u0E41\u0E21\u0E48\u0E07\u0E40\u0E2D\u0E4A\u0E22! \u0E07\u0E32\u0E19\u0E0A\u0E49\u0E32\u0E07\u0E2A\u0E34\u0E40\u0E19\u0E35\u0E48\u0E22"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      goodAnswer: "\u0E2D\u0E30\u0E44\u0E23\u0E01\u0E31\u0E19? \u0E44\u0E21\u0E48\u0E2A\u0E34
+        \u0E2D\u0E32\u0E08\u0E08\u0E30\u0E40\u0E1B\u0E47\u0E19..."
+      goodDialogue:
+      - characterName: Zom
+        text: "\u0E2D\u0E30\u0E44\u0E23\u0E01\u0E31\u0E19 \u0E40\u0E2A\u0E35\u0E22\u0E07\u0E40\u0E14\u0E47\u0E01\u0E23\u0E49\u0E2D\u0E07\u0E40\u0E2B\u0E23\u0E2D?
+          \u0E40\u0E2D\u0E2D..."
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Belle
+        text: "\u0E1E\u0E2D\u0E19\u0E36\u0E01\u0E2D\u0E30\u0E44\u0E23\u0E2D\u0E2D\u0E01\u0E1A\u0E49\u0E32\u0E07\u0E44\u0E2B\u0E21\u0E04\u0E30!?"
+        showPlayer: 1
+        showCharacter: 0
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "\u0E19\u0E36\u0E01\u0E44\u0E14\u0E49\u0E2D\u0E22\u0E39\u0E48\u0E2B\u0E19\u0E36\u0E48\u0E07\u0E40\u0E23\u0E37\u0E48\u0E2D\u0E07
+          \u0E09\u0E31\u0E19\u0E04\u0E48\u0E2D\u0E19\u0E02\u0E49\u0E32\u0E07\u0E21\u0E31\u0E48\u0E19\u0E43\u0E08\u0E41\u0E25\u0E49\u0E27\u0E25\u0E48\u0E30\u0E27\u0E48\u0E32\u0E40\u0E18\u0E2D\u0E43\u0E19\u0E15\u0E2D\u0E19\u0E19\u0E35\u0E49\u0E44\u0E21\u0E48\u0E43\u0E0A\u0E48\u0E15\u0E31\u0E27\u0E40\u0E18\u0E2D\u0E40\u0E2D\u0E07"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Belle
+        text: "\u0E40\u0E23\u0E37\u0E48\u0E2D\u0E07\u0E19\u0E31\u0E49\u0E19\u0E09\u0E31\u0E19\u0E23\u0E39\u0E49\u0E04\u0E48\u0E30!"
+        showPlayer: 1
+        showCharacter: 0
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "\u0E09\u0E31\u0E19\u0E44\u0E21\u0E48\u0E44\u0E14\u0E49\u0E2B\u0E21\u0E32\u0E22\u0E16\u0E36\u0E07\u0E2A\u0E15\u0E34\u0E2B\u0E23\u0E2D\u0E01\u0E19\u0E30..."
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      badAnswer: "(\u0E40\u0E2A\u0E35\u0E22\u0E07\u0E40\u0E14\u0E47\u0E01\u0E23\u0E49\u0E2D\u0E07\u0E44\u0E21\u0E48\u0E19\u0E48\u0E32\u0E40\u0E01\u0E35\u0E48\u0E22\u0E27\u0E21\u0E31\u0E49\u0E07?)"
+      badDialogue:
+      - characterName: Zom
+        text: "(\u0E44\u0E21\u0E48\u0E19\u0E48\u0E32\u0E40\u0E01\u0E35\u0E48\u0E22\u0E27\u0E19\u0E30)"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Belle
+        text: "\u0E2A\u0E35\u0E2B\u0E19\u0E49\u0E32\u0E2D\u0E22\u0E48\u0E32\u0E07\u0E07\u0E31\u0E49\u0E19\u0E19\u0E35\u0E48\u0E21\u0E31\u0E19\u0E22\u0E31\u0E07\u0E44\u0E07\u0E01\u0E31\u0E19\u0E04\u0E30!"
+        showPlayer: 1
+        showCharacter: 0
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "\u0E40\u0E1B\u0E25\u0E48\u0E32 \u0E01\u0E47\u0E41\u0E04\u0E48\u0E41\u0E1A\u0E1A\u0E27\u0E48\u0E32\u0E21\u0E31\u0E19\u0E1F\u0E31\u0E07\u0E14\u0E39\u0E41\u0E1B\u0E25\u0E01\u0E19\u0E48\u0E30"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      choice1: 1
+      choice2: 0
+      choice3: 2
+    hp20:
+      introductionLines:
+      - characterName: '{BOSS}'
+        text: "\u0E16\u0E2D\u0E22\u0E44\u0E1B... \u0E43\u0E2B\u0E49\u0E21\u0E31\u0E19\u0E08\u0E1A\u0E17\u0E35\u0E48\u0E09\u0E31\u0E19..."
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Belle
+        text: "\u0E40\u0E2D\u0E2A\u0E40\u0E15\u0E2D\u0E23\u0E4C! \u0E44\u0E14\u0E49\u0E2A\u0E15\u0E34\u0E41\u0E25\u0E49\u0E27\u0E40\u0E2B\u0E23\u0E2D!?"
+        showPlayer: 1
+        showCharacter: 0
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: '{BOSS}'
+        text: "\u0E09\u0E31\u0E19\u0E40\u0E1B\u0E47\u0E19\u0E04\u0E19\u0E17\u0E33\u0E43\u0E2B\u0E49\u0E17\u0E38\u0E01\u0E04\u0E19\u0E15\u0E32\u0E22...
+          \u0E41\u0E04\u0E48\u0E19\u0E35\u0E49\u0E21\u0E31\u0E19\u0E2A\u0E21\u0E04\u0E27\u0E23\u0E41\u0E25\u0E49\u0E27"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "(\u0E08\u0E30\u0E15\u0E2D\u0E1A\u0E27\u0E48\u0E32\u0E2D\u0E30\u0E44\u0E23\u0E14\u0E35\u0E19\u0E30)"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      question: "\u0E08\u0E30\u0E15\u0E2D\u0E1A\u0E27\u0E48\u0E32\u0E2D\u0E30\u0E44\u0E23\u0E14\u0E35\u0E19\u0E30"
+      perfectAnswer: "\u0E1A\u0E31\u0E15\u0E23\u0E40\u0E0A\u0E34\u0E0D\u0E43\u0E1A\u0E19\u0E31\u0E49\u0E19
+        \u0E40\u0E18\u0E2D\u0E40\u0E1B\u0E47\u0E19\u0E04\u0E19\u0E1B\u0E32\u0E25\u0E07\u0E21\u0E32\u0E40\u0E2D\u0E07\u0E44\u0E21\u0E48\u0E43\u0E0A\u0E48\u0E23\u0E36\u0E44\u0E07!"
+      perfectDialogue:
+      - characterName: Zom
+        text: "\u0E1A\u0E31\u0E15\u0E23\u0E40\u0E0A\u0E34\u0E0D\u0E43\u0E1A\u0E19\u0E31\u0E49\u0E19
+          \u0E40\u0E18\u0E2D\u0E40\u0E1B\u0E47\u0E19\u0E04\u0E19\u0E1B\u0E32\u0E25\u0E07\u0E21\u0E32\u0E40\u0E2D\u0E07\u0E44\u0E21\u0E48\u0E43\u0E0A\u0E48\u0E23\u0E36\u0E44\u0E07!"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: '{BOSS}'
+        text: ...
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "\u0E04\u0E19\u0E17\u0E35\u0E48\u0E2D\u0E22\u0E32\u0E01\u0E43\u0E2B\u0E49\u0E21\u0E31\u0E19\u0E08\u0E1A\u0E08\u0E23\u0E34\u0E07
+          \u0E46 \u0E40\u0E02\u0E32\u0E44\u0E21\u0E48\u0E0A\u0E27\u0E19\u0E41\u0E02\u0E01\u0E40\u0E02\u0E49\u0E32\u0E1A\u0E49\u0E32\u0E19\u0E2B\u0E23\u0E2D\u0E01\u0E19\u0E30"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "\u0E41\u0E16\u0E21\u0E22\u0E31\u0E07\u0E1B\u0E32\u0E43\u0E2A\u0E48\u0E2B\u0E19\u0E49\u0E32\u0E1C\u0E32\u0E01\u0E09\u0E31\u0E19\u0E40\u0E15\u0E47\u0E21
+          \u0E46 \u0E2D\u0E35\u0E01\u0E15\u0E48\u0E32\u0E07\u0E2B\u0E32\u0E01!"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: '{BOSS}'
+        text: "\u0E09\u0E31\u0E19\u0E41\u0E04\u0E48... \u0E17\u0E33\u0E21\u0E31\u0E19\u0E2B\u0E25\u0E48\u0E19"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "\u0E42\u0E01\u0E2B\u0E01\u0E44\u0E21\u0E48\u0E40\u0E19\u0E35\u0E22\u0E19\u0E40\u0E25\u0E22\u0E19\u0E30\u0E1B\u0E23\u0E32\u0E0A\u0E0D\u0E4C"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: '{BOSS}'
+        text: "\u0E41\u0E25\u0E49\u0E27\u0E08\u0E30\u0E43\u0E2B\u0E49\u0E09\u0E31\u0E19\u0E17\u0E33\u0E22\u0E31\u0E07\u0E44\u0E07!
+          \u0E09\u0E31\u0E19\u0E2D\u0E22\u0E39\u0E48\u0E01\u0E31\u0E1A\u0E21\u0E31\u0E19\u0E21\u0E32\u0E15\u0E31\u0E49\u0E07\u0E2A\u0E2D\u0E07\u0E23\u0E49\u0E2D\u0E22\u0E01\u0E27\u0E48\u0E32\u0E1B\u0E35\u0E41\u0E25\u0E49\u0E27\u0E19\u0E30!"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "\u0E44\u0E21\u0E48\u0E23\u0E39\u0E49\u0E2A\u0E34! \u0E09\u0E31\u0E19\u0E40\u0E1E\u0E34\u0E48\u0E07\u0E23\u0E39\u0E49\u0E40\u0E23\u0E37\u0E48\u0E2D\u0E07\u0E02\u0E2D\u0E07\u0E15\u0E31\u0E27\u0E40\u0E2D\u0E07\u0E40\u0E21\u0E37\u0E48\u0E2D\u0E04\u0E37\u0E19\u0E19\u0E35\u0E49\u0E40\u0E2D\u0E07
+          \u0E22\u0E31\u0E07\u0E04\u0E34\u0E14\u0E44\u0E21\u0E48\u0E2D\u0E2D\u0E01\u0E40\u0E2B\u0E21\u0E37\u0E2D\u0E19\u0E01\u0E31\u0E19"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "\u0E41\u0E15\u0E48\u0E02\u0E49\u0E32\u0E07 \u0E46 \u0E09\u0E31\u0E19\u0E21\u0E35\u0E04\u0E19\u0E17\u0E35\u0E48\u0E23\u0E2D\u0E40\u0E18\u0E2D\u0E21\u0E32\u0E15\u0E25\u0E2D\u0E14\u0E2D\u0E22\u0E39\u0E48\u0E19\u0E30"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      - characterName: Belle
+        text: "\u0E40\u0E2D\u0E2A\u0E40\u0E15\u0E2D\u0E23\u0E4C... \u0E19\u0E34\u0E17\u0E32\u0E19\u0E04\u0E37\u0E19\u0E19\u0E31\u0E49\u0E19\u0E09\u0E31\u0E19\u0E22\u0E31\u0E07\u0E1F\u0E31\u0E07\u0E44\u0E21\u0E48\u0E08\u0E1A\u0E40\u0E25\u0E22"
+        showPlayer: 1
+        showCharacter: 0
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: '{BOSS}'
+        text: "\u0E40\u0E1A\u0E25\u0E25\u0E48\u0E32..."
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Belle
+        text: "\u0E01\u0E25\u0E31\u0E1A\u0E21\u0E32\u0E40\u0E25\u0E48\u0E32\u0E15\u0E48\u0E2D\u0E40\u0E16\u0E2D\u0E30\u0E19\u0E30"
+        showPlayer: 1
+        showCharacter: 0
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: '{BOSS}'
+        text: "...\u0E09\u0E31\u0E19\u0E2D\u0E22\u0E32\u0E01\u0E01\u0E25\u0E31\u0E1A\u0E44\u0E1B...
+          \u0E0A\u0E48\u0E27\u0E22\u0E09\u0E31\u0E19\u0E14\u0E49\u0E27\u0E22"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 0
+        characterPortrait: {fileID: 0}
+      - characterName: Zom
+        text: "\u0E01\u0E47\u0E23\u0E2D\u0E04\u0E33\u0E19\u0E35\u0E49\u0E2D\u0E22\u0E39\u0E48\u0E19\u0E35\u0E48\u0E41\u0E2B\u0E25\u0E30!"
+        showPlayer: 1
+        showCharacter: 1
+        isPlayerSpeaking: 1
+        characterPortrait: {fileID: 0}
+      goodAnswer: 
+      goodDialogue: []
+      badAnswer: 
+      badDialogue: []
+      choice1: 0
+      choice2: 1
+      choice3: 2
 --- !u!1 &1562440123
 GameObject:
   m_ObjectHideFlags: 0
@@ -17940,7 +20234,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &1818834741
 MonoBehaviour:
   m_ObjectHideFlags: 0

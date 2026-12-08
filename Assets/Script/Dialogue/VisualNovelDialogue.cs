@@ -31,6 +31,9 @@ public class VisualNovelDialogue : Dialogue
         public List<DialogueLine> dialogueLines =
             new List<DialogueLine>();
 
+        [Header("Before Phase 2")]
+        public List<DialogueLine> phaseTwoDialogueLines = new List<DialogueLine>();
+
         [Header("After Battle")]
         public List<DialogueLine> victoryDialogueLines =
             new List<DialogueLine>();
@@ -82,9 +85,15 @@ public class VisualNovelDialogue : Dialogue
         PlayBossDialogue(boss, true);
     }
 
+    public void PlayPhaseTwoStory(Boss boss)
+    {
+        PlayBossDialogue(boss, false, true);
+    }
+
     private void PlayBossDialogue(
         Boss boss,
-        bool isVictory)
+        bool isVictory,
+        bool isPhaseTwo = false)
     {
         if (IsOpen || boss == null)
             return;
@@ -116,6 +125,9 @@ public class VisualNovelDialogue : Dialogue
         List<DialogueLine> selectedLines = isVictory
             ? data.victoryDialogueLines
             : data.dialogueLines;
+
+        if (isPhaseTwo)
+            selectedLines = data.phaseTwoDialogueLines;
 
         BeginDialogue(selectedLines);
     }
